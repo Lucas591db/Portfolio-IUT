@@ -84,6 +84,7 @@ header .bar { container-type:inline-size }
 }
 .hero[data-scene=globe] .art * { pointer-events:none }
 /* L’image de la deuxième vue attend une intention de la consulter. */
+.recovering .hero:not([data-scene]) .tilt > img,
 .hero[data-scene=globe]:not(.prepared) .tilt > img { display:none }
 .sky {
   position:absolute; inset:0; pointer-events:none;
