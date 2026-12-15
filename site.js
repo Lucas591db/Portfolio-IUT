@@ -1,6 +1,70 @@
 const $=(s,el=document)=>el.querySelector(s), all=(s,el=document)=>Array.from(el.querySelectorAll(s))
 const root=document.documentElement, page=document.body.dataset.page
-const reduced=matchMedia('(prefers-reduced-motion: reduce)'), narrow=matchMedia('(max-width:700px)')
+// Le choix explicite de lecture vaut pour toutes les pages de cet onglet.
+// En son absence on suit la préférence d'accessibilité du système.
+const playback = (() => {
+  const system=matchMedia('(prefers-reduced-motion: reduce)')
+  const control=new EventTarget()
+  const key='ld:motion'
+  function read() {
+    try { return sessionStorage.getItem(key) } catch { return null }
+  }
+  // Les scènes épinglées changent la hauteur de l'accueil. Mémoriser le
+  // bloc à l'écran et, si nécessaire, la scène qui doit rester sélectionnée.
+  function bookmark(){
+    const sections=all('main > section, main > .ticker, footer')
+    const section=sections.reverse().find(el=>el.getBoundingClientRect().top<=innerHeight*.32)
+    if(!section)return
+    const panel=$('.hero,.pin',section)
+    const top=(panel||section).getBoundingClientRect().top
+    const scenes=panel?all('.frame, .views button[aria-pressed]:not([hidden])',panel):[]
+    const index=scenes.findIndex(el=>el.matches('.is-current,[aria-pressed=true]'))
+    return ()=>{
+      const distance=section.matches('.tour,.anchored') && index>0
+        ? (section.offsetHeight-panel.offsetHeight)*index/(scenes.length-1) : 0
+      const delta=section.getBoundingClientRect().top-top+distance
+      if(Math.abs(delta)>.5)window.scrollBy({top:delta,behavior:'instant'})
+    }
+  }
+  function apply(value) {
+    const off=value===null ? system.matches : value==='off'
+    if(control.matches===off)return
+    const restore=page==='index' && control.matches!==undefined ? bookmark() : null
+    control.matches=off
+    root.classList.toggle('quiet',off)
+    control.dispatchEvent(new Event('change'))
+    restore?.()
+  }
+  control.toggle=()=>{
+    const choice=control.matches?'on':'off'
+    try { sessionStorage.setItem(key,choice) } catch {}
+    apply(choice)
+  }
+  system.addEventListener('change',()=>{
+    try { sessionStorage.removeItem(key) } catch {}
+    apply(null)
+  })
+  window.addEventListener('pageshow',e=>{if(e.persisted)apply(read())})
+  apply(read())
+  const button=document.createElement('button')
+  button.type='button'
+  button.className='motion-control'
+  button.innerHTML='<svg aria-hidden="true" viewBox="0 0 24 24" width="21" height="21"><circle cx="12" cy="12" r="9.3" fill="none" stroke="currentColor" stroke-width="1.45"/><path d="M9.3 8.5v7m5.4-7v7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 7.8 16.4 12 10 16.2Z" fill="currentColor"/></svg>'
+  $('.bar-tools').prepend(button)
+  const buttons=all('.motion-control,.hero .freeze')
+  function reflect(){
+    for(const b of buttons){
+      b.classList.toggle('paused',control.matches)
+      b.title=control.matches?'Lancer les animations':'Mettre les animations en pause'
+      b.setAttribute('aria-label',b.title)
+    }
+  }
+  buttons.forEach(b=>b.onclick=control.toggle)
+  control.addEventListener('change',reflect)
+  reflect()
+  return control
+})()
+const reduced=playback, narrow=matchMedia('(max-width:700px)')
 const ease='cubic-bezier(.19,.81,.26,1)'
 function animate(el,steps,time=360,delay=0){
  if(!el||reduced.matches||!el.animate)return
@@ -388,4 +452,3 @@ root.classList.add('ready')
 // On évite trois lectures synchrones de la géométrie au chargement de l'accueil.
 if(page!=='index')document.fonts.ready.then(measure)
 new ResizeObserver(measure).observe($('main'))
-

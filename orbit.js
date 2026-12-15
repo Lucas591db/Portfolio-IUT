@@ -5,11 +5,10 @@ window.createGlobe = function createGlobe(hero) {
   const canvas = box.querySelector('canvas')
   const turn = box.querySelector('.rotate')
   const home = box.querySelector('.locate')
-  const toggle = hero.querySelector('.freeze')
   const ctx = canvas.getContext('2d')
   if (!ctx) return null
   const bands = JSON.parse(box.querySelector('#coasts').textContent)
-  const reduced = matchMedia('(prefers-reduced-motion: reduce)')
+  const reduced = playback
   const mobile = matchMedia('(max-width:700px)')
   const {sin,cos,sqrt,PI,abs,min,max} = Math
   const tau = 2*PI, rad = PI/180
@@ -469,10 +468,6 @@ window.createGlobe = function createGlobe(hero) {
   }
   function pause(value) {
     paused=value
-    toggle.classList.toggle('paused',paused)
-    const label=paused?'Lancer l’animation':'Mettre l’animation en pause'
-    toggle.setAttribute('aria-label',label)
-    toggle.title=label
     if (paused) {intro=spin=surge=0; arrival=null}
     sync()
   }
@@ -530,10 +525,10 @@ window.createGlobe = function createGlobe(hero) {
       status()
     } else if (event.key===' ' || event.key==='Enter') {
       event.preventDefault()
-      pause(!paused)
+      if(reduced.matches)reduced.toggle()
+      else pause(!paused)
     }
   })
-  toggle.onclick=()=>pause(!paused)
   reduced.addEventListener('change',()=>pause(reduced.matches))
   document.addEventListener('visibilitychange',sync)
   new IntersectionObserver(([entry])=>{

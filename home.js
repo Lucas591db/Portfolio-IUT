@@ -2,7 +2,7 @@
 ;(() => {
   const find = (selector, scope = document) => scope.querySelector(selector)
   const list = (selector, scope = document) => [...scope.querySelectorAll(selector)]
-  const still = matchMedia('(prefers-reduced-motion: reduce)')
+  const still = playback
   const curve = 'cubic-bezier(.2,.8,.24,1)'
   function play(el, frames, duration, delay = 0, easing = curve) {
     if (still.matches || !el.animate) return
@@ -23,7 +23,6 @@
   const sky = find('.sky')
   const views = find('.views')
   const optics = find('.optics',views)
-  const freeze = find('.freeze',views)
   let fibre
   try { fibre=window.createFibre?.(hero) } catch { find('.fibre').hidden=true }
   const world = find('.world',views)
@@ -34,18 +33,8 @@
   views.hidden = false
   world.hidden = !globe
   optics.hidden = !fibre
-  function syncPause(){
-    const stopped=freeze.classList.contains('paused')
-    fibre?.pause(stopped)
-    freeze.title=stopped?'Lancer l’animation':'Mettre l’animation en pause'
-    freeze.setAttribute('aria-label',freeze.title)
-  }
-  if (!globe) {
-    freeze.classList.toggle('paused',still.matches)
-    freeze.onclick=()=>freeze.classList.toggle('paused')
-    still.addEventListener('change',()=>freeze.classList.toggle('paused',still.matches))
-  }
-  new MutationObserver(syncPause).observe(freeze,{attributes:true,attributeFilter:['class']})
+  const syncPause=()=>fibre?.pause(still.matches)
+  still.addEventListener('change',syncPause)
   syncPause()
 
   // Les deux plans sont découpés dans le même repère. Seule la tranche
@@ -466,87 +455,6 @@
   new ResizeObserver(track).observe(timeline)
   new MutationObserver(track).observe(timeline,{subtree:true,attributes:true,attributeFilter:['aria-pressed']})
 
-  // Filaments dessinés depuis le point du nom. Chaque impulsion s'amortit
-  // puis le dessin reste fixe. Aucun rendu continu en dehors du pied de page.
-  const footer = find('footer')
-  const point = find('h2 b',footer)
-  const fibers = document.createElement('canvas')
-  fibers.setAttribute('aria-hidden','true')
-  footer.prepend(fibers)
-  const ctx = fibers.getContext('2d')
-  let running = 0, inside = false, width, height, y0, t0, reach = 0
-  function layout() {
-    const rect = footer.getBoundingClientRect()
-    const dot = point.getBoundingClientRect()
-    width = Math.ceil(rect.right-dot.right + dot.width/2)
-    height = Math.min(Math.round(rect.height), Math.round((dot.bottom-rect.top)*1.8))
-    if (width<20 || !height) return
-    const ratio = Math.min(2,devicePixelRatio)
-    fibers.width = width*ratio
-    fibers.height = height*ratio
-    fibers.style.width = width+'px'
-    fibers.style.height = height+'px'
-    y0 = dot.top-rect.top + dot.height*.77
-    ctx.setTransform(ratio,0,0,ratio,0,0)
-    draw(performance.now())
-  }
-  function draw(time) {
-    cancelAnimationFrame(running)
-    running = 0
-    if (!inside || width<20) return
-    const t = still.matches ? 1 : Math.min(1, Math.max(0,(time-t0)/2600))
-    const fade = (1-t)**2
-    const strength = Math.min(width*.24,height*.29)
-    ctx.clearRect(0,0,width,height)
-    ctx.globalCompositeOperation = 'lighter'
-    const strands = width < 250 ? 23 : 45
-    for (let i=0; i<strands; i++) {
-      const k = i/(strands-1)
-      const phase = k*3.6
-      const lift = fade*(reach + .65*Math.sin(phase+t*10))
-      const first = y0-strength*(1.9*Math.sin(phase-.9)+lift)
-      const last = y0+strength*(1.46*Math.cos(phase+.4)-lift)
-      const end = y0+strength*(1.85*(k-.5)+.78*Math.sin(phase*1.6)+lift*.3)
-      ctx.beginPath()
-      ctx.moveTo(0,y0)
-      ctx.bezierCurveTo(width*.36,first,width*.61,last,width+1,end)
-      ctx.strokeStyle = i%8 ? 'rgba(95,149,255,.48)' : 'rgba(188,167,255,.8)'
-      ctx.lineWidth = i%8 ? .75 : 1.15
-      ctx.stroke()
-      if (t===1 || i%3) continue
-      const u = Math.min(1, Math.max(0,t*1.8-k*.7)), v=1-u
-      const x = width*u*(1.08*v*v+1.83*v*u+u*u)
-      const y = v*v*v*y0+3*v*u*(v*first+u*last)+u*u*u*end
-      ctx.fillStyle = '#d1e4ff'
-      ctx.beginPath()
-      ctx.arc(x,y,1.8,0,Math.PI*2)
-      ctx.fill()
-    }
-    if (t<1) running = requestAnimationFrame(draw)
-  }
-  function wave(amount) {
-    if (still.matches || !inside) return
-    reach = amount
-    t0 = performance.now()
-    if (!running) running = requestAnimationFrame(draw)
-  }
-  if (ctx) {
-    new ResizeObserver(layout).observe(footer)
-    new IntersectionObserver(([entry]) => {
-      inside = entry.isIntersecting
-      if (inside) {
-        t0 = performance.now()
-        layout()
-      } else cancelAnimationFrame(running)
-    },{threshold:.15}).observe(footer)
-    footer.addEventListener('pointermove',e => {
-      if (e.pointerType === 'mouse') wave(.9-1.8*(e.clientY-footer.getBoundingClientRect().top)/height)
-    })
-    footer.addEventListener('pointerdown',() => wave(1))
-    footer.addEventListener('focusin',() => wave(.5))
-    // Éviter de forcer le calcul du document avant sa première image.
-    document.fonts.addEventListener('loadingdone',()=>{if(inside)layout()})
-  }
   still.addEventListener('change', () => {
     if (still.matches) {
       release()
@@ -554,6 +462,5 @@
       board.style.removeProperty('--rx')
       board.style.removeProperty('--ry')
     }
-    if (ctx && inside) layout()
   })
 })()

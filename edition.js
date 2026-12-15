@@ -3,7 +3,7 @@
   const root = document.documentElement
   const $ = (s,p=document) => p.querySelector(s)
   const all = (s,p=document) => Array.from(p.querySelectorAll(s))
-  const motion = matchMedia('(prefers-reduced-motion: reduce)')
+  const motion = playback
   const fine = matchMedia('(hover: hover) and (pointer: fine)')
   const limit = (x,lo=0,hi=1) => Math.min(hi,Math.max(lo,x))
   const curtain = $('.curtain')
