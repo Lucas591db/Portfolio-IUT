@@ -83,6 +83,8 @@ header .bar { container-type:inline-size }
   transition:opacity .26s,visibility 0s .28s;
 }
 .hero[data-scene=globe] .art * { pointer-events:none }
+/* L’image de la deuxième vue attend une intention de la consulter. */
+.hero[data-scene=globe]:not(.prepared) .tilt > img { display:none }
 .sky {
   position:absolute; inset:0; pointer-events:none;
   transition:opacity .46s,transform .74s var(--ease),visibility 0s;

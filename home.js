@@ -111,6 +111,16 @@
     if (!orbit && !first) pulse()
   }
   world.onclick = () => hero.dataset.scene==='globe' ? globe.locate() : display('globe')
+  // Précharger le commutateur dès le survol, le focus ou le premier contact.
+  function prepare() {
+    hero.classList.add('prepared')
+    photo.loading = 'eager'
+  }
+  for (const control of [device,toggle]) {
+    for (const event of ['pointerenter','focus','pointerdown']) {
+      control.addEventListener(event,prepare,{once:true})
+    }
+  }
   device.onclick = () => display('device')
   toggle.onclick = () => display(pinned ? 'device' : 'plan')
   board.addEventListener('click', e => {
@@ -457,7 +467,8 @@
     })
     footer.addEventListener('pointerdown',() => wave(1))
     footer.addEventListener('focusin',() => wave(.5))
-    document.fonts.ready.then(()=>{if(inside)layout()})
+    // Éviter de forcer le calcul du document avant sa première image.
+    document.fonts.addEventListener('loadingdone',()=>{if(inside)layout()})
   }
   still.addEventListener('change', () => {
     if (still.matches) {
