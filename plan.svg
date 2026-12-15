@@ -60,18 +60,18 @@
  <use href="#plug" x="850" y="217"/><use href="#plug" x="996" y="176"/>
  <use href="#others" stroke-width="32"/><use href="#others" stroke="#0f202d" stroke-width="29"/>
  <use href="#others" stroke-dasharray="12 7" stroke="#8ba8b5"/>
- <g stroke="#ff7945">
+ <g stroke="#7ca9ff">
   <use href="#plug" x="552" y="286" stroke-width="2"/>
-  <use href="#patch" stroke-width="38"/><use href="#patch" stroke-width="34" stroke="#281813"/>
-  <use href="#patch" stroke-width="22" stroke="#c75932" stroke-dasharray="1 9"/>
-  <use href="#patch" stroke="#ff9e68" stroke-width="3"/>
+  <use href="#patch" stroke-width="38"/><use href="#patch" stroke-width="34" stroke="#131a2d"/>
+  <use href="#patch" stroke-width="22" stroke="#427eff" stroke-dasharray="1 9"/>
+  <use href="#patch" stroke="#92c5ff" stroke-width="3"/>
   <path d="M563 283V111L613 61H827M541 283H585M563 261V305M522 560 576 614H751" stroke-width="2"/>
-  <circle cx="563" cy="283" r="37" stroke-width="2"/><circle cx="563" cy="283" r="7" fill="#ffb675"/>
-  <circle cx="522" cy="560" r="5" fill="#ff7945"/>
+  <circle cx="563" cy="283" r="37" stroke-width="2"/><circle cx="563" cy="283" r="7" fill="#bcdeff"/>
+  <circle cx="522" cy="560" r="5" fill="#7ca9ff"/>
   <use href="#cross" x="204" y="96"/><use href="#cross" x="204" y="606"/><use href="#cross" x="768" y="480"/>
   <use href="#cross" x="96" y="480"/><use href="#cross" x="960" y="96"/>
  </g>
- <g fill="#ff8753" stroke="none" font-family="monospace" font-size="23" letter-spacing="3">
+ <g fill="#8ebaff" stroke="none" font-family="monospace" font-size="23" letter-spacing="3">
   <text x="619" y="49">PORT 09</text><text x="597" y="605">ETHERNET</text>
  </g>
 </svg>

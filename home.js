@@ -22,6 +22,10 @@
   hero.classList.add('live')
   const sky = find('.sky')
   const views = find('.views')
+  const optics = find('.optics',views)
+  const freeze = find('.freeze',views)
+  let fibre
+  try { fibre=window.createFibre?.(hero) } catch { find('.fibre').hidden=true }
   const world = find('.world',views)
   const device = find('.device',views)
   let globe
@@ -29,7 +33,20 @@
   catch { sky.hidden = true }
   views.hidden = false
   world.hidden = !globe
-  find('.freeze').hidden = !globe
+  optics.hidden = !fibre
+  function syncPause(){
+    const stopped=freeze.classList.contains('paused')
+    fibre?.pause(stopped)
+    freeze.title=stopped?'Lancer l’animation':'Mettre l’animation en pause'
+    freeze.setAttribute('aria-label',freeze.title)
+  }
+  if (!globe) {
+    freeze.classList.toggle('paused',still.matches)
+    freeze.onclick=()=>freeze.classList.toggle('paused')
+    still.addEventListener('change',()=>freeze.classList.toggle('paused',still.matches))
+  }
+  new MutationObserver(syncPause).observe(freeze,{attributes:true,attributeFilter:['class']})
+  syncPause()
 
   // Les deux plans sont découpés dans le même repère. Seule la tranche
   // sous le pointeur s'ouvre, sans déplacer l'image sous les commandes.
@@ -93,24 +110,39 @@
     // Relancer aussi après la fin des animations CSS, sans mesure forcée.
     signal.replaceChildren(...list('path,circle',signal).map(n => n.cloneNode()))
   }
-  function display(next, first = false) {
-    const previous = hero.dataset.scene
-    const orbit = next==='globe'
-    hero.dataset.scene = next
-    board.inert = orbit
-    sky.inert = !orbit
+  function display(next) {
+    const previous=hero.dataset.scene
+    if(next===previous)return
+    const orbit=next==='globe', light=next==='fibre'
+    const chapter=orbit ? 'globe' : light ? 'fibre' : 'device'
+    const intro=find('.opening-copy')
+    // Garder le titre du document et la hauteur d'origine pendant les transitions.
+    intro.inert=!light
+    for(const panel of list('.chapter'))panel.hidden=panel.dataset.for!==chapter
+    if(previous && (previous==='fibre'||previous==='globe'||light||orbit)){
+      const text=light?intro:find('.chapter:not([hidden])')
+      play(text,[{opacity:0,transform:'translateY(22px)'},{opacity:1,transform:'none'}],580)
+    }
+    hero.dataset.scene=next
+    board.inert=orbit || light
+    sky.inert=!orbit
     globe?.show(orbit)
-    world.setAttribute('aria-pressed', orbit)
-    device.setAttribute('aria-pressed', next==='device')
-    pinned = next==='plan'
-    if (orbit) {
+    fibre?.show(light)
+    optics.setAttribute('aria-pressed',light)
+    world.setAttribute('aria-pressed',orbit)
+    device.setAttribute('aria-pressed',!light&&!orbit)
+    pinned=next==='plan'
+    toggle.textContent=pinned?'Voir la photo':'Vue technique'
+    if(orbit || light) {
       release()
       hero.classList.remove('plan')
       toggle.setAttribute('aria-pressed','false')
-    } else scan(pinned, !pinned && (first || previous==='globe'))
-    if (!orbit && !first) pulse()
+    } else {
+      prepare()
+      scan(pinned,!pinned && previous!=='plan')
+      pulse()
+    }
   }
-  world.onclick = () => hero.dataset.scene==='globe' ? globe.locate() : display('globe')
   // Précharger le commutateur dès le survol, le focus ou le premier contact.
   function prepare() {
     hero.classList.add('prepared')
@@ -121,7 +153,7 @@
       control.addEventListener(event,prepare,{once:true})
     }
   }
-  device.onclick = () => display('device')
+
   toggle.onclick = () => display(pinned ? 'device' : 'plan')
   board.addEventListener('click', e => {
     if (e.target === photo) toggle.click()
@@ -135,7 +167,51 @@
       find('dialog[open] figcaption').textContent = enlarged.alt
     }
   })
-  display(globe ? 'globe' : 'device', true)
+  // Défilement natif. L’épinglage ne s’active que si la scène tient en entier.
+  const cover=hero.parentElement
+  const scenes=[fibre && 'fibre',globe && 'globe','device'].filter(Boolean)
+  const keys={fibre:optics,globe:world,device}
+  let stride=0, step=-1, request=0
+  function travel() {
+    request=0
+    if(!stride)return
+    const position=Math.min(scenes.length-1,Math.max(0,scrollY/stride))
+    const current=Math.round(position)
+    if(position>.64 && !hero.classList.contains('prepared'))prepare()
+    fibre?.move(Math.min(1,position*2))
+    if(current!==step) {
+      step=current
+      display(scenes[step])
+    }
+    const distance=position-current
+    hero.style.setProperty('--camera',String(1+distance*.29))
+  }
+  function sizeScene() {
+    const fits=hero.offsetHeight+cover.offsetTop<=innerHeight+2
+    const pin=fits && !still.matches && scenes.length>1
+    stride=pin ? Math.round((hero.offsetHeight+cover.offsetTop)*.76) : 0
+    cover.classList.toggle('tour',pin)
+    cover.style.height=pin ? hero.offsetHeight+stride*(scenes.length-1)+'px' : ''
+    if(!pin)hero.style.removeProperty('--camera')
+    travel()
+  }
+  for(const [i,name] of scenes.entries())keys[name].onclick=()=>{
+    if(hero.dataset.scene===name) {
+      if(name==='globe')globe.locate()
+      if(name==='fibre')fibre.boost()
+      return
+    }
+    if(stride)window.scrollTo({top:i*stride,behavior:'instant'})
+    display(name)
+    step=i
+    travel()
+  }
+  display(scenes[0])
+  sizeScene()
+  new ResizeObserver(sizeScene).observe(hero)
+  still.addEventListener('change',sizeScene)
+  addEventListener('resize',sizeScene)
+  addEventListener('scroll',()=>{if(stride&&!request)request=requestAnimationFrame(travel)},{passive:true})
 
 
   // Le survol du nom relie son point au voyant. Sur téléphone, le faisceau
@@ -148,6 +224,7 @@
   hero.append(bundle)
   function connect() {
     if (still.matches || !bundle.animate) return
+    if (hero.dataset.scene==='fibre') return fibre.boost()
     if (hero.dataset.scene==='globe') {
       globe.boost()
       return
@@ -198,7 +275,7 @@
         if (e.pointerType !== 'mouse' || still.matches) return
         play(glyph,[
           {transform:'none'},
-          {transform:'translateY(-.075em) rotate(-3deg)',color:'#ff8556',offset:.32},
+          {transform:'translateY(-.075em) rotate(-3deg)',color:'#91baff',offset:.32},
           {transform:'none'}
         ],460,0,'ease-in-out')
       })
@@ -433,14 +510,14 @@
       ctx.beginPath()
       ctx.moveTo(0,y0)
       ctx.bezierCurveTo(width*.36,first,width*.61,last,width+1,end)
-      ctx.strokeStyle = i%8 ? 'rgba(255,97,37,.48)' : 'rgba(255,182,117,.8)'
+      ctx.strokeStyle = i%8 ? 'rgba(95,149,255,.48)' : 'rgba(188,167,255,.8)'
       ctx.lineWidth = i%8 ? .75 : 1.15
       ctx.stroke()
       if (t===1 || i%3) continue
       const u = Math.min(1, Math.max(0,t*1.8-k*.7)), v=1-u
       const x = width*u*(1.08*v*v+1.83*v*u+u*u)
       const y = v*v*v*y0+3*v*u*(v*first+u*last)+u*u*u*end
-      ctx.fillStyle = '#ffbf78'
+      ctx.fillStyle = '#d1e4ff'
       ctx.beginPath()
       ctx.arc(x,y,1.8,0,Math.PI*2)
       ctx.fill()
@@ -480,4 +557,3 @@
     if (ctx && inside) layout()
   })
 })()
-

@@ -394,3 +394,42 @@ html:has(#directory[open]) { overflow:hidden }
  .project-art .board { aspect-ratio:640/405 }
 }
 
+
+/* Palette commune aux pages du portfolio */
+@media screen {
+  :root {
+    --surface:#05060b; --paper:#0e111c; --fg:#f7f9ff; --sub:#b1bbd1;
+    --hair:#bdcdff32; --accent:#8cb7ff; --orange:#93baff; --glow:#617cff10;
+  }
+  :root[data-tone=day] {
+    --surface:#f9faff; --paper:#eef1f8; --fg:#0c1323; --sub:#404f69;
+    --hair:#192e5940; --accent:#244fad; --glow:#3050ff08;
+  }
+  .bar .ld :is(path[fill]:not([fill=none]),circle),.cap .ld :is(path[fill]:not([fill=none]),circle),.ld circle { fill:var(--accent) }
+  header:before { background:color-mix(in srgb,var(--surface) 88%,transparent); backdrop-filter:blur(19px) }
+  .bar { font-size:15px; font-weight:500; border-bottom-color:transparent }
+  .compact .bar { border-bottom-color:var(--hair) }
+  .bar nav i { background:var(--accent); height:1px }
+  .logo .ld { width:60px }
+  .bar .contact:hover,.btn:hover { background:#a9c8ff }
+  .bar .contact { border-color:var(--hair) }
+  .halo,.ambient { display:none }
+  ::selection { background:#aac6ff; color:#080a13 }
+  .project-art .wire .thread { stroke:#e3ecff; filter:drop-shadow(0 0 5px #446dff) }
+  .project-art i { background:radial-gradient(circle at var(--x,50%) var(--y,50%),#628bff24,transparent 48%) }
+  .paper .console .panel a { color:#a5c5ff }
+  .paper :is(.console,.stageboard,.plates) { --rust:#8cb7ff }
+  .compact header:before { background:var(--surface) }
+  [data-tone=day] .hero.live .actions .btn:hover { color:#05060b }
+}
+
+@media screen {
+  .spark,.defs [stroke^="#ff7"],.defs [stroke^="#ff8"],.defs [stroke^="#ff9"],.defs [stroke="#ffa278"] { stroke:#80aeff }
+  .defs [fill="#ff814d"] { fill:#9cbaff }
+  .flow span,.flow svg,.cluster.active span { color:var(--orange) }
+  .lanes .active span { background:var(--orange) }
+  .project-art { background:radial-gradient(ellipse at 50% 50%,#16233e,#080b14 82%) }
+  .project-art .board { transition:scale .85s var(--ease),rotate .85s var(--ease) }
+  .frame:not(.is-current) .project-art .board { scale:.86; rotate:-5deg }
+  .frame.is-current .project-art .board { scale:1; rotate:0deg }
+}

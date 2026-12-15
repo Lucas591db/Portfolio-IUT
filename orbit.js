@@ -93,8 +93,8 @@ window.createGlobe = function createGlobe(hero) {
     c.fillRect(0,0,128,128)
     return sun
   }
-  const amber=glow('255,87,19'), white=glow('255,223,174')
-  function flare(x,y,size,opacity=1,texture=amber) {
+  const azure=glow('49,115,255'), white=glow('181,226,255')
+  function flare(x,y,size,opacity=1,texture=azure) {
     ctx.globalAlpha=clamp(opacity)
     ctx.drawImage(texture,x-size,y-size,size*2,size*2)
     ctx.globalAlpha=1
@@ -154,20 +154,20 @@ window.createGlobe = function createGlobe(hero) {
       light.fillStyle=grad
       light.fillRect(-1.6,-1.6,3.2,3.2)
     }
-    coat(0,0,1.56,[[0,'#00000000'],[.60,'#ff723542'],[.65,'#ef4a1834'],[.69,'#d94c1e19'],[1,'#e53a0400']])
-    coat(.62,-.69,.67,[[0,'#ff884bbb'],[.25,'#fe6a2733'],[1,'#da490000']])
+    coat(0,0,1.56,[[0,'#00000000'],[.60,'#31a2ff42'],[.65,'#1674ef34'],[.69,'#1c73d919'],[1,'#0460e500']])
+    coat(.62,-.69,.67,[[0,'#45bbffbb'],[.25,'#2499fe33'],[1,'#0070da00']])
     light.beginPath()
     light.arc(0,0,1,0,tau)
     light.clip()
-    coat(.4,-.54,1.64,[[0,'#261e20'],[.36,'#12161e'],[.72,'#070d16'],[1,'#06080e']])
+    coat(.4,-.54,1.64,[[0,'#182240'],[.36,'#12161e'],[.72,'#070d16'],[1,'#06080e']])
     coat(-.65,.78,1.32,[[0,'#213044'],[.49,'#11233633'],[1,'#18223000']])
-    coat(.78,-.66,1.28,[[0,'#ff9142ce'],[.22,'#cd61353a'],[.5,'#fc572115'],[1,'#fc502000']])
-    coat(0,0,1,[[0,'#00000000'],[.79,'#00000000'],[.93,'#c4572f10'],[.985,'#fea36239'],[1,'#ffd9a3a6']])
+    coat(.78,-.66,1.28,[[0,'#3dc5ffce'],[.22,'#3188cd3a'],[.5,'#1e84fc15'],[1,'#1d7cfc00']])
+    coat(0,0,1,[[0,'#00000000'],[.79,'#00000000'],[.93,'#2b7cc410'],[.985,'#5ad8fe39'],[1,'#96ffffa6']])
     const rim=light.createLinearGradient(-.7,.7,.7,-.7)
     rim.addColorStop(0,'#758ca4')
-    rim.addColorStop(.42,'#ed613366')
-    rim.addColorStop(.8,'#ff974f')
-    rim.addColorStop(1,'#ffefd2')
+    rim.addColorStop(.42,'#2f8ded66')
+    rim.addColorStop(.8,'#49cbff')
+    rim.addColorStop(1,'#c1ffff')
     light.strokeStyle=rim
     light.lineWidth=1.5/r
     light.stroke()
@@ -182,7 +182,7 @@ window.createGlobe = function createGlobe(hero) {
       const amount=clamp(x/r+1.91)*clamp((1-abs(y/(h*.5)))*6)
       const sz=star[2]*star[2]*1.45+.35
       ctx.globalAlpha=amount*(.31+.21*sin(t*1.5+star[3]*tau))
-      ctx.fillStyle=star[3]<.4?'#ef7a51':'#ded4c9'
+      ctx.fillStyle=star[3]<.4?'#4ba9ef':'#b9ffde'
       ctx.fillRect(x,y,sz,sz)
     }
     ctx.globalAlpha=1
@@ -190,10 +190,10 @@ window.createGlobe = function createGlobe(hero) {
     ctx.drawImage(globe,-width*.5,-width*.5,width,width)
   }
 
-  const colours=['#49383a','#6a4846','#885143','#ad6044','#d9764a','#fb8954','#ff9e61','#ffb47a','#ffc78e','#ffd6ab','#ffe9c9','#fff8e6']
+  const colours=['#354849','#405f6a','#3e6d88','#3f83ad','#44a1d9','#4dbbfb','#59d3ff','#70ecff','#83ffff','#9dffff','#b9ffff','#d4ffff']
   const rows=colours.map(() => [])
   function world() {
-    for (const line of grid) path(line,'#dbac9552',max(.42,r*.002),true)
+    for (const line of grid) path(line,'#89dedb52',max(.42,r*.002),true)
     for (const row of rows) row.length=0
     // Regrouper les points par teinte pour limiter les appels au canevas.
     const stride=r<175 ? 8 : 4
@@ -227,7 +227,7 @@ window.createGlobe = function createGlobe(hero) {
     ctx.globalCompositeOperation='lighter'
     for (const line of routes) {
       const {points,hot}=line
-      path(points,hot?'#ff6023b0':'#ff884459',unit*(hot?1.12:.85))
+      path(points,hot?'#208effb0':'#3fbbff59',unit*(hot?1.12:.85))
       const q=((line.phase+t*line.speed)%1)*1.3
       if (q>1.17) continue
       for (let m=7;m>=0;m--) {
@@ -239,7 +239,7 @@ window.createGlobe = function createGlobe(hero) {
         if (!project(pos,p)) continue
         if (m===0) flare(p[0],p[1],unit*(hot?15:9),.95)
         ctx.globalAlpha=(1-m/8)*(hot?.96:.77)
-        dot(p[0],p[1],unit*(1.9-m*.16),m?'#fe722f':'#fff4c2')
+        dot(p[0],p[1],unit*(1.9-m*.16),m?'#2ba2fe':'#b2ffff')
         ctx.globalAlpha=1
       }
     }
@@ -252,14 +252,14 @@ window.createGlobe = function createGlobe(hero) {
         ctx.globalAlpha=.81*(1-cycle)
         ctx.beginPath()
         ctx.arc(x,y,unit*(5+cycle*(focal?21:12)),0,tau)
-        ctx.strokeStyle='#ffae6c'
+        ctx.strokeStyle='#63e5ff'
         ctx.lineWidth=1.1
         ctx.stroke()
         ctx.globalAlpha=1
       }
       flare(x,y,glow*21,.89)
       flare(x,y,glow*7,.85,white)
-      dot(x,y,unit*(focal?3.6:2.1),'#fff7dd')
+      dot(x,y,unit*(focal?3.6:2.1),'#cbffff')
     }
     ctx.globalCompositeOperation='source-over'
   }
@@ -295,24 +295,24 @@ window.createGlobe = function createGlobe(hero) {
         ctx.strokeStyle=stroke
         ctx.stroke()
       }
-      arc(start,start+PI,unit*(main?1.2:.69),bright?'#ff7335b0':primary?'#ff763154':'#ffce9b38')
+      arc(start,start+PI,unit*(main?1.2:.69),bright?'#31a3ffb0':primary?'#2da7ff54':'#8fffff38')
       if (main) {
-        arc(start,start+PI,unit*8,'#fb50090c')
-        arc(start,start+PI,unit*3,'#ff630921')
+        arc(start,start+PI,unit*8,'#087cfb0c')
+        arc(start,start+PI,unit*3,'#0892ff21')
       }
       for (let m=0;m<14;m++) {
         const segment=(primary?.056:.032)
         const head=tip-m*segment+(tip-m*segment<0?tau:0)
         if ((head<PI)!==front) continue
         ctx.globalAlpha=(1-m/14)**2
-        arc(head-segment,head+.002,(bright?1.78:1)*unit,bright?'#ffc797':'#ff8b4e')
+        arc(head-segment,head+.002,(bright?1.78:1)*unit,bright?'#8bffff':'#48beff')
       }
       ctx.globalAlpha=1
       if ((tip<PI)===front) {
         const x=width*cos(tip),y=depth*sin(tip)
         flare(x,y,unit*(main?44:bright?26:14),main?1:.76)
         if (bright) flare(x,y,unit*9,.96,white)
-        dot(x,y,(bright?2.36:1.36)*unit,'#ffe9c2')
+        dot(x,y,(bright?2.36:1.36)*unit,'#b2ffff')
       }
       ctx.restore()
     }
@@ -322,7 +322,7 @@ window.createGlobe = function createGlobe(hero) {
       if ((m<PI)!==front) continue
       const x=r*z[1]*cos(m), y=r*(.19+.23*z[3])*sin(m)
       ctx.globalAlpha=.16+.64*z[3]
-      ctx.fillStyle=z[3]<.77?'#ee6224':'#ffd699'
+      ctx.fillStyle=z[3]<.77?'#218eee':'#8dffff'
       const size=(.44+1.49*z[2])*unit
       ctx.fillRect(x,y,size,size)
     }
@@ -344,11 +344,11 @@ window.createGlobe = function createGlobe(hero) {
     ctx.lineTo(x,labelY+bend)
     ctx.lineTo(x,y)
     ctx.lineWidth=.85
-    ctx.strokeStyle='#ffba909e'
+    ctx.strokeStyle='#84f2ff9e'
     ctx.stroke()
-    ctx.fillStyle='#ff9563'
+    ctx.fillStyle='#5bc9ff'
     ctx.fillRect(labelX-1.6,labelY-1.6,3.2,3.2)
-    ctx.strokeStyle='#ffdaaf'
+    ctx.strokeStyle='#a1ffff'
     ctx.lineWidth=1.1
     ctx.beginPath()
     ctx.arc(x,y,r*.024+3,0,tau)
@@ -391,7 +391,7 @@ window.createGlobe = function createGlobe(hero) {
     if (surge>.01) {
       ctx.beginPath()
       ctx.arc(0,0,r*(1+(1-surge)*.58),0,tau)
-      ctx.strokeStyle='rgba(255,132,68,'+surge*.66+')'
+      ctx.strokeStyle='rgba(127,187,255,'+surge*.66+')'
       ctx.lineWidth=.9
       ctx.stroke()
     }
@@ -470,7 +470,7 @@ window.createGlobe = function createGlobe(hero) {
   function pause(value) {
     paused=value
     toggle.classList.toggle('paused',paused)
-    const label=paused?'Lancer l’animation du globe':'Mettre l’animation en pause'
+    const label=paused?'Lancer l’animation':'Mettre l’animation en pause'
     toggle.setAttribute('aria-label',label)
     toggle.title=label
     if (paused) {intro=spin=surge=0; arrival=null}
@@ -544,7 +544,7 @@ window.createGlobe = function createGlobe(hero) {
   pause(paused)
   let first=true
   return {
-    boost, locate,
+    boost, locate, pause,
     show(on) {
       enabled=on
       box.hidden=false
@@ -554,7 +554,7 @@ window.createGlobe = function createGlobe(hero) {
           yaw-=1.36
         }
         first=false
-        if (w) requestAnimationFrame(resize)
+        resize()
         status()
       } else {
         dragging=arrival=null
@@ -564,4 +564,3 @@ window.createGlobe = function createGlobe(hero) {
     }
   }
 }
-
