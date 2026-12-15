@@ -1,281 +1,64 @@
-<!DOCTYPE html>
-<html lang="fr">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Surveiller — Portfolio</title>
-  <link rel="stylesheet" href="css/style.css">
-</head>
-<body class="inner-page">
-  <header class="page-hero">
-    <nav class="navbar page-navbar" aria-label="Navigation principale">
-      <a href="index.html" class="logo">Portfolio</a>
-      <div class="nav-links">
-        <a href="administrer.html">Administrer</a>
-        <a href="connecter.html">Connecter</a>
-        <a href="programmer.html">Programmer</a>
-        <a href="securiser.html">Sécuriser</a>
-        <a href="surveiller.html" class="active">Surveiller</a>
-      </div>
-    </nav>
-
-    <section class="page-hero-content">
-      <a href="index.html" class="return-link">← Retour à l’accueil</a>
-      <p class="eyebrow">Supervision</p>
-      <h1>Surveiller</h1>
-      <p class="page-subtitle">Mettre en œuvre le système de surveillance d’incidents de sécurité.</p>
-    </section>
-  </header>
-
-  <main class="page-shell">
-    <section class="page-intro">
-      <aside class="badge-panel" aria-label="Codes de compétence">
-        <h2>Repères</h2>
-        <div class="badge-list">
-          <span>AC35.01Cyber</span>
-          <span>AC35.02Cyber</span>
-          <span>AC35.03Cyber</span>
-          <span>AC35.04Cyber</span>
-        </div>
-      </aside>
-    </section>
-
-    <section id="competences" class="inner-section">
-      <div class="section-heading align-left">
-        <p class="eyebrow">Structure</p>
-        <h2>Blocs de compétence</h2>
-        <p>Chaque bloc correspond à une partie de la catégorie. Le contenu est volontairement vide.</p>
-      </div>
-
-      <div class="skill-grid">
-        <article class="skill-card">
-          <div class="skill-topline">
-            <span class="skill-index">01</span>
-            <span class="skill-code">AC35.01Cyber</span>
-          </div>
-          <h3>Surveiller l’activité du système d’information</h3>
-          <div class="empty-zone">
-            <span></span>
-            <p>SAÉ 3.Cyber.03 — Concevoir un réseau informatique sécurisé multi-sites
-
-Ce que j’ai fait :
-J’ai surveillé le fonctionnement de la maquette réseau multi-sites en vérifiant les communications entre les VLAN, les sites et les services.
-
-Pourquoi je l’ai fait :
-Je l’ai fait pour vérifier que l’architecture conçue fonctionnait correctement et que les flux réseau respectaient les règles prévues.
-
-Comment je l’ai fait :
-J’ai utilisé des tests de connectivité, des vérifications de routage, des tests entre VLAN et des observations sur les équipements réseau.
-
-Mes difficultés :
-J’ai parfois eu du mal à savoir si un problème venait du routage, du filtrage, d’une mauvaise adresse IP ou d’un service mal configuré.
-
-Ce que j’en ai appris :
-J’ai appris qu’il faut connaître le comportement normal du réseau pour pouvoir détecter un comportement anormal.
-
-Ce que je ferais autrement :
-Je mettrais en place un tableau de tests avec les flux attendus, les flux bloqués et les résultats obtenus.
-
-SAÉ 4.Cyber.01 — Sécuriser un système d’information
-
-Ce que j’ai fait :
-J’ai surveillé le comportement de l’infrastructure après l’ajout de règles de sécurité, notamment les ACL, la DMZ, DNSSEC et HTTPS.
-
-Pourquoi je l’ai fait :
-Le but était de vérifier que les protections mises en place ne bloquaient pas les services utiles et limitaient bien les accès non autorisés.
-
-Comment je l’ai fait :
-J’ai réalisé des tests d’accès aux services, des tests entre réseaux, des vérifications DNS et des contrôles sur les services Web sécurisés.
-
-Mes difficultés :
-Il fallait tester étape par étape, car une erreur pouvait venir du réseau, du firewall, du serveur DNS ou du serveur Web.
-
-Ce que j’en ai appris :
-J’ai compris qu’une sécurité doit toujours être validée par des tests concrets, pas seulement par une configuration.
-
-Ce que je ferais autrement :
-J’ajouterais plus de traces, comme des logs ou des captures réseau, pour mieux prouver le fonctionnement de la surveillance.</p>
-          </div>
-        </article>
-
-        <article class="skill-card">
-          <div class="skill-topline">
-            <span class="skill-index">02</span>
-            <span class="skill-code">AC35.02Cyber</span>
-          </div>
-          <h3>Analyser les événements et les comportements réseau</h3>
-          <div class="empty-zone">
-            <span></span>
-            <p>SAÉ 3.Cyber.04 — Découverte du pentesting
-
-Ce que j’ai fait :
-J’ai appliqué une démarche de pentesting en étudiant la reconnaissance, le scan, l’identification de vulnérabilités et l’analyse des risques.
-
-Pourquoi je l’ai fait :
-Je l’ai fait pour comprendre comment un professionnel peut tester la sécurité d’un système d’information dans un cadre autorisé.
-
-Comment je l’ai fait :
-J’ai utilisé ou étudié des outils comme Nmap, arp-scan, tcpdump, Wireshark, mitmproxy et des bases de vulnérabilités.
-
-Mes difficultés :
-Le plus difficile était d’interpréter les résultats des outils et de ne pas simplement lancer des commandes sans comprendre.
-
-Ce que j’en ai appris :
-J’ai appris qu’un test de pénétration doit suivre une méthode : reconnaissance, analyse, test, preuve et recommandation.
-
-Ce que je ferais autrement :
-Je préparerais un plan de test plus précis avec les cibles, les outils utilisés, les limites autorisées et les résultats attendus.
-
-
-SAÉ 4.Cyber.01 — Sécuriser un système d’information
-
-Ce que j’ai fait :
-J’ai étudié les tests de sécurité possibles sur notre infrastructure sécurisée, comme les scans, l’ARP spoofing et le Man-in-the-Middle.
-
-Pourquoi je l’ai fait :
-Le but était de vérifier si les protections mises en place pouvaient limiter ou empêcher certains scénarios d’attaque.
-
-Comment je l’ai fait :
-J’ai relié les attaques possibles aux protections configurées : ACL, segmentation VLAN, HTTPS, DNSSEC et DMZ.
-
-Mes difficultés :
-Nous n’avons pas pu réaliser tous les tests en pratique, donc certaines attaques sont restées au niveau de l’analyse.
-
-Ce que j’en ai appris :
-J’ai compris qu’un pentest doit produire des preuves et des recommandations, pas seulement une liste d’outils ou d’attaques.
-
-Ce que je ferais autrement :
-Je consacrerais plus de temps aux tests pratiques pour comparer l’état du réseau avant et après sécurisation.</p>
-          </div>
-        </article>
-
-        <article class="skill-card">
-          <div class="skill-topline">
-            <span class="skill-index">03</span>
-            <span class="skill-code">AC35.03Cyber</span>
-          </div>
-          <h3>Réagir face à un incident ou à un problème de sécurité</h3>
-          <div class="empty-zone">
-            <span></span>
-            <p>SAÉ 3.Cyber.04 — Découverte du pentesting
-
-Ce que j’ai fait :
-J’ai étudié plusieurs incidents possibles comme l’ARP spoofing, le scan de ports, le Man-in-the-Middle et l’exploitation d’un service mal configuré.
-
-Pourquoi je l’ai fait :
-Comprendre ces attaques permet de savoir comment réagir si un comportement suspect est détecté.
-
-Comment je l’ai fait :
-J’ai associé chaque attaque à une réaction possible : isoler une machine, bloquer un flux, corriger une configuration ou renforcer la surveillance.
-
-Mes difficultés :
-Il fallait distinguer un simple problème réseau d’un vrai incident de sécurité.
-
-Ce que j’en ai appris :
-J’ai appris qu’une réaction à incident doit suivre une logique : identifier, contenir, corriger, puis vérifier.
-
-Ce que je ferais autrement :
-Je rédigerais une procédure de réponse à incident avec les premières commandes à lancer et les vérifications à faire.
-
-      SAÉ 4.Cyber.01 — Sécuriser un système d’information
-
-Ce que j’ai fait :
-J’ai identifié les problèmes de sécurité possibles sur l’infrastructure, comme les accès non autorisés, les erreurs de filtrage et les risques sur les services exposés.
-
-Pourquoi je l’ai fait :
-Le but était de prévoir des réactions adaptées en cas de problème de sécurité sur le système d’information.
-
-Comment je l’ai fait :
-J’ai utilisé la segmentation réseau, les ACL, la DMZ, HTTPS et DNSSEC comme moyens de limiter l’impact d’un incident.
-
-Mes difficultés :
-Certaines réactions sont restées théoriques, car tous les scénarios d’incident n’ont pas pu être testés complètement.
-
-Ce que j’en ai appris :
-J’ai compris qu’un incident se gère mieux quand le réseau est déjà segmenté, documenté et sécurisé.
-
-Ce que je ferais autrement :
-Je prévoirais un plan de réponse à incident avec les rôles de chacun, les priorités et les preuves à collecter.</p>
-          </div>
-        </article>
-
-        <article class="skill-card">
-          <div class="skill-topline">
-            <span class="skill-index">04</span>
-            <span class="skill-code">AC35.04Cyber</span>
-          </div>
-          <h3>Administrer les outils de surveillance du système d’information</h3>
-          <div class="empty-zone">
-            <span></span>
-            <p>SAÉ 3.Cyber.04 — Découverte du pentesting
-
-Ce que j’ai fait :
-J’ai pris en main des outils permettant d’observer et de tester un système d’information, comme Nmap, Wireshark, tcpdump et arp-scan.
-
-Pourquoi je l’ai fait :
-Ces outils permettent de repérer les machines présentes, les ports ouverts, les services exposés et certains comportements suspects.
-
-Comment je l’ai fait :
-J’ai utilisé ces outils pour scanner, capturer du trafic, observer des échanges réseau et analyser les informations récupérées.
-
-Mes difficultés :
-Les outils donnent beaucoup d’informations, et il faut apprendre à trier les résultats importants.
-
-Ce que j’en ai appris :
-J’ai appris qu’un outil de surveillance ou de pentest doit être utilisé avec méthode et avec une bonne connaissance du réseau.
-
-Ce que je ferais autrement :
-Je créerais des fiches outils avec les commandes utiles, leur rôle et les résultats attendus.
-
-SAÉ 4.Cyber.01 — Sécuriser un système d’information
-
-Ce que j’ai fait :
-J’ai utilisé des tests et vérifications pour contrôler le fonctionnement de l’infrastructure sécurisée.
-
-Pourquoi je l’ai fait :
-Il fallait vérifier que les services DNSSEC, HTTPS, les ACL et la DMZ fonctionnaient correctement après configuration.
-
-Comment je l’ai fait :
-J’ai réalisé des tests réseau, des tests de services, des vérifications de configuration et des scénarios de sécurité possibles.
-
-Mes difficultés :
-Nous n’avions pas encore une supervision complète avec SIEM ou IDS/IPS, donc la surveillance était surtout basée sur des tests manuels.
-
-Ce que j’en ai appris :
-J’ai compris que les outils de surveillance servent à confirmer l’état réel d’un SI, mais qu’ils doivent être bien configurés et bien interprétés.
-
-Ce que je ferais autrement :
-Je mettrais en place une supervision plus complète avec logs centralisés, alertes et tableau de suivi des événements.</p>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section class="inner-section evidence-section">
-      <div class="evidence-card">
-        <div>
-          <p class="eyebrow">Preuves</p>
-          <h2>Documents et traces</h2>
-        </div>
-        <p>Espace réservé pour ajouter plus tard des captures, fichiers, liens ou explications.</p>
-      </div>
-    </section>
-
-    <section class="inner-section conclusion-section">
-      <div class="section-heading">
-        <p class="eyebrow">Bilan</p>
-        <h2>Résumé à compléter</h2>
-        <p>La compétence Surveiller m’a permis de comprendre l’importance de l’observation, des tests et de l’analyse dans un système d’information sécurisé. Avec les SAÉ liées au pentesting et à la sécurisation du SI, j’ai travaillé sur l’analyse du comportement réseau, l’identification de vulnérabilités, les scans, les tests de services et les réactions possibles face à un incident.
-
-J’ai appris qu’il ne suffit pas de sécuriser une infrastructure : il faut aussi vérifier régulièrement son comportement. Les outils comme Nmap, Wireshark, tcpdump ou arp-scan permettent d’observer les machines, les ports ouverts et les échanges réseau, mais il faut savoir interpréter correctement les résultats.
-
-Cette compétence m’a montré qu’une bonne surveillance repose sur une méthode : connaître l’état normal du réseau, repérer les anomalies, analyser les causes et proposer des corrections. Avec plus de temps, j’aurais aimé mettre en place une supervision plus complète avec des logs centralisés, des alertes et un tableau de suivi des événements.</p>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <p>© 2026 — Portfolio personnel</p>
-  </footer>
-</body>
-</html>
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Surveiller · Lucas Delbaere — BUT R&amp;T 3ᵉ année</title>
+<meta name="description" content="Surveiller · Lucas Delbaere, étudiant en troisième année de BUT Réseaux et Télécommunications, parcours Cybersécurité à l’IUT de Béthune.">
+<meta name="theme-color" content="#080b0f"><link rel="icon" href="icon.svg"><link rel="preload" href="space.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="css/style.css"><script defer src="site.js"></script><link rel="stylesheet" href="css/edition.css"><script defer src="edition.js"></script>
+<script>document.documentElement.classList.add('recovering')
+try{if(!location.hash && !sessionStorage.getItem('ld:seen') && false){document.documentElement.classList.add('opening');sessionStorage.setItem('ld:seen','1')}}catch{}
+try{if(localStorage.getItem('ld:theme')==='day')document.documentElement.dataset.tone='day'}catch{}</script></head>
+<body id="haut" data-page="surveiller"><svg width="0" height="0" class="defs" aria-hidden="true"><defs>
+<linearGradient id="top" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#859097"/><stop offset=".35" stop-color="#515b67"/><stop offset=".7" stop-color="#242b33"/><stop offset="1" stop-color="#0e151a"/></linearGradient>
+<linearGradient id="edge"><stop stop-color="#111820"/><stop offset="1" stop-color="#48525e"/></linearGradient>
+<linearGradient id="fire" x2="0" y2="1"><stop stop-color="#ffb57d"/><stop offset=".65" stop-color="#ff693d"/><stop offset="1" stop-color="#be330b"/></linearGradient>
+<pattern id="vents" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.8" fill="#060b10"/></pattern>
+<pattern id="stripe" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><path d="M1 0v8" stroke="#fd8e64" stroke-width="2"/></pattern>
+<pattern id="grid" width="80" height="40" patternUnits="userSpaceOnUse"><path d="M0 0L80 40M0 40L80 0" fill="none" stroke="#a8bfce" stroke-opacity=".18"/></pattern>
+<radialGradient id="fade"><stop stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
+<mask id="floor"><rect width="640" height="390" fill="url(#fade)"/></mask>
+<g id="mesh"><rect width="640" height="390" fill="url(#grid)" mask="url(#floor)"/><path d="M18 45h14m-7-7v14M608 45h14m-7-7v14M18 345h14m-7-7v14M608 345h14m-7-7v14" stroke="#839097"/></g>
+<g id="blade" stroke-linejoin="round" stroke-width=".95">
+<path d="M-120 0 0 60 120 0V24L0 84l-120-60z" fill="#090e14" stroke="#86929d"/>
+<path d="M-120 0 0 60v24l-120-60z" fill="url(#edge)" stroke="#77848e"/>
+<path d="M-120 0 0-60 120 0 0 60z" fill="url(#top)" stroke="#b8c2c9"/>
+<g transform="matrix(1 .5 -1 .5 0 -60)"><rect x="7" y="7" width="106" height="106" rx="4" fill="url(#vents)" stroke="#adb9c4"/>
+<path d="M12 14h16m64 91h16" stroke="#ff9262" stroke-width="3"/></g>
+<path d="M-116 14l108 54M5 68l107-54" stroke="#091015" stroke-width="7"/>
+<path d="M-113 15l6 3M8 66l6-3" stroke="#ff8b59" stroke-width="3"/><path d="M-103 20l6 3M18 61l6-3" stroke="#828e9b" stroke-width="3"/><path d="M-93 25l6 3M28 56l6-3" stroke="#828e9b" stroke-width="3"/><path d="M-83 30l6 3M38 51l6-3" stroke="#828e9b" stroke-width="3"/><path d="M-73 35l6 3M48 46l6-3" stroke="#ff8b59" stroke-width="3"/><path d="M-63 40l6 3M58 41l6-3" stroke="#828e9b" stroke-width="3"/><path d="M-53 45l6 3M68 36l6-3" stroke="#828e9b" stroke-width="3"/><path d="M-43 50l6 3M78 31l6-3" stroke="#828e9b" stroke-width="3"/><path d="M-33 55l6 3M88 26l6-3" stroke="#ff8b59" stroke-width="3"/><path d="M-23 60l6 3M98 21l6-3" stroke="#828e9b" stroke-width="3"/><path d="M-13 65l6 3M108 16l6-3" stroke="#828e9b" stroke-width="3"/>
+<path class="rim" d="M-117 21 0 80 117 21" fill="none" stroke-width="3"/></g>
+<g id="tower"><path d="M-60-30 0-60 60-30V50L0 80 -60 50z" fill="#11161b" stroke="#abb8c0"/>
+<path d="M-60-30 0 0v80l-60-30z" fill="url(#edge)"/>
+<path d="M-60-30 0-60 60-30 0 0z" fill="url(#top)" stroke="#a1b2c2"/>
+<path d="M-49-30 0-54 49-30 0-6z" fill="url(#vents)"/>
+<path d="M-53 -18l47 23m12 0 47-23" stroke="#ff8255" stroke-width="4" stroke-dasharray="4 4"/><path d="M-53 -7l47 23m12 0 47-23" stroke="#a5b1bf" stroke-width="4" stroke-dasharray="4 4"/><path d="M-53 4l47 23m12 0 47-23" stroke="#a5b1bf" stroke-width="4" stroke-dasharray="4 4"/><path d="M-53 15l47 23m12 0 47-23" stroke="#a5b1bf" stroke-width="4" stroke-dasharray="4 4"/><path d="M-53 26l47 23m12 0 47-23" stroke="#ff8255" stroke-width="4" stroke-dasharray="4 4"/><path d="M-53 37l47 23m12 0 47-23" stroke="#a5b1bf" stroke-width="4" stroke-dasharray="4 4"/></g>
+<g id="desk"><path d="M-38 62 0 44 38 62 0 80z" fill="url(#top)" stroke="#b2bec6"/><path d="M-10 57V0h19v66Z" fill="#63717b"/>
+<path d="M-80-90 80-10v95L-80 5z" fill="#080b10" stroke="#afb8c1" stroke-width="3"/>
+<path d="M-73-79 73-6v78L-73 0z" fill="url(#top)"/>
+<path d="M-23-32 0-8-23-6M6 4l21 11" fill="none" stroke="#ff8255" stroke-width="6"/></g>
+<g id="db"><path d="M-68 32v21a68 27 0 0 0 136 0v-21" fill="url(#edge)" stroke="#909eaa"/><ellipse cy="32" rx="68" ry="27" stroke="#cdd4db" fill="url(#top)"/><path d="M-56 52q48 23 112 0" stroke="#ff8153" fill="none" stroke-width="3"/><path d="M-68 5v21a68 27 0 0 0 136 0v-21" fill="url(#edge)" stroke="#909eaa"/><ellipse cy="5" rx="68" ry="27" stroke="#cdd4db" fill="url(#top)"/><path d="M-56 25q48 23 112 0" stroke="#ff8153" fill="none" stroke-width="3"/><path d="M-68 -22v21a68 27 0 0 0 136 0v-21" fill="url(#edge)" stroke="#909eaa"/><ellipse cy="-22" rx="68" ry="27" stroke="#cdd4db" fill="url(#top)"/><path d="M-56 -2q48 23 112 0" stroke="#ff8153" fill="none" stroke-width="3"/><path d="M-68 -49v21a68 27 0 0 0 136 0v-21" fill="url(#edge)" stroke="#909eaa"/><ellipse cy="-49" rx="68" ry="27" stroke="#cdd4db" fill="url(#top)"/><path d="M-56 -29q48 23 112 0" stroke="#ff8153" fill="none" stroke-width="3"/>
+<ellipse cy="-49" rx="48" ry="17" stroke="#ffa278" fill="url(#vents)"/></g>
+</defs></svg><a class="skip" href="#contenu">Aller au contenu</a>
+<header><div class="wrap bar">
+<a class="logo" href="index.html" aria-label="Lucas Delbaere, accueil"><svg class="ld" viewBox="0 0 84 44" width="72" height="38" aria-hidden="true"><path d="M10 6v29h23M33 35V9h15a13 13 0 0 1 0 26h-6" stroke="currentColor" fill="none" stroke-width="7" stroke-linejoin="round" pathLength="100"/><path d="M5 4h10v7H5zM38 30h8v10h-8z" fill="#ff754c"/><circle cx="74" cy="34" r="4" fill="#ff754c"/></svg></a>
+<nav id="nav" aria-label="Navigation principale"><a href="index.html" >Accueil</a><a href="stage.html" >Stage</a><a href="index.html#categories" aria-current="page">Compétences</a><a href="travaux.html?vue=sae" >SAÉ</a><a href="travaux.html" >Ressources</a><i></i></nav>
+<div class="bar-tools">
+<button class="tone" aria-label="Activer le thème clair" title="Activer le thème clair" type="button">
+<svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><g><circle cx="12" cy="12" r="4.3"/><path d="M12 1V4M12 20V23M1 12H4M20 12H23M4 4L6 6M18 18L20 20M4 20L6 18M18 6L20 4"/></g><path d="M20.7 14.3A9 9 0 0 1 9.7 3.1a9 9 0 1 0 11 11.2Z"/></svg></button>
+<button id="menu" aria-haspopup="dialog" aria-label="Menu principal" aria-expanded="false" aria-controls="directory">Menu <span></span></button></div><a class="contact" href="#contact">Contact <span>↘</span></a></div><div class="progress"></div></header>
+<dialog id="directory" aria-label="Menu principal">
+<div class="wrap"><div class="cap"><svg class="ld" viewBox="0 0 84 44" width="72" height="38" aria-hidden="true"><path d="M10 6v29h23M33 35V9h15a13 13 0 0 1 0 26h-6" stroke="currentColor" fill="none" stroke-width="7" stroke-linejoin="round" pathLength="100"/><path d="M5 4h10v7H5zM38 30h8v10h-8z" fill="#ff754c"/><circle cx="74" cy="34" r="4" fill="#ff754c"/></svg><button type="button" class="exit" autofocus>Fermer <span>×</span></button></div>
+<div class="directory-links"><a href="index.html" style="--order:0"><em>01</em><span>Accueil</span><b>↗</b></a><a href="stage.html" style="--order:1"><em>02</em><span>Stage</span><b>↗</b></a><a href="index.html#categories" style="--order:2"><em>03</em><span>Compétences</span><b>↗</b></a><a href="travaux.html?vue=sae" style="--order:3"><em>04</em><span>SAÉ</span><b>↗</b></a><a href="travaux.html" style="--order:4"><em>05</em><span>Ressources</span><b>↗</b></a><a href="index.html#projets" style="--order:5"><em>06</em><span>Projets</span><b>↗</b></a><a href="index.html#profil" style="--order:6"><em>07</em><span>Profil</span><b>↗</b></a><a href="#contact" style="--order:7"><em>08</em><span>Contact</span><b>↗</b></a></div>
+<div class="cap"><small>Lucas Delbaere</small><a href="https://github.com/Lucas591db">GitHub ↗</a></div></div></dialog><main id="contenu"><div class="wrap intro split"><div><small>Compétence 05 &nbsp; / &nbsp; Analyses personnelles</small><h1>Surveiller<b>.</b></h1><p>Dans Wazuh, deux lignes portent exactement la même heure. S’agit-il de deux tentatives de connexion ou de deux traces du même refus ?</p><a class="under" href="#surveiller-ac35.02cyber-sae-5.cyber.03">Lire l’analyse · AC35.02Cyber ↓</a></div><div class="visual"><figure class="console surveiller" data-state="0"><figcaption>Schéma de principe · Des sources au journal central</figcaption><svg aria-hidden="true" class="board surveiller" viewBox="0 0 640 405" fill="none"><use href="#mesh"/><g class="wire u0"><path d="M109 115 L320 226" class="track"/><path d="M109 115 L320 226" pathLength="100" class="spark"/></g><g transform="translate(109 77) scale(0.6)"><g class="unit u0"><use href="#blade"/><text transform="matrix(1 .5 -1 .5 0 4)" text-anchor="middle" fill="#fff" font-size="32" font-weight="bold">OS</text></g></g><g class="wire u1"><path d="M320 115 L320 226" class="track"/><path d="M320 115 L320 226" pathLength="100" class="spark"/></g><g transform="translate(320 77) scale(0.6)"><g class="unit u1"><use href="#blade"/><text transform="matrix(1 .5 -1 .5 0 4)" text-anchor="middle" fill="#fff" font-size="32" font-weight="bold">WIN</text></g></g><g class="wire u2"><path d="M531 115 L320 226" class="track"/><path d="M531 115 L320 226" pathLength="100" class="spark"/></g><g transform="translate(531 77) scale(0.6)"><g class="unit u2"><use href="#blade"/><text transform="matrix(1 .5 -1 .5 0 4)" text-anchor="middle" fill="#fff" font-size="32" font-weight="bold">FW</text></g></g><g transform="translate(320 248) scale(1)"><g class="unit"><use href="#db"/></g></g><path d="M71 355H572" stroke="#8a979f"/><path d="M71 349v12" stroke="#ff7a47" stroke-width="3"/><path d="M155 349v12" stroke="#ff7a47" stroke-width="3"/><path d="M183 349v12" stroke="#ff7a47" stroke-width="3"/><path d="M300 349v12" stroke="#ff7a47" stroke-width="3"/><path d="M370 349v12" stroke="#ff7a47" stroke-width="3"/><path d="M392 349v12" stroke="#ff7a47" stroke-width="3"/><path d="M454 349v12" stroke="#ff7a47" stroke-width="3"/><path d="M572 349v12" stroke="#ff7a47" stroke-width="3"/><text class="svg-note" x="320" y="387" text-anchor="middle">Journal central</text></svg><div class="choices"><button type="button" aria-pressed="true" data-choice="0">Linux</button><button type="button" aria-pressed="false" data-choice="1">Windows</button><button type="button" aria-pressed="false" data-choice="2">Pare-feu</button></div><div class="panels" aria-live="polite"><div class="panel"><strong>Linux · </strong>Un refus d’authentification sur Ubuntu peut produire plusieurs événements au même instant. <a href="#surveiller-ac35.02cyber-sae-5.cyber.03">Exemple ↗</a></div><div class="panel"><strong>Windows · </strong>Les événements Sysmon permettent de rapprocher un programme et ses connexions réseau. <a href="#surveiller-ac35.02cyber-r5.cyber.11">Exemple ↗</a></div><div class="panel"><strong>Pare-feu · </strong>Les journaux du pare-feu renseignent sur la décision prise pour un échange. Leur réception restait à confirmer dans la maquette. <a href="#surveiller-ac35.04cyber-sae-5.cyber.03">Exemple ↗</a></div></div></figure></div></div>
+<div class="paper"><div class="wrap reading"><aside><details open><summary>Repères <span></span></summary><a href="#AC35.01Cyber">AC35.01Cyber</a><a href="#AC35.02Cyber">AC35.02Cyber</a><a href="#AC35.03Cyber">AC35.03Cyber</a><a href="#AC35.04Cyber">AC35.04Cyber</a><a href="#bilan">Bilan</a></details>
+<a class="back" href="index.html#categories">← Retour aux compétences</a><div class="track-title"></div></aside><div class="prose"><section id="AC35.01Cyber"><h2><em>AC35.01Cyber</em> Surveiller l’activité du système d’information</h2><div class="jump"><em>Accès direct</em><a href="#surveiller-ac35.01cyber-r5.02">R5.02</a><a href="#surveiller-ac35.01cyber-r5.cyber.11">R5.Cyber.11</a><a href="#surveiller-ac35.01cyber-sae-5.cyber.03">SAÉ 5.Cyber.03</a><a href="#surveiller-ac35.01cyber-sae-3.cyber.03">SAÉ 3.Cyber.03</a><a href="#surveiller-ac35.01cyber-sae-4.cyber.01">SAÉ 4.Cyber.01</a></div><article class="semester" id="surveiller-ac35.01cyber-r5.02"><h3>R5.02 — Supervision des réseaux</h3><div class="links-s5"><a class="copylink" href="#surveiller-ac35.01cyber-r5.02">Copier le lien ↗</a><a class="report" href="comptes-rendus/snmp.pdf">Ouvrir le compte rendu · PDF · 74 Ko <span>↗</span></a></div><h4>Ce que j’ai fait :</h4><p data-original>J’ai observé les informations réseau d’une machine avec <abbr title="Protocole de gestion et de supervision des équipements réseau">SNMP</abbr> pendant une connexion <abbr title="Protocole de connexion à distance chiffrée">SSH</abbr> de <abbr title="Travaux pratiques">TP</abbr>.</p><h4>Pourquoi je l’ai fait :</h4><p data-original>Je voulais relier une activité visible sur le poste à une information remontée par l’agent.</p><h4>Comment je l’ai fait :</h4><p data-original>J’ai consulté la table des connexions <abbr title="Protocole de transport fiable avec connexion">TCP</abbr> et rapproché les extrémités de la connexion de la session ouverte pendant l’exercice.</p><h4>Mes difficultés :</h4><p data-original>La table reflète les connexions présentes au moment de la lecture. Une session courte peut avoir disparu au relevé suivant.</p><h4>Ce que j’en ai appris :</h4><p data-original>J’ai appris à tenir compte du moment où une mesure est prise pour interpréter le résultat.</p><h4>Ce que je ferais autrement :</h4><p data-original>Je ferais trois relevés horodatés, avant, pendant et après la connexion, afin de comparer les entrées.</p><p data-add>Le relevé initial donnerait un point de comparaison. Les deux suivants permettraient de voir quelle entrée apparaît puis disparaît lorsque la session se termine.</p></article><article class="semester" id="surveiller-ac35.01cyber-r5.cyber.11"><h3>R5.Cyber.11 — Supervision de la sécurité</h3><div class="links-s5"><a class="copylink" href="#surveiller-ac35.01cyber-r5.cyber.11">Copier le lien ↗</a><a class="report" href="comptes-rendus/journaux.pdf">Ouvrir le compte rendu · PDF · 74 Ko <span>↗</span></a><a class="subject" href="travaux.html#cyber11">Notions du cours ↗</a></div><h4>Ce que j’ai fait :</h4><p data-original>J’ai étudié des journaux d’accès web pour retrouver l’activité enregistrée par un serveur.</p><h4>Pourquoi je l’ai fait :</h4><p data-original>Avant de repérer une requête inhabituelle, il fallait savoir quelles informations contenait chaque ligne du fichier.</p><h4>Comment je l’ai fait :</h4><p data-original>J’ai identifié les champs, regroupé les requêtes par méthode <abbr title="Protocole de communication entre navigateur et serveur web">HTTP</abbr> et comparé les codes de réponse. Dans le premier fichier, j’ai relevé 60 requêtes GET et 15 requêtes POST.</p><p data-add>La méthode indique l’action demandée au serveur. Le code de réponse HTTP indique comment celui-ci a traité la requête. Un même statut peut donc apparaître pour plusieurs méthodes.</p><h4>Mes difficultés :</h4><p data-original>Une recherche sur un nombre seul pouvait compter une valeur présente ailleurs dans la ligne. J’ai dû cibler le champ du statut HTTP.</p><h4>Ce que j’en ai appris :</h4><p data-original>J’ai appris à vérifier sur quelques lignes ce que mesure réellement un comptage avant d’interpréter un total.</p><h4>Ce que je ferais autrement :</h4><p data-original>Je conserverais un exemple annoté pour chaque champ utilisé afin de pouvoir expliquer et reproduire le comptage.</p></article><article class="semester" id="surveiller-ac35.01cyber-sae-5.cyber.03"><h3>SAÉ 5.Cyber.03 — Assurer la sécurisation et la supervision avancées d’un système d’information</h3><div class="links-s5"><a class="copylink" href="#surveiller-ac35.01cyber-sae-5.cyber.03">Copier le lien ↗</a><a class="report" href="comptes-rendus/wazuh.pdf">Ouvrir le compte rendu · PDF · 74 Ko <span>↗</span></a><a class="subject" href="siem.html">Sujet et schéma ↗</a></div><h4>Ce que j’ai fait :</h4><p data-original>J’ai travaillé avec mon groupe sur une maquette de supervision centralisée autour de Wazuh.</p><h4>Pourquoi je l’ai fait :</h4><p data-original>Le but était de retrouver les événements de plusieurs équipements depuis une même interface.</p><h4>Comment je l’ai fait :</h4><p data-original>Nous avons décrit le rôle des postes Linux et Windows et du pare-feu pfSense. Le premier essai documenté montre la remontée dans Wazuh d’un échec d’authentification Linux.</p><p data-add>Sur le poste, le terminal montre le résultat de la demande de droits. Dans Wazuh, la même période peut se lire sous la forme de plusieurs messages issus du système d’authentification.</p><h4>Mes difficultés :</h4><p data-original>Dans la capture Wazuh, un contrôle de mot de passe refusé et un échec d’authentification <abbr title="Modules d’authentification du système">PAM</abbr> portent exactement le même horodatage. Compter chaque ligne comme un essai distinct aurait pu fausser mon bilan.</p><h4>Ce que j’en ai appris :</h4><p data-original>J’ai compris qu’un test réussi sur un poste ne valide pas toute la chaîne de collecte du système d’information.</p><h4>Ce que je ferais autrement :</h4><p data-original>Je conserverais un exemple daté par équipement avec l’événement local et sa représentation dans le <abbr title="Gestion centralisée des informations et des événements de sécurité">SIEM</abbr>.</p></article><article id="surveiller-ac35.01cyber-sae-3.cyber.03"><h3>SAÉ 3.Cyber.03 — Concevoir un réseau informatique sécurisé multi-sites</h3><a class="copylink" href="#surveiller-ac35.01cyber-sae-3.cyber.03">Copier le lien ↗</a><a class="to-s5" href="#AC35.01Cyber">Retour à l’AC ↑</a><h4>Ce que j’ai fait :</h4><p data-original>J’ai surveillé le fonctionnement de la maquette réseau multi-sites en vérifiant les communications entre les <abbr title="Réseau local virtuel qui sépare des groupes d’équipements">VLAN</abbr>, les sites et les services.</p><h4>Pourquoi je l’ai fait :</h4><p data-original>Je l’ai fait pour vérifier que l’architecture conçue fonctionnait correctement et que les flux réseau respectaient les règles prévues.</p><h4>Comment je l’ai fait :</h4><p data-original>J’ai utilisé des tests de connectivité, des vérifications de routage, des tests entre VLAN et des observations sur les équipements réseau.</p><h4>Mes difficultés :</h4><p data-original>J’ai parfois eu du mal à savoir si un problème venait du routage, du filtrage, d’une mauvaise adresse <abbr title="Internet Protocol, protocole d’adressage et de routage">IP</abbr> ou d’un service mal configuré.</p><h4>Ce que j’en ai appris :</h4><p data-original>J’ai appris qu’il faut connaître le comportement normal du réseau pour pouvoir détecter un comportement anormal.</p><h4>Ce que je ferais autrement :</h4><p data-original>Je mettrais en place un tableau de tests avec les flux attendus, les flux bloqués et les résultats obtenus.</p><p data-add>Je noterais l’heure, le poste de départ et le service visé. Si le résultat change après une intervention, ces informations permettent de vérifier que les deux essais sont comparables.</p></article><article id="surveiller-ac35.01cyber-sae-4.cyber.01"><h3>SAÉ 4.Cyber.01 — Sécuriser un système d’information</h3><a class="copylink" href="#surveiller-ac35.01cyber-sae-4.cyber.01">Copier le lien ↗</a><a class="to-s5" href="#AC35.01Cyber">Retour à l’AC ↑</a><h4>Ce que j’ai fait :</h4><p data-original>J’ai surveillé le comportement de l’infrastructure après l’ajout de règles de sécurité, notamment les <abbr title="Liste de contrôle des accès">ACL</abbr>, la <abbr title="Zone démilitarisée, dédiée aux services exposés">DMZ</abbr>, <abbr title="Extensions de sécurité du DNS pour vérifier les données signées">DNSSEC</abbr> et <abbr title="HTTP protégé par une connexion chiffrée">HTTPS</abbr>.</p><h4>Pourquoi je l’ai fait :</h4><p data-original>Le but était de vérifier que les protections mises en place ne bloquaient pas les services utiles et limitaient bien les accès non autorisés.</p><h4>Comment je l’ai fait :</h4><p data-original>J’ai réalisé des tests d’accès aux services, des tests entre réseaux, des vérifications <abbr title="Système de noms de domaine">DNS</abbr> et des contrôles sur les services Web sécurisés.</p><h4>Mes difficultés :</h4><p data-original>Il fallait tester étape par étape, car une erreur pouvait venir du réseau, du firewall, du serveur DNS ou du serveur Web.</p><p data-add>Un nom qui ne se résout pas et un serveur web qui ne répond pas peuvent produire le même ressenti pour l’utilisateur. Le premier cas concerne la recherche de l’adresse du serveur, le second l’accès au service lui-même.</p><h4>Ce que j’en ai appris :</h4><p data-original>J’ai compris qu’une sécurité doit toujours être validée par des tests concrets, pas seulement par une configuration.</p><h4>Ce que je ferais autrement :</h4><p data-original>J’ajouterais plus de traces, comme des logs ou des captures réseau, pour mieux prouver le fonctionnement de la surveillance.</p></article></section><section id="AC35.02Cyber"><h2><em>AC35.02Cyber</em> Analyser les événements et les comportements réseau</h2><div class="jump"><em>Accès direct</em><a href="#surveiller-ac35.02cyber-r5.cyber.11">R5.Cyber.11</a><a href="#surveiller-ac35.02cyber-sae-5.cyber.03">SAÉ 5.Cyber.03</a><a href="#surveiller-ac35.02cyber-sae-3.cyber.04">SAÉ 3.Cyber.04</a><a href="#surveiller-ac35.02cyber-sae-4.cyber.01">SAÉ 4.Cyber.01</a></div><article class="semester" id="surveiller-ac35.02cyber-r5.cyber.11"><h3>R5.Cyber.11 — Supervision de la sécurité</h3><div class="links-s5"><a class="copylink" href="#surveiller-ac35.02cyber-r5.cyber.11">Copier le lien ↗</a><a class="report" href="comptes-rendus/journaux.pdf">Ouvrir le compte rendu · PDF · 74 Ko <span>↗</span></a><a class="subject" href="travaux.html#cyber11">Notions du cours ↗</a></div><h4>Ce que j’ai fait :</h4><p data-original>J’ai analysé un fichier d’événements Sysmon pour repérer les programmes à l’origine des connexions réseau.</p><h4>Pourquoi je l’ai fait :</h4><p data-original>Je voulais comprendre quels processus communiquaient le plus et quelles destinations méritaient une vérification.</p><h4>Comment je l’ai fait :</h4><p data-original>J’ai isolé les événements de connexion réseau identifiés par le numéro 3, puis regroupé les événements par programme et par destination.</p><p data-add>Sysmon consigne des événements sur les systèmes Windows. Dans le fichier du <abbr title="Travaux pratiques">TP</abbr>, l’identifiant 3 sert à sélectionner les connexions réseau avant de comparer les programmes concernés.</p><h4>Mes difficultés :</h4><p data-original>Certains chemins de programmes étaient incomplets. Le classement par nombre de connexions pouvait donc être trompeur.</p><h4>Ce que j’en ai appris :</h4><p data-original>J’ai appris qu’un grand nombre d’événements est un indice à examiner avec le chemin du programme, la destination et le contexte.</p><h4>Ce que je ferais autrement :</h4><p data-original>Je vérifierais les lignes d’origine pour les programmes les plus présents avant de les regrouper dans un tableau.</p></article><article class="semester" id="surveiller-ac35.02cyber-sae-5.cyber.03"><h3>SAÉ 5.Cyber.03 — Assurer la sécurisation et la supervision avancées d’un système d’information</h3><div class="links-s5"><a class="copylink" href="#surveiller-ac35.02cyber-sae-5.cyber.03">Copier le lien ↗</a><a class="report" href="comptes-rendus/wazuh.pdf">Ouvrir le compte rendu · PDF · 74 Ko <span>↗</span></a><a class="subject" href="siem.html">Sujet et schéma ↗</a></div><h4>Ce que j’ai fait :</h4><p data-original>J’ai étudié la trace d’un échec d’authentification Linux visible dans Wazuh.</p><h4>Pourquoi je l’ai fait :</h4><p data-original>L’objectif était de rapprocher une action connue sur la machine de l’événement enregistré par le <abbr title="Gestion centralisée des informations et des événements de sécurité">SIEM</abbr>.</p><h4>Comment je l’ai fait :</h4><p data-original>Je suis parti du contexte de la demande de droits administrateur avec sudo pour interpréter l’événement remonté dans l’interface de supervision.</p><h4>Mes difficultés :</h4><p data-original>Au même instant, j’ai retrouvé deux descriptions différentes, l’une pour la vérification du mot de passe et l’autre pour l’échec signalé par <abbr title="Modules d’authentification du système">PAM</abbr>. Je devais les rapprocher avant de décider s’il s’agissait d’une ou de plusieurs tentatives.</p><p data-add>PAM désigne les modules d’authentification utilisés par le système. Un message sur le mot de passe et un message de PAM décrivent deux aspects du contrôle. Leur rapprochement demande aussi de vérifier la source de l’événement.</p><h4>Ce que j’en ai appris :</h4><p data-original>J’ai appris à séparer ce qui a été enregistré, ce qui a déclenché une alerte et ce qu’on peut en conclure.</p><h4>Ce que je ferais autrement :</h4><p data-original>Je noterais l’heure de chaque essai dans le terminal, puis je regrouperais les événements associés dans Wazuh pour distinguer les réussites des refus.</p></article><article id="surveiller-ac35.02cyber-sae-3.cyber.04"><h3>SAÉ 3.Cyber.04 — Découverte du pentesting</h3><a class="copylink" href="#surveiller-ac35.02cyber-sae-3.cyber.04">Copier le lien ↗</a><a class="to-s5" href="#AC35.02Cyber">Retour à l’AC ↑</a><h4>Ce que j’ai fait :</h4><p data-original>J’ai appliqué une démarche de pentesting en étudiant la reconnaissance, le scan, l’identification de vulnérabilités et l’analyse des risques.</p><h4>Pourquoi je l’ai fait :</h4><p data-original>Je l’ai fait pour comprendre comment un professionnel peut tester la sécurité d’un système d’information dans un cadre autorisé.</p><h4>Comment je l’ai fait :</h4><p data-original>J’ai utilisé ou étudié des outils comme Nmap, arp-scan, tcpdump, Wireshark, mitmproxy et des bases de vulnérabilités.</p><h4>Mes difficultés :</h4><p data-original>Le plus difficile était d’interpréter les résultats des outils et de ne pas simplement lancer des commandes sans comprendre.</p><h4>Ce que j’en ai appris :</h4><p data-original>J’ai appris qu’un test de pénétration doit suivre une méthode : reconnaissance, analyse, test, preuve et recommandation.</p><p data-add>Une observation réseau prend son sens quand elle est reliée à un moment et à un usage précis. Une capture isolée peut montrer qu’un échange a eu lieu sans permettre de dire pourquoi il a eu lieu.</p><h4>Ce que je ferais autrement :</h4><p data-original>Je préparerais un plan de test plus précis avec les cibles, les outils utilisés, les limites autorisées et les résultats attendus.</p></article><article id="surveiller-ac35.02cyber-sae-4.cyber.01"><h3>SAÉ 4.Cyber.01 — Sécuriser un système d’information</h3><a class="copylink" href="#surveiller-ac35.02cyber-sae-4.cyber.01">Copier le lien ↗</a><a class="to-s5" href="#AC35.02Cyber">Retour à l’AC ↑</a><h4>Ce que j’ai fait :</h4><p data-original>J’ai étudié les tests de sécurité possibles sur notre infrastructure sécurisée, comme les scans, l’ARP spoofing et le Man-in-the-Middle.</p><h4>Pourquoi je l’ai fait :</h4><p data-original>Le but était de vérifier si les protections mises en place pouvaient limiter ou empêcher certains scénarios d’attaque.</p><h4>Comment je l’ai fait :</h4><p data-original>J’ai relié les attaques possibles aux protections configurées : <abbr title="Liste de contrôle des accès">ACL</abbr>, segmentation <abbr title="Réseau local virtuel qui sépare des groupes d’équipements">VLAN</abbr>, <abbr title="HTTP protégé par une connexion chiffrée">HTTPS</abbr>, <abbr title="Extensions de sécurité du DNS pour vérifier les données signées">DNSSEC</abbr> et <abbr title="Zone démilitarisée, dédiée aux services exposés">DMZ</abbr>.</p><h4>Mes difficultés :</h4><p data-original>Nous n’avons pas pu réaliser tous les tests en pratique, donc certaines attaques sont restées au niveau de l’analyse.</p><h4>Ce que j’en ai appris :</h4><p data-original>J’ai compris qu’un pentest doit produire des preuves et des recommandations, pas seulement une liste d’outils ou d’attaques.</p><h4>Ce que je ferais autrement :</h4><p data-original>Je consacrerais plus de temps aux tests pratiques pour comparer l’état du réseau avant et après sécurisation.</p><p data-add>Je conserverais le même scénario, avec les mêmes points de départ et d’arrivée. La comparaison permettrait de décrire ce qui a changé et de signaler les éléments qui restent sans preuve.</p></article></section><section id="AC35.03Cyber"><h2><em>AC35.03Cyber</em> Réagir face à un incident ou à un problème de sécurité</h2><div class="jump"><em>Accès direct</em><a href="#surveiller-ac35.03cyber-r5.cyber.11">R5.Cyber.11</a><a href="#surveiller-ac35.03cyber-sae-5.cyber.03">SAÉ 5.Cyber.03</a><a href="#surveiller-ac35.03cyber-sae-3.cyber.04">SAÉ 3.Cyber.04</a><a href="#surveiller-ac35.03cyber-sae-4.cyber.01">SAÉ 4.Cyber.01</a></div><article class="semester" id="surveiller-ac35.03cyber-r5.cyber.11"><h3>R5.Cyber.11 — Supervision de la sécurité</h3><div class="links-s5"><a class="copylink" href="#surveiller-ac35.03cyber-r5.cyber.11">Copier le lien ↗</a><a class="report" href="comptes-rendus/journaux.pdf">Ouvrir le compte rendu · PDF · 74 Ko <span>↗</span></a><a class="subject" href="travaux.html#cyber11">Notions du cours ↗</a></div><h4>Ce que j’ai fait :</h4><p data-original>J’ai reconstitué la chronologie d’un incident à partir de journaux web fournis en <abbr title="Travaux pratiques">TP</abbr>.</p><h4>Pourquoi je l’ai fait :</h4><p data-original>Il fallait déterminer ce qui s’était passé sur le site et proposer une réponse adaptée aux éléments observés.</p><h4>Comment je l’ai fait :</h4><p data-original>J’ai rapproché les horaires, les ressources demandées et les réponses du serveur. Dans le cas WordPress, j’ai relié l’activité anormale à une extension du site et proposé de traiter le fichier suspect et l’extension concernée.</p><h4>Mes difficultés :</h4><p data-original>Le journal web renseigne sur les requêtes reçues, mais il ne permet pas à lui seul de connaître toutes les modifications subies par le serveur.</p><h4>Ce que j’en ai appris :</h4><p data-original>J’ai appris à distinguer les observations directes des hypothèses qui demandent d’autres traces.</p><h4>Ce que je ferais autrement :</h4><p data-original>Je présenterais une frise avec, pour chaque étape, la trace disponible, son interprétation et la vérification complémentaire à demander.</p><p data-add>Les demandes visibles dans le journal web formeraient la première ligne de cette chronologie. Les observations du système pourraient ensuite confirmer ou laisser ouverte l’hypothèse d’une modification du serveur.</p></article><article class="semester" id="surveiller-ac35.03cyber-sae-5.cyber.03"><h3>SAÉ 5.Cyber.03 — Assurer la sécurisation et la supervision avancées d’un système d’information</h3><div class="links-s5"><a class="copylink" href="#surveiller-ac35.03cyber-sae-5.cyber.03">Copier le lien ↗</a><a class="report" href="comptes-rendus/wazuh.pdf">Ouvrir le compte rendu · PDF · 74 Ko <span>↗</span></a><a class="subject" href="siem.html">Sujet et schéma ↗</a></div><h4>Ce que j’ai fait :</h4><p data-original>J’ai travaillé sur la manière de documenter un événement de sécurité dans la maquette de laboratoire.</p><h4>Pourquoi je l’ai fait :</h4><p data-original>Pour qu’une autre personne puisse reprendre l’analyse, elle doit comprendre ce qui a été testé et ce qui a effectivement été observé.</p><h4>Comment je l’ai fait :</h4><p data-original>J’ai rapproché le premier essai sur Linux de la trace remontée dans Wazuh. L’échec était volontaire dans le cadre du <abbr title="Travaux pratiques">TP</abbr>.</p><h4>Mes difficultés :</h4><p data-original>Le compte rendu montre des refus puis des utilisations réussies de sudo sur la même machine. Sans connaître le déroulement du test, je ne pouvais pas expliquer à partir du journal seul pourquoi ces événements se succédaient.</p><h4>Ce que j’en ai appris :</h4><p data-original>J’ai appris à préciser les limites d’un constat avant de proposer une réponse à un incident.</p><h4>Ce que je ferais autrement :</h4><p data-original>Je construirais une chronologie commune aux journaux du poste et du pare-feu, en indiquant quelles observations restent à confirmer.</p><p data-add>Je garderais la trace du déclenchement volontaire de l’essai à côté des événements collectés. Un lecteur pourrait ainsi distinguer le scénario préparé en laboratoire des conclusions que les journaux permettent de tirer seuls.</p></article><article id="surveiller-ac35.03cyber-sae-3.cyber.04"><h3>SAÉ 3.Cyber.04 — Découverte du pentesting</h3><a class="copylink" href="#surveiller-ac35.03cyber-sae-3.cyber.04">Copier le lien ↗</a><a class="to-s5" href="#AC35.03Cyber">Retour à l’AC ↑</a><h4>Ce que j’ai fait :</h4><p data-original>J’ai étudié plusieurs incidents possibles comme l’ARP spoofing, le scan de ports, le Man-in-the-Middle et l’exploitation d’un service mal configuré.</p><h4>Pourquoi je l’ai fait :</h4><p data-original>Comprendre ces attaques permet de savoir comment réagir si un comportement suspect est détecté.</p><h4>Comment je l’ai fait :</h4><p data-original>J’ai associé chaque attaque à une réaction possible : isoler une machine, bloquer un flux, corriger une configuration ou renforcer la surveillance.</p><h4>Mes difficultés :</h4><p data-original>Il fallait distinguer un simple problème réseau d’un vrai incident de sécurité.</p><h4>Ce que j’en ai appris :</h4><p data-original>J’ai appris qu’une réaction à incident doit suivre une logique : identifier, contenir, corriger, puis vérifier.</p><p data-add>L’indisponibilité d’un service peut aussi provenir d’une erreur de configuration. L’analyse doit donc distinguer le symptôme, les causes possibles et les éléments qui permettraient de les départager.</p><h4>Ce que je ferais autrement :</h4><p data-original>Je rédigerais une procédure de réponse à incident avec les premières commandes à lancer et les vérifications à faire.</p></article><article id="surveiller-ac35.03cyber-sae-4.cyber.01"><h3>SAÉ 4.Cyber.01 — Sécuriser un système d’information</h3><a class="copylink" href="#surveiller-ac35.03cyber-sae-4.cyber.01">Copier le lien ↗</a><a class="to-s5" href="#AC35.03Cyber">Retour à l’AC ↑</a><h4>Ce que j’ai fait :</h4><p data-original>J’ai identifié les problèmes de sécurité possibles sur l’infrastructure, comme les accès non autorisés, les erreurs de filtrage et les risques sur les services exposés.</p><h4>Pourquoi je l’ai fait :</h4><p data-original>Le but était de prévoir des réactions adaptées en cas de problème de sécurité sur le système d’information.</p><h4>Comment je l’ai fait :</h4><p data-original>J’ai utilisé la segmentation réseau, les <abbr title="Liste de contrôle des accès">ACL</abbr>, la <abbr title="Zone démilitarisée, dédiée aux services exposés">DMZ</abbr>, <abbr title="HTTP protégé par une connexion chiffrée">HTTPS</abbr> et <abbr title="Extensions de sécurité du DNS pour vérifier les données signées">DNSSEC</abbr> comme moyens de limiter l’impact d’un incident.</p><h4>Mes difficultés :</h4><p data-original>Certaines réactions sont restées théoriques, car tous les scénarios d’incident n’ont pas pu être testés complètement.</p><h4>Ce que j’en ai appris :</h4><p data-original>J’ai compris qu’un incident se gère mieux quand le réseau est déjà segmenté, documenté et sécurisé.</p><h4>Ce que je ferais autrement :</h4><p data-original>Je prévoirais un plan de réponse à incident avec les rôles de chacun, les priorités et les preuves à collecter.</p><p data-add>Je préciserais qui recueille les observations, qui décide des priorités et qui vérifie le retour du service. Le compte rendu conserverait la chronologie des décisions et des points encore incertains.</p></article></section><section id="AC35.04Cyber"><h2><em>AC35.04Cyber</em> Administrer les outils de surveillance du système d’information</h2><div class="jump"><em>Accès direct</em><a href="#surveiller-ac35.04cyber-r5.02">R5.02</a><a href="#surveiller-ac35.04cyber-r5.cyber.11">R5.Cyber.11</a><a href="#surveiller-ac35.04cyber-sae-5.01">SAÉ 5.01</a><a href="#surveiller-ac35.04cyber-sae-5.cyber.03">SAÉ 5.Cyber.03</a><a href="#surveiller-ac35.04cyber-sae-3.cyber.04">SAÉ 3.Cyber.04</a><a href="#surveiller-ac35.04cyber-sae-4.cyber.01">SAÉ 4.Cyber.01</a></div><article class="semester" id="surveiller-ac35.04cyber-r5.02"><h3>R5.02 — Supervision des réseaux</h3><div class="links-s5"><a class="copylink" href="#surveiller-ac35.04cyber-r5.02">Copier le lien ↗</a><a class="report" href="comptes-rendus/snmp.pdf">Ouvrir le compte rendu · PDF · 74 Ko <span>↗</span></a></div><h4>Ce que j’ai fait :</h4><p data-original>J’ai travaillé sur la collecte d’informations <abbr title="Protocole de gestion et de supervision des équipements réseau">SNMP</abbr> et étudié leur utilisation dans un outil de supervision comme Nagios.</p><h4>Pourquoi je l’ai fait :</h4><p data-original>L’objectif était de passer d’une valeur lue ponctuellement à un contrôle que l’on peut répéter.</p><h4>Comment je l’ai fait :</h4><p data-original>J’ai commencé avec iReasoning <abbr title="Catalogue des objets accessibles par supervision">MIB</abbr> Browser pour retrouver les objets utiles. L’étude de Nagios m’a ensuite permis de relier une mesure à un état de service.</p><p data-add>Un agent fournit une valeur ponctuelle. L’outil de supervision répète la mesure et lui associe un état lisible par l’équipe qui assure le suivi.</p><h4>Mes difficultés :</h4><p data-original>En parcourant la MIB, certains objets ne s’affichaient pas avec les droits utilisés. Il fallait vérifier ce que l’agent autorisait à lire.</p><h4>Ce que j’en ai appris :</h4><p data-original>J’ai compris qu’un contrôle sans donnée exploitable doit être distingué d’un contrôle qui indique réellement une panne.</p><h4>Ce que je ferais autrement :</h4><p data-original>Je préparerais une fiche par contrôle avec la valeur suivie, les droits nécessaires et le résultat attendu quand l’agent ne répond plus.</p></article><article class="semester" id="surveiller-ac35.04cyber-r5.cyber.11"><h3>R5.Cyber.11 — Supervision de la sécurité</h3><div class="links-s5"><a class="copylink" href="#surveiller-ac35.04cyber-r5.cyber.11">Copier le lien ↗</a><a class="report" href="comptes-rendus/journaux.pdf">Ouvrir le compte rendu · PDF · 74 Ko <span>↗</span></a><a class="subject" href="travaux.html#cyber11">Notions du cours ↗</a></div><h4>Ce que j’ai fait :</h4><p data-original>J’ai étudié la façon dont les événements Sysmon peuvent être exploités pour suivre les connexions d’un poste Windows.</p><h4>Pourquoi je l’ai fait :</h4><p data-original>Pour préparer une vue de supervision, il faut savoir quelles informations extraire des journaux et comment les regrouper.</p><h4>Comment je l’ai fait :</h4><p data-original>J’ai utilisé le type d’événement, le programme et la destination pour classer les connexions présentes dans le fichier du <abbr title="Travaux pratiques">TP</abbr>.</p><h4>Mes difficultés :</h4><p data-original>Les noms de programmes comportant des espaces n’étaient pas toujours conservés en entier dans les résultats.</p><h4>Ce que j’en ai appris :</h4><p data-original>J’ai compris qu’un problème de lecture des champs peut fausser un classement même si les journaux d’origine sont complets.</p><h4>Ce que je ferais autrement :</h4><p data-original>Je vérifierais l’extraction sur quelques cas connus, notamment un chemin complet contenant des espaces, avant de réutiliser le classement.</p><p data-add>Pour chaque cas, je comparerais la ligne brute et le nom affiché dans le classement. Cette étape permettrait de déceler une extraction qui coupe le nom du programme au premier espace.</p></article><article class="semester" id="surveiller-ac35.04cyber-sae-5.01"><h3>SAÉ 5.01 — Concevoir, réaliser et présenter une solution technique · Cyber-Lab virtuel automatisé</h3><div class="links-s5"><a class="copylink" href="#surveiller-ac35.04cyber-sae-5.01">Copier le lien ↗</a><a class="report" href="comptes-rendus/lab.pdf">Ouvrir le compte rendu · PDF · 74 Ko <span>↗</span></a><a class="subject" href="lab.html">Sujet et schéma ↗</a></div><h4>Ce que j’ai fait :</h4><p data-original>J’ai participé à la préparation du suivi des machines du Cyber-Lab.</p><h4>Pourquoi je l’ai fait :</h4><p data-original>L’équipe doit pouvoir repérer une machine absente, un service indisponible ou un déploiement incomplet.</p><p data-add>Un poste de <abbr title="Travaux pratiques">TP</abbr> peut être volontairement arrêté à la fin d’une séance. La durée prévue de l’environnement aide alors à interpréter une alerte de disponibilité.</p><h4>Comment je l’ai fait :</h4><p data-original>Nous avons retenu Zabbix pour la supervision envisagée et décrit comment rapprocher l’inventaire des machines des demandes de TP.</p><h4>Mes difficultés :</h4><p data-original>La vue du portail affichait deux machines démarrées dans un TP et une machine arrêtée dans un autre. À partir de ces états seuls, je ne pouvais pas savoir si l’arrêt était prévu. Le suivi dans Zabbix restait à mettre en place.</p><h4>Ce que j’en ai appris :</h4><p data-original>J’ai compris qu’un outil de supervision doit tenir compte du cycle de vie des machines qu’il surveille.</p><h4>Ce que je ferais autrement :</h4><p data-original>Je prévoirais la mise à jour de l’inventaire à la création et à la suppression de chaque TP pour éviter les alertes sur des postes retirés volontairement.</p></article><article class="semester" id="surveiller-ac35.04cyber-sae-5.cyber.03"><h3>SAÉ 5.Cyber.03 — Assurer la sécurisation et la supervision avancées d’un système d’information</h3><div class="links-s5"><a class="copylink" href="#surveiller-ac35.04cyber-sae-5.cyber.03">Copier le lien ↗</a><a class="report" href="comptes-rendus/wazuh.pdf">Ouvrir le compte rendu · PDF · 74 Ko <span>↗</span></a><a class="subject" href="siem.html">Sujet et schéma ↗</a></div><h4>Ce que j’ai fait :</h4><p data-original>J’ai travaillé sur l’organisation des sources de supervision autour d’un serveur Wazuh sous Ubuntu Server.</p><h4>Pourquoi je l’ai fait :</h4><p data-original>Il fallait déterminer comment chaque équipement allait transmettre les événements utiles à l’analyse.</p><h4>Comment je l’ai fait :</h4><p data-original>Le dossier distingue les agents sur les systèmes supervisés, les événements Sysmon côté Windows et les journaux réseau de pfSense. Nous avons retrouvé un premier événement Linux dans Wazuh.</p><h4>Mes difficultés :</h4><p data-original>J’ai retrouvé les événements Ubuntu dans Wazuh. Pour Windows, le dossier contient les éléments d’installation de l’agent, mais aucune capture d’un événement reçu. Pour pfSense aussi, il manquait un exemple de journal reçu par le <abbr title="Gestion centralisée des informations et des événements de sécurité">SIEM</abbr>.</p><h4>Ce que j’en ai appris :</h4><p data-original>J’ai compris que le suivi de la collecte par équipement est indispensable pour savoir interpréter une absence d’événements.</p><h4>Ce que je ferais autrement :</h4><p data-original>Je prévoirais un contrôle régulier de la dernière réception pour chaque source et un test après toute modification de configuration.</p><p data-add>Le suivi porterait à la fois sur la réception des données et sur leur contenu. Un agent visible dans l’inventaire peut ne pas avoir encore envoyé le type d’événement attendu.</p></article><article id="surveiller-ac35.04cyber-sae-3.cyber.04"><h3>SAÉ 3.Cyber.04 — Découverte du pentesting</h3><a class="copylink" href="#surveiller-ac35.04cyber-sae-3.cyber.04">Copier le lien ↗</a><a class="to-s5" href="#AC35.04Cyber">Retour à l’AC ↑</a><h4>Ce que j’ai fait :</h4><p data-original>J’ai pris en main des outils permettant d’observer et de tester un système d’information, comme Nmap, Wireshark, tcpdump et arp-scan.</p><h4>Pourquoi je l’ai fait :</h4><p data-original>Ces outils permettent de repérer les machines présentes, les ports ouverts, les services exposés et certains comportements suspects.</p><h4>Comment je l’ai fait :</h4><p data-original>J’ai utilisé ces outils pour scanner, capturer du trafic, observer des échanges réseau et analyser les informations récupérées.</p><h4>Mes difficultés :</h4><p data-original>Les outils donnent beaucoup d’informations, et il faut apprendre à trier les résultats importants.</p><h4>Ce que j’en ai appris :</h4><p data-original>J’ai appris qu’un outil de surveillance ou de pentest doit être utilisé avec méthode et avec une bonne connaissance du réseau.</p><p data-add>Deux outils peuvent présenter le même échange sous des angles différents. La date de l’observation et le point de collecte permettent de rapprocher les résultats et de repérer ce qui manque.</p><h4>Ce que je ferais autrement :</h4><p data-original>Je créerais des fiches outils avec les commandes utiles, leur rôle et les résultats attendus.</p></article><article id="surveiller-ac35.04cyber-sae-4.cyber.01"><h3>SAÉ 4.Cyber.01 — Sécuriser un système d’information</h3><a class="copylink" href="#surveiller-ac35.04cyber-sae-4.cyber.01">Copier le lien ↗</a><a class="to-s5" href="#AC35.04Cyber">Retour à l’AC ↑</a><h4>Ce que j’ai fait :</h4><p data-original>J’ai utilisé des tests et vérifications pour contrôler le fonctionnement de l’infrastructure sécurisée.</p><h4>Pourquoi je l’ai fait :</h4><p data-original>Il fallait vérifier que les services <abbr title="Extensions de sécurité du DNS pour vérifier les données signées">DNSSEC</abbr>, <abbr title="HTTP protégé par une connexion chiffrée">HTTPS</abbr>, les <abbr title="Liste de contrôle des accès">ACL</abbr> et la <abbr title="Zone démilitarisée, dédiée aux services exposés">DMZ</abbr> fonctionnaient correctement après configuration.</p><h4>Comment je l’ai fait :</h4><p data-original>J’ai réalisé des tests réseau, des tests de services, des vérifications de configuration et des scénarios de sécurité possibles.</p><h4>Mes difficultés :</h4><p data-original>Nous n’avions pas encore une supervision complète avec <abbr title="Gestion centralisée des informations et des événements de sécurité">SIEM</abbr> ou IDS/IPS, donc la surveillance était surtout basée sur des tests manuels.</p><h4>Ce que j’en ai appris :</h4><p data-original>J’ai compris que les outils de surveillance servent à confirmer l’état réel d’un SI, mais qu’ils doivent être bien configurés et bien interprétés.</p><h4>Ce que je ferais autrement :</h4><p data-original>Je mettrais en place une supervision plus complète avec logs centralisés, alertes et tableau de suivi des événements.</p><p data-add>Au semestre 5, le travail sur Wazuh donne un exemple concret de cette centralisation. Plusieurs événements liés à une authentification Linux apparaissent au même instant, ce qui rend leur contexte indispensable pour les interpréter.</p></article></section><section id="bilan"><h2>Bilan</h2><p>La compétence Surveiller m’a permis de comprendre l’importance de l’observation, des tests et de l’analyse dans un système d’information sécurisé. Avec les <abbr title="Situation d’apprentissage et d’évaluation">SAÉ</abbr> liées au pentesting et à la sécurisation du SI, j’ai travaillé sur l’analyse du comportement réseau, l’identification de vulnérabilités, les scans, les tests de services et les réactions possibles face à un incident.</p><p>J’ai appris qu’il ne suffit pas de sécuriser une infrastructure : il faut aussi vérifier régulièrement son comportement. Les outils comme Nmap, Wireshark, tcpdump ou arp-scan permettent d’observer les machines, les ports ouverts et les échanges réseau, mais il faut savoir interpréter correctement les résultats.</p><p>Cette compétence m’a montré qu’une bonne surveillance repose sur une méthode : connaître l’état normal du réseau, repérer les anomalies, analyser les causes et proposer des corrections. Avec plus de temps, j’aurais aimé mettre en place une supervision plus complète avec des logs centralisés, des alertes et un tableau de suivi des événements.</p></section><div class="documents"><h3>Comptes rendus</h3><div><figure><div><img src="comptes-rendus/journaux.webp" width="1191" height="1684" loading="lazy" alt="R5.Cyber.11 · Analyser des journaux"><button class="zoom" aria-label="Agrandir · R5.Cyber.11 · Analyser des journaux">＋</button></div><figcaption>R5.Cyber.11 · Analyser des journaux</figcaption><a class="report" href="comptes-rendus/journaux.pdf">Ouvrir le compte rendu · PDF · 74 Ko <span>↗</span></a></figure><figure><div><img src="comptes-rendus/wazuh.webp" width="1191" height="1684" loading="lazy" alt="SAÉ 5.Cyber.03 · Superviser un SI avec Wazuh"><button class="zoom" aria-label="Agrandir · SAÉ 5.Cyber.03 · Superviser un SI avec Wazuh">＋</button></div><figcaption>SAÉ 5.Cyber.03 · Superviser un SI avec Wazuh</figcaption><a class="report" href="comptes-rendus/wazuh.pdf">Ouvrir le compte rendu · PDF · 74 Ko <span>↗</span></a></figure><figure><div><img src="comptes-rendus/snmp.webp" width="1191" height="1684" loading="lazy" alt="R5.02 · Observer un service avec SNMP"><button class="zoom" aria-label="Agrandir · R5.02 · Observer un service avec SNMP">＋</button></div><figcaption>R5.02 · Observer un service avec SNMP</figcaption><a class="report" href="comptes-rendus/snmp.pdf">Ouvrir le compte rendu · PDF · 74 Ko <span>↗</span></a></figure></div></div><a class="back" href="index.html#categories">← Retour aux compétences</a></div></div></div><a class="next wrap" href="lab.html"><div><small>À suivre &nbsp; / &nbsp; SAÉ 5.01</small><h2>Cyber-Lab virtuel automatisé ↗</h2></div><svg aria-hidden="true" class="board lab" viewBox="0 0 640 405" fill="none"><use href="#mesh"/><g class="wire u0"><path d="M320 116V172L146 258" class="track"/><path d="M320 116V172L146 258" pathLength="100" class="spark"/></g><g class="wire u1"><path d="M320 116V172L494 258" class="track"/><path d="M320 116V172L494 258" pathLength="100" class="spark"/></g><g transform="translate(320 80) scale(1)"><g class="unit"><use href="#blade"/><text transform="matrix(1 .5 -1 .5 0 4)" text-anchor="middle" fill="#fff" font-size="32" font-weight="bold">VM</text></g></g><g transform="translate(146 266) scale(0.83)"><g class="unit u0"><use href="#blade"/><text transform="matrix(1 .5 -1 .5 0 4)" text-anchor="middle" fill="#fff" font-size="32" font-weight="bold">TP 1</text></g></g><g transform="translate(494 266) scale(0.83)"><g class="unit u1"><use href="#blade"/><text transform="matrix(1 .5 -1 .5 0 4)" text-anchor="middle" fill="#fff" font-size="32" font-weight="bold">TP 2</text></g></g></svg></a></main>
+<footer id="contact"><div class="wrap"><small>Contact &nbsp; / &nbsp; Béthune, France</small><h2>Lucas Delbaere<b>.</b></h2>
+<div class="contacts"><a href="https://github.com/Lucas591db">GitHub · @Lucas591db <span>↗</span></a><button class="copyprofile">Copier l’adresse GitHub</button></div>
+<section class="compose" hidden aria-labelledby="write-title">
+<div><h3 id="write-title">Un mot pour moi<b> ?</b></h3><p>Préparez votre message, puis copiez-le pour le partager dans votre messagerie. Aucun envoi automatique.</p></div>
+<form data-endpoint="" novalidate>
+<label><input name="name" autocomplete="name" required minlength="2" maxlength="100" placeholder=" " aria-describedby="hint-name"><span>Votre nom</span><i id="hint-name"></i></label>
+<label><input type="email" name="email" autocomplete="email" required maxlength="250" placeholder=" " aria-describedby="hint-email"><span>Votre e-mail</span><i id="hint-email"></i></label>
+<label><textarea name="message" rows="3" required minlength="10" maxlength="3000" placeholder=" " aria-describedby="hint-message"></textarea><span>Votre message</span><i id="hint-message"></i></label>
+<div><button type="submit" class="btn">Copier le message<span aria-hidden="true">↗</span></button>
+<output aria-live="polite"></output></div><textarea class="fallback" aria-label="Message prêt à copier" readonly hidden></textarea>
+</form></section><div class="finish"><a class="logo" href="index.html" aria-label="Accueil"><svg class="ld" viewBox="0 0 84 44" width="72" height="38" aria-hidden="true"><path d="M10 6v29h23M33 35V9h15a13 13 0 0 1 0 26h-6" stroke="currentColor" fill="none" stroke-width="7" stroke-linejoin="round" pathLength="100"/><path d="M5 4h10v7H5zM38 30h8v10h-8z" fill="#ff754c"/><circle cx="74" cy="34" r="4" fill="#ff754c"/></svg></a><svg viewBox="0 0 800 44" preserveAspectRatio="none" aria-hidden="true"><path d="M800 9H610l-26 26H0" pathLength="100"/></svg><a href="#haut">Haut de page ↑</a></div></div></footer>
+</body></html>

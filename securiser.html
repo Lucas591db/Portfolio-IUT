@@ -1,332 +1,64 @@
-<!DOCTYPE html>
-<html lang="fr">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sécuriser — Portfolio</title>
-  <link rel="stylesheet" href="css/style.css">
-</head>
-<body class="inner-page">
-  <header class="page-hero">
-    <nav class="navbar page-navbar" aria-label="Navigation principale">
-      <a href="index.html" class="logo">Portfolio</a>
-      <div class="nav-links">
-        <a href="administrer.html">Administrer</a>
-        <a href="connecter.html">Connecter</a>
-        <a href="programmer.html">Programmer</a>
-        <a href="securiser.html" class="active">Sécuriser</a>
-        <a href="surveiller.html">Surveiller</a>
-      </div>
-    </nav>
-
-    <section class="page-hero-content">
-      <a href="index.html" class="return-link">← Retour à l’accueil</a>
-      <p class="eyebrow">Protection</p>
-      <h1>Sécuriser</h1>
-      <p class="page-subtitle">Mettre en place des mécanismes de sécurité pour protéger une infrastructure réseau.</p>
-    </section>
-  </header>
-
-  <main class="page-shell">
-    <section class="page-intro">
-
-      <aside class="badge-panel" aria-label="Codes de compétence">
-        <h2>Repères</h2>
-        <div class="badge-list">
-          <span>AC24.01</span>
-          <span>AC24.02</span>
-          <span>AC24.03</span>
-          <span>AC24.04</span>
-          <span>AC24.05</span>
-        </div>
-      </aside>
-    </section>
-
-    <section id="competences" class="inner-section">
-      <div class="section-heading align-left">
-        <p class="eyebrow">Structure</p>
-        <h2>Blocs de compétence</h2>
-        <p>Chaque bloc correspond à une partie de la catégorie. Le contenu est volontairement vide.</p>
-      </div>
-
-      <div class="skill-grid">
-        <article class="skill-card">
-          <div class="skill-topline">
-            <span class="skill-index">01</span>
-            <span class="skill-code">AC24.01</span>
-          </div>
-          <h3>Connaître et appliquer les principes de sécurisation d’un réseau</h3>
-          <div class="empty-zone">
-            <span></span>
-            <p>SAÉ 3.Cyber.03 — Concevoir un réseau informatique sécurisé multi-sites
-
-Ce que j’ai fait :
-J’ai appliqué des bonnes pratiques de base lors de la conception du réseau : segmentation, filtrage et séparation des zones.
-
-Pourquoi je l’ai fait :
-Le but était de concevoir une infrastructure plus robuste face aux accès non autorisés.
-
-Comment je l’ai fait :
-J’ai utilisé des VLAN, des règles de filtrage et une architecture multi-sites avec des zones distinctes.
-
-Mes difficultés :
-Il fallait sécuriser sans empêcher le réseau de fonctionner.
-
-Ce que j’en ai appris :
-J’ai compris qu’une bonne sécurité commence dès la conception de l’architecture.
-
-Ce que je ferais autrement :
-Je ferais une analyse de risques plus complète avant de choisir les règles de sécurité.
-
-SAÉ 3.Cyber.04 — Découverte du pentesting
-
-Ce que j’ai fait :
-J’ai étudié les méthodes utilisées pour identifier les faiblesses d’un système d’information.
-
-Pourquoi je l’ai fait :
-Comprendre les attaques permet de mieux appliquer les bonnes pratiques de sécurité.
-
-Comment je l’ai fait :
-J’ai utilisé des ressources de pentesting, des outils de scan et des bases de vulnérabilités.
-
-Mes difficultés :
-Il fallait rester dans un cadre éthique et ne pas confondre test autorisé et attaque réelle.
-
-Ce que j’en ai appris :
-J’ai appris qu’un test de sécurité doit être encadré, documenté et justifié.
-
-Ce que je ferais autrement :
-Je préparerais une méthodologie de test plus précise avant de lancer les outils.
-
-SAÉ 4.Cyber.01 — Sécuriser un système d’information
-
-Ce que j’ai fait :
-J’ai appliqué des mesures de sécurisation plus avancées, notamment autour des services DNS, Web, ACL, DMZ et recommandations ANSSI.
-
-Pourquoi je l’ai fait :
-Le but était de renforcer la sécurité d’un système d’information déjà conçu.
-
-Comment je l’ai fait :
-J’ai travaillé sur DNSSEC, HTTPS, les en-têtes de sécurité Web, les règles de filtrage et les recommandations de sécurité.
-
-Mes difficultés :
-Il fallait choisir les mesures utiles sans rendre l’infrastructure trop complexe.
-
-Ce que j’en ai appris :
-J’ai appris que sécuriser un SI demande de combiner plusieurs couches de protection.
-
-Ce que je ferais autrement :
-Je créerais une checklist ANSSI complète pour suivre ce qui est appliqué, exclu ou non applicable.</p>
-          </div>
-        </article>
-
-        <article class="skill-card">
-          <div class="skill-topline">
-            <span class="skill-index">02</span>
-            <span class="skill-code">AC24.02</span>
-          </div>
-          <h3>Mettre en place un filtrage réseau adapté</h3>
-          <div class="empty-zone">
-            <span></span>
-            <p>SAÉ 3.Cyber.03 — Concevoir un réseau informatique sécurisé multi-sites
-
-Ce que j’ai fait :
-J’ai mis en place une infrastructure réseau segmentée avec plusieurs VLAN et du filtrage.
-
-Pourquoi je l’ai fait :
-La segmentation permet de limiter les accès entre les zones et de réduire les risques de propagation d’une attaque.
-
-Comment je l’ai fait :
-J’ai configuré les VLAN, les interfaces, le routage et les premières règles de contrôle des flux.
-
-Mes difficultés :
-Il fallait bien comprendre le sens du trafic pour placer les règles au bon endroit.
-
-Ce que j’en ai appris :
-J’ai appris à sécuriser une infrastructure en séparant les rôles des réseaux.
-
-Ce que je ferais autrement :
-Je ferais une matrice des flux avant la configuration.
-
-SAÉ 4.Cyber.01 — Sécuriser un système d’information
-
-Ce que j’ai fait :
-J’ai renforcé la sécurité avec des ACL, des firewalls, une DMZ et des règles plus strictes.
-
-Pourquoi je l’ai fait :
-L’objectif était de bloquer les communications non nécessaires et de mieux protéger les services exposés.
-
-Comment je l’ai fait :
-J’ai appliqué des règles de filtrage sur les interfaces et j’ai limité les flux aux services autorisés.
-
-Mes difficultés :
-Une règle trop stricte pouvait bloquer un service utile.
-
-Ce que j’en ai appris :
-J’ai appris qu’une politique de sécurité doit être testée dans les deux sens de communication.
-
-Ce que je ferais autrement :
-Je testerais chaque règle une par une pour mieux identifier les erreurs.</p>
-          </div>
-        </article>
-
-        <article class="skill-card">
-          <div class="skill-topline">
-            <span class="skill-index">03</span>
-            <span class="skill-code">AC24.03</span>
-          </div>
-          <h3>Sécuriser une infrastructure multi-sites</h3>
-          <div class="empty-zone">
-            <span></span>
-            <p>SAÉ 3.Cyber.03 — Concevoir un réseau informatique sécurisé multi-sites
-
-Ce que j’ai fait :
-J’ai prévu l’intégration de services dans une architecture réseau sécurisée.
-
-Pourquoi je l’ai fait :
-Les services doivent être placés dans des zones adaptées pour éviter d’exposer inutilement le réseau interne.
-
-Comment je l’ai fait :
-J’ai utilisé des zones réseau séparées, comme les VLAN et la DMZ, pour organiser les accès aux services.
-
-Mes difficultés :
-Il fallait choisir où placer les services pour qu’ils soient accessibles sans être trop exposés.
-
-Ce que j’en ai appris :
-J’ai appris que la sécurité d’un service dépend aussi de son emplacement dans l’architecture.
-
-Ce que je ferais autrement :
-Je ferais un schéma des services avec les flux autorisés vers chacun.
-
-SAÉ 4.Cyber.01 — Sécuriser un système d’information
-
-Ce que j’ai fait :
-J’ai sécurisé les services DNS et Web avec DNSSEC et HTTPS/TLS.
-
-Pourquoi je l’ai fait :
-Le DNS et le Web sont des services importants qui peuvent être ciblés par des attaques.
-
-Comment je l’ai fait :
-J’ai installé et configuré BIND9, signé la zone DNS avec DNSSEC, puis configuré Apache en HTTPS avec un certificat et des en-têtes de sécurité.
-
-Mes difficultés :
-La configuration demandait de la rigueur, notamment pour les chemins de fichiers, les certificats et les clés DNSSEC.
-
-Ce que j’en ai appris :
-J’ai appris qu’un service sécurisé doit être testé, signé ou chiffré selon son rôle.
-
-Ce que je ferais autrement :
-Je vérifierais la configuration avec davantage d’outils comme sslscan, nmap ou dig +dnssec.</p>
-          </div>
-        </article>
-
-        <article class="skill-card">
-          <div class="skill-topline">
-            <span class="skill-index">04</span>
-            <span class="skill-code">AC24.04</span>
-          </div>
-          <h3>Prendre en compte des recommandations de sécurité</h3>
-          <div class="empty-zone">
-            <span></span>
-            <p>SAÉ 4.Cyber.01 — Sécuriser un système d’information
-
-Ce que j’ai fait :
-J’ai utilisé TLS pour sécuriser le Web et DNSSEC pour garantir l’intégrité des réponses DNS.
-
-Pourquoi je l’ai fait :
-TLS permet de chiffrer les échanges Web, tandis que DNSSEC permet de vérifier que les réponses DNS n’ont pas été modifiées.
-
-Comment je l’ai fait :
-J’ai généré un certificat pour Apache, activé HTTPS, généré des clés DNSSEC et signé la zone DNS.
-
-Mes difficultés :
-J’ai dû comprendre la différence entre les clés DNSSEC, notamment la ZSK et la KSK.
-
-Ce que j’en ai appris :
-J’ai appris que les outils cryptographiques doivent être choisis selon le besoin : confidentialité, intégrité ou authentification.
-
-Ce que je ferais autrement :
-Je comparerais mieux les algorithmes, tailles de clés et recommandations avant de choisir la configuration.</p>
-          </div>
-        </article>
-
-        <article class="skill-card">
-          <div class="skill-topline">
-            <span class="skill-index">05</span>
-            <span class="skill-code">AC24.05</span>
-          </div>
-          <h3>Tester, analyser et améliorer la sécurité d’une solution</h3>
-          <div class="empty-zone">
-            <span></span>
-            <p>SAÉ 3.Cyber.04 — Découverte du pentesting
-
-Ce que j’ai fait :
-J’ai étudié plusieurs types d’attaque comme le scan de ports, l’ARP spoofing, le Man-in-the-Middle et les attaques sur les services.
-
-Pourquoi je l’ai fait :
-Connaître les attaques permet de mieux comprendre les risques et de proposer des protections adaptées.
-
-Comment je l’ai fait :
-J’ai utilisé des outils de pentesting, des ressources techniques et des bases de vulnérabilités pour analyser les risques.
-
-Mes difficultés :
-Il fallait comprendre la logique des attaques sans sortir du cadre légal et pédagogique.
-
-Ce que j’en ai appris :
-J’ai appris qu’une attaque exploite souvent une mauvaise configuration ou un service insuffisamment protégé.
-
-Ce que je ferais autrement :
-Je préparerais un tableau “attaque → impact → remédiation” pour mieux organiser l’analyse.
-
-SAÉ 4.Cyber.01 — Sécuriser un système d’information
-
-Ce que j’ai fait :
-J’ai identifié des attaques possibles contre notre infrastructure, comme le MITM, les attaques DNS, les attaques Web et les erreurs de filtrage.
-
-Pourquoi je l’ai fait :
-Cela permettait de justifier les mesures de sécurité mises en place.
-
-Comment je l’ai fait :
-J’ai relié les attaques possibles aux solutions : HTTPS contre l’interception, DNSSEC contre la modification des réponses DNS, ACL contre les accès non autorisés.
-
-Mes difficultés :
-Certaines attaques étaient seulement envisagées et pas toujours réalisées en pratique.
-
-Ce que j’en ai appris :
-J’ai compris qu’il faut distinguer un risque théorique d’un risque réellement testé.
-
-Ce que je ferais autrement :
-Je réaliserais plus de tests pratiques pour prouver les failles et les corrections.</p>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section class="inner-section evidence-section">
-      <div class="evidence-card">
-        <div>
-          <p class="eyebrow">Preuves</p>
-          <h2>Documents et traces</h2>
-        </div>
-        <p>Espace réservé pour ajouter plus tard des captures, fichiers, liens ou explications.</p>
-      </div>
-    </section>
-
-    <section class="inner-section conclusion-section">
-      <div class="section-heading">
-        <p class="eyebrow">Bilan</p>
-        <h2>Résumé à compléter</h2>
-        <p>La compétence Sécuriser a été développée à travers plusieurs SAÉ, notamment la conception d’un réseau sécurisé multi-sites, la découverte du pentesting et la sécurisation d’un système d’information. J’ai travaillé sur la segmentation réseau, les ACL, les firewalls, la DMZ, DNSSEC, HTTPS/TLS et les recommandations de sécurité.
-
-Ces projets m’ont permis de comprendre que la cybersécurité doit être pensée dès la conception de l’infrastructure. Il ne suffit pas d’ajouter des protections à la fin : il faut réfléchir aux flux autorisés, aux services exposés, aux risques d’attaque et aux moyens de limiter l’impact d’un incident.
-
-J’ai aussi compris que chaque mesure de sécurité doit être justifiée et testée. La principale difficulté a été de trouver un équilibre entre sécurité et fonctionnement du réseau. Si je devais refaire ce travail, je mettrais en place une analyse de risques plus complète et une matrice de flux dès le début.</p>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <p>© 2026 — Portfolio personnel</p>
-  </footer>
-</body>
-</html>
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sécuriser · Lucas Delbaere — BUT R&amp;T 3ᵉ année</title>
+<meta name="description" content="Sécuriser · Lucas Delbaere, étudiant en troisième année de BUT Réseaux et Télécommunications, parcours Cybersécurité à l’IUT de Béthune.">
+<meta name="theme-color" content="#080b0f"><link rel="icon" href="icon.svg"><link rel="preload" href="space.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="css/style.css"><script defer src="site.js"></script><link rel="stylesheet" href="css/edition.css"><script defer src="edition.js"></script>
+<script>document.documentElement.classList.add('recovering')
+try{if(!location.hash && !sessionStorage.getItem('ld:seen') && false){document.documentElement.classList.add('opening');sessionStorage.setItem('ld:seen','1')}}catch{}
+try{if(localStorage.getItem('ld:theme')==='day')document.documentElement.dataset.tone='day'}catch{}</script></head>
+<body id="haut" data-page="securiser"><svg width="0" height="0" class="defs" aria-hidden="true"><defs>
+<linearGradient id="top" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#859097"/><stop offset=".35" stop-color="#515b67"/><stop offset=".7" stop-color="#242b33"/><stop offset="1" stop-color="#0e151a"/></linearGradient>
+<linearGradient id="edge"><stop stop-color="#111820"/><stop offset="1" stop-color="#48525e"/></linearGradient>
+<linearGradient id="fire" x2="0" y2="1"><stop stop-color="#ffb57d"/><stop offset=".65" stop-color="#ff693d"/><stop offset="1" stop-color="#be330b"/></linearGradient>
+<pattern id="vents" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.8" fill="#060b10"/></pattern>
+<pattern id="stripe" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><path d="M1 0v8" stroke="#fd8e64" stroke-width="2"/></pattern>
+<pattern id="grid" width="80" height="40" patternUnits="userSpaceOnUse"><path d="M0 0L80 40M0 40L80 0" fill="none" stroke="#a8bfce" stroke-opacity=".18"/></pattern>
+<radialGradient id="fade"><stop stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
+<mask id="floor"><rect width="640" height="390" fill="url(#fade)"/></mask>
+<g id="mesh"><rect width="640" height="390" fill="url(#grid)" mask="url(#floor)"/><path d="M18 45h14m-7-7v14M608 45h14m-7-7v14M18 345h14m-7-7v14M608 345h14m-7-7v14" stroke="#839097"/></g>
+<g id="blade" stroke-linejoin="round" stroke-width=".95">
+<path d="M-120 0 0 60 120 0V24L0 84l-120-60z" fill="#090e14" stroke="#86929d"/>
+<path d="M-120 0 0 60v24l-120-60z" fill="url(#edge)" stroke="#77848e"/>
+<path d="M-120 0 0-60 120 0 0 60z" fill="url(#top)" stroke="#b8c2c9"/>
+<g transform="matrix(1 .5 -1 .5 0 -60)"><rect x="7" y="7" width="106" height="106" rx="4" fill="url(#vents)" stroke="#adb9c4"/>
+<path d="M12 14h16m64 91h16" stroke="#ff9262" stroke-width="3"/></g>
+<path d="M-116 14l108 54M5 68l107-54" stroke="#091015" stroke-width="7"/>
+<path d="M-113 15l6 3M8 66l6-3" stroke="#ff8b59" stroke-width="3"/><path d="M-103 20l6 3M18 61l6-3" stroke="#828e9b" stroke-width="3"/><path d="M-93 25l6 3M28 56l6-3" stroke="#828e9b" stroke-width="3"/><path d="M-83 30l6 3M38 51l6-3" stroke="#828e9b" stroke-width="3"/><path d="M-73 35l6 3M48 46l6-3" stroke="#ff8b59" stroke-width="3"/><path d="M-63 40l6 3M58 41l6-3" stroke="#828e9b" stroke-width="3"/><path d="M-53 45l6 3M68 36l6-3" stroke="#828e9b" stroke-width="3"/><path d="M-43 50l6 3M78 31l6-3" stroke="#828e9b" stroke-width="3"/><path d="M-33 55l6 3M88 26l6-3" stroke="#ff8b59" stroke-width="3"/><path d="M-23 60l6 3M98 21l6-3" stroke="#828e9b" stroke-width="3"/><path d="M-13 65l6 3M108 16l6-3" stroke="#828e9b" stroke-width="3"/>
+<path class="rim" d="M-117 21 0 80 117 21" fill="none" stroke-width="3"/></g>
+<g id="tower"><path d="M-60-30 0-60 60-30V50L0 80 -60 50z" fill="#11161b" stroke="#abb8c0"/>
+<path d="M-60-30 0 0v80l-60-30z" fill="url(#edge)"/>
+<path d="M-60-30 0-60 60-30 0 0z" fill="url(#top)" stroke="#a1b2c2"/>
+<path d="M-49-30 0-54 49-30 0-6z" fill="url(#vents)"/>
+<path d="M-53 -18l47 23m12 0 47-23" stroke="#ff8255" stroke-width="4" stroke-dasharray="4 4"/><path d="M-53 -7l47 23m12 0 47-23" stroke="#a5b1bf" stroke-width="4" stroke-dasharray="4 4"/><path d="M-53 4l47 23m12 0 47-23" stroke="#a5b1bf" stroke-width="4" stroke-dasharray="4 4"/><path d="M-53 15l47 23m12 0 47-23" stroke="#a5b1bf" stroke-width="4" stroke-dasharray="4 4"/><path d="M-53 26l47 23m12 0 47-23" stroke="#ff8255" stroke-width="4" stroke-dasharray="4 4"/><path d="M-53 37l47 23m12 0 47-23" stroke="#a5b1bf" stroke-width="4" stroke-dasharray="4 4"/></g>
+<g id="desk"><path d="M-38 62 0 44 38 62 0 80z" fill="url(#top)" stroke="#b2bec6"/><path d="M-10 57V0h19v66Z" fill="#63717b"/>
+<path d="M-80-90 80-10v95L-80 5z" fill="#080b10" stroke="#afb8c1" stroke-width="3"/>
+<path d="M-73-79 73-6v78L-73 0z" fill="url(#top)"/>
+<path d="M-23-32 0-8-23-6M6 4l21 11" fill="none" stroke="#ff8255" stroke-width="6"/></g>
+<g id="db"><path d="M-68 32v21a68 27 0 0 0 136 0v-21" fill="url(#edge)" stroke="#909eaa"/><ellipse cy="32" rx="68" ry="27" stroke="#cdd4db" fill="url(#top)"/><path d="M-56 52q48 23 112 0" stroke="#ff8153" fill="none" stroke-width="3"/><path d="M-68 5v21a68 27 0 0 0 136 0v-21" fill="url(#edge)" stroke="#909eaa"/><ellipse cy="5" rx="68" ry="27" stroke="#cdd4db" fill="url(#top)"/><path d="M-56 25q48 23 112 0" stroke="#ff8153" fill="none" stroke-width="3"/><path d="M-68 -22v21a68 27 0 0 0 136 0v-21" fill="url(#edge)" stroke="#909eaa"/><ellipse cy="-22" rx="68" ry="27" stroke="#cdd4db" fill="url(#top)"/><path d="M-56 -2q48 23 112 0" stroke="#ff8153" fill="none" stroke-width="3"/><path d="M-68 -49v21a68 27 0 0 0 136 0v-21" fill="url(#edge)" stroke="#909eaa"/><ellipse cy="-49" rx="68" ry="27" stroke="#cdd4db" fill="url(#top)"/><path d="M-56 -29q48 23 112 0" stroke="#ff8153" fill="none" stroke-width="3"/>
+<ellipse cy="-49" rx="48" ry="17" stroke="#ffa278" fill="url(#vents)"/></g>
+</defs></svg><a class="skip" href="#contenu">Aller au contenu</a>
+<header><div class="wrap bar">
+<a class="logo" href="index.html" aria-label="Lucas Delbaere, accueil"><svg class="ld" viewBox="0 0 84 44" width="72" height="38" aria-hidden="true"><path d="M10 6v29h23M33 35V9h15a13 13 0 0 1 0 26h-6" stroke="currentColor" fill="none" stroke-width="7" stroke-linejoin="round" pathLength="100"/><path d="M5 4h10v7H5zM38 30h8v10h-8z" fill="#ff754c"/><circle cx="74" cy="34" r="4" fill="#ff754c"/></svg></a>
+<nav id="nav" aria-label="Navigation principale"><a href="index.html" >Accueil</a><a href="stage.html" >Stage</a><a href="index.html#categories" aria-current="page">Compétences</a><a href="travaux.html?vue=sae" >SAÉ</a><a href="travaux.html" >Ressources</a><i></i></nav>
+<div class="bar-tools">
+<button class="tone" aria-label="Activer le thème clair" title="Activer le thème clair" type="button">
+<svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><g><circle cx="12" cy="12" r="4.3"/><path d="M12 1V4M12 20V23M1 12H4M20 12H23M4 4L6 6M18 18L20 20M4 20L6 18M18 6L20 4"/></g><path d="M20.7 14.3A9 9 0 0 1 9.7 3.1a9 9 0 1 0 11 11.2Z"/></svg></button>
+<button id="menu" aria-haspopup="dialog" aria-label="Menu principal" aria-expanded="false" aria-controls="directory">Menu <span></span></button></div><a class="contact" href="#contact">Contact <span>↘</span></a></div><div class="progress"></div></header>
+<dialog id="directory" aria-label="Menu principal">
+<div class="wrap"><div class="cap"><svg class="ld" viewBox="0 0 84 44" width="72" height="38" aria-hidden="true"><path d="M10 6v29h23M33 35V9h15a13 13 0 0 1 0 26h-6" stroke="currentColor" fill="none" stroke-width="7" stroke-linejoin="round" pathLength="100"/><path d="M5 4h10v7H5zM38 30h8v10h-8z" fill="#ff754c"/><circle cx="74" cy="34" r="4" fill="#ff754c"/></svg><button type="button" class="exit" autofocus>Fermer <span>×</span></button></div>
+<div class="directory-links"><a href="index.html" style="--order:0"><em>01</em><span>Accueil</span><b>↗</b></a><a href="stage.html" style="--order:1"><em>02</em><span>Stage</span><b>↗</b></a><a href="index.html#categories" style="--order:2"><em>03</em><span>Compétences</span><b>↗</b></a><a href="travaux.html?vue=sae" style="--order:3"><em>04</em><span>SAÉ</span><b>↗</b></a><a href="travaux.html" style="--order:4"><em>05</em><span>Ressources</span><b>↗</b></a><a href="index.html#projets" style="--order:5"><em>06</em><span>Projets</span><b>↗</b></a><a href="index.html#profil" style="--order:6"><em>07</em><span>Profil</span><b>↗</b></a><a href="#contact" style="--order:7"><em>08</em><span>Contact</span><b>↗</b></a></div>
+<div class="cap"><small>Lucas Delbaere</small><a href="https://github.com/Lucas591db">GitHub ↗</a></div></div></dialog><main id="contenu"><div class="wrap intro split"><div><small>Compétence 04 &nbsp; / &nbsp; Analyses personnelles</small><h1>Sécuriser<b>.</b></h1><p>Le Cyber-Lab doit laisser les étudiants travailler ensemble, tout en séparant les groupes. Sur quelle interface vérifier la règle qui décide du passage d’un échange ?</p><a class="under" href="#securiser-ac24.02-sae-5.01">Lire l’analyse · AC24.02 ↓</a></div><div class="visual"><figure class="console securiser" data-state="0"><figcaption>Schéma de principe · Séparation des usages</figcaption><svg aria-hidden="true" class="board securiser" viewBox="0 0 640 405" fill="none"><use href="#mesh"/><g class="island u0"><path d="M36 216l117-59 117 59-117 59z" fill="url(#stripe)" stroke="#ff9567" stroke-width="2" stroke-dasharray="6 4"/><g transform="translate(153 168) scale(0.57)"><g class="unit"><use href="#desk"/></g></g><text class="svg-note" x="153" y="307" text-anchor="middle">Postes</text></g><g class="island u1"><path d="M203 110l117-59 117 59-117 59z" fill="#282e37" stroke="#ff9567" stroke-width="2" stroke-dasharray="2 3"/><g transform="translate(320 62) scale(0.57)"><g class="unit"><use href="#tower"/></g></g><text class="svg-note" x="320" y="201" text-anchor="middle">Services</text></g><g class="island u2"><path d="M367 244l117-59 117 59-117 59z" fill="url(#vents)" stroke="#ff9567" stroke-width="2" stroke-dasharray="0"/><g transform="translate(484 196) scale(0.57)"><g class="unit"><use href="#db"/></g></g><text class="svg-note" x="484" y="335" text-anchor="middle">Gestion</text></g></svg><div class="choices"><button type="button" aria-pressed="true" data-choice="0">Postes</button><button type="button" aria-pressed="false" data-choice="1">Services</button><button type="button" aria-pressed="false" data-choice="2">Gestion</button></div><div class="panels" aria-live="polite"><div class="panel"><strong>Postes · </strong>Les postes ont besoin de joindre certains services. La liste de ces besoins guide le filtrage. <a href="#securiser-ac24.02-sae-3.cyber.03">Exemple ↗</a></div><div class="panel"><strong>Services · </strong>Une zone dédiée limite les échanges entre les services exposés et les postes internes. <a href="#securiser-ac24.03-sae-3.cyber.03">Exemple ↗</a></div><div class="panel"><strong>Gestion · </strong>Dans le Cyber-Lab, les étudiants doivent rester séparés des interfaces qui administrent les machines. <a href="#securiser-ac24.01-sae-5.01">Exemple ↗</a></div></div></figure></div></div>
+<div class="paper"><div class="wrap reading"><aside><details open><summary>Repères <span></span></summary><a href="#AC24.01">AC24.01</a><a href="#AC24.02">AC24.02</a><a href="#AC24.03">AC24.03</a><a href="#AC24.04">AC24.04</a><a href="#AC24.05">AC24.05</a><a href="#bilan">Bilan</a></details>
+<a class="back" href="index.html#categories">← Retour aux compétences</a><div class="track-title"></div></aside><div class="prose"><section id="AC24.01"><h2><em>AC24.01</em> Connaître et appliquer les principes de sécurisation d’un réseau</h2><div class="jump"><em>Accès direct</em><a href="#securiser-ac24.01-r5.cyber.12">R5.Cyber.12</a><a href="#securiser-ac24.01-sae-5.01">SAÉ 5.01</a><a href="#securiser-ac24.01-sae-3.cyber.03">SAÉ 3.Cyber.03</a><a href="#securiser-ac24.01-sae-3.cyber.04">SAÉ 3.Cyber.04</a><a href="#securiser-ac24.01-sae-4.cyber.01">SAÉ 4.Cyber.01</a></div><article class="semester" id="securiser-ac24.01-r5.cyber.12"><h3>R5.Cyber.12 — Normes, standards et analyse de risques</h3><div class="links-s5"><a class="copylink" href="#securiser-ac24.01-r5.cyber.12">Copier le lien ↗</a><a class="report" href="comptes-rendus/risques.pdf">Ouvrir le compte rendu · PDF · 74 Ko <span>↗</span></a></div><h4>Ce que j’ai fait :</h4><p data-original>J’ai analysé le scénario fictif de MedData, une entreprise qui gère des dossiers médicaux pour plusieurs cliniques.</p><h4>Pourquoi je l’ai fait :</h4><p data-original>L’exercice demandait d’expliquer comment un courriel frauduleux pouvait finir par perturber l’accès aux dossiers et retarder les soins.</p><h4>Comment je l’ai fait :</h4><p data-original>J’ai distingué la menace, les faiblesses humaines et organisationnelles et les conséquences possibles pour les utilisateurs. J’ai ensuite proposé des mesures de prévention et de reprise.</p><p data-add>Dans ce scénario fictif, le courriel est le point de départ. Le risque pour la clinique se mesure aussi au temps pendant lequel une équipe ne peut plus consulter un dossier.</p><h4>Mes difficultés :</h4><p data-original>Le point délicat était de ne pas confondre le message frauduleux, la faiblesse qu’il exploite et le dommage subi par les cliniques.</p><h4>Ce que j’en ai appris :</h4><p data-original>J’ai compris pourquoi la disponibilité des données doit faire partie de l’analyse de sécurité au même titre que leur confidentialité.</p><h4>Ce que je ferais autrement :</h4><p data-original>Je présenterais chaque risque avec un exemple de conséquence concrète pour un service et un moyen de vérifier que la protection fonctionne.</p></article><article class="semester" id="securiser-ac24.01-sae-5.01"><h3>SAÉ 5.01 — Concevoir, réaliser et présenter une solution technique · Cyber-Lab virtuel automatisé</h3><div class="links-s5"><a class="copylink" href="#securiser-ac24.01-sae-5.01">Copier le lien ↗</a><a class="report" href="comptes-rendus/lab.pdf">Ouvrir le compte rendu · PDF · 74 Ko <span>↗</span></a><a class="subject" href="lab.html">Sujet et schéma ↗</a></div><h4>Ce que j’ai fait :</h4><p data-original>J’ai travaillé sur les limites d’accès entre les environnements du Cyber-Lab.</p><h4>Pourquoi je l’ai fait :</h4><p data-original>Les manipulations d’un groupe peuvent perturber le <abbr title="Travaux pratiques">TP</abbr> d’un autre groupe si tous partagent le même réseau.</p><h4>Comment je l’ai fait :</h4><p data-original>Nous avons prévu une zone par groupe et une zone d’administration distincte. La communication avec les services de gestion doit rester réservée aux personnes qui en ont besoin.</p><h4>Mes difficultés :</h4><p data-original>Les captures montraient les interfaces de deux TP dans pfSense. Il restait à faire le lien entre ces interfaces et les machines réellement utilisées par les étudiants avant de conclure sur leur séparation.</p><h4>Ce que j’en ai appris :</h4><p data-original>J’ai appris à identifier les usages de chaque zone avant de définir les communications qu’elle doit autoriser.</p><h4>Ce que je ferais autrement :</h4><p data-original>Je commencerais par un schéma indiquant pour chaque utilisateur les services dont il a réellement besoin.</p><p data-add>Pour une séance, je distinguerais l’utilisation de la machine, le suivi du TP et l’administration de l’hyperviseur. Chacun de ces usages correspond à des droits différents.</p></article><div class="course-title"><em>R5.Cyber.09</em> Architectures sécurisées</div><article id="securiser-ac24.01-sae-3.cyber.03"><h3>SAÉ 3.Cyber.03 — Concevoir un réseau informatique sécurisé multi-sites</h3><a class="copylink" href="#securiser-ac24.01-sae-3.cyber.03">Copier le lien ↗</a><a class="to-s5" href="#AC24.01">Retour à l’AC ↑</a><h4>Ce que j’ai fait :</h4><p data-original>J’ai appliqué des bonnes pratiques de base lors de la conception du réseau : segmentation, filtrage et séparation des zones.</p><h4>Pourquoi je l’ai fait :</h4><p data-original>Le but était de concevoir une infrastructure plus robuste face aux accès non autorisés.</p><p data-add>Par exemple, deux services peuvent partager les mêmes équipements physiques sans avoir les mêmes besoins d’accès. Les distinguer permet de décrire les communications utiles avant de définir le filtrage.</p><h4>Comment je l’ai fait :</h4><p data-original>J’ai utilisé des <abbr title="Réseau local virtuel qui sépare des groupes d’équipements">VLAN</abbr>, des règles de filtrage et une architecture multi-sites avec des zones distinctes.</p><h4>Mes difficultés :</h4><p data-original>Il fallait sécuriser sans empêcher le réseau de fonctionner.</p><h4>Ce que j’en ai appris :</h4><p data-original>J’ai compris qu’une bonne sécurité commence dès la conception de l’architecture.</p><h4>Ce que je ferais autrement :</h4><p data-original>Je ferais une analyse de risques plus complète avant de choisir les règles de sécurité.</p></article><article id="securiser-ac24.01-sae-3.cyber.04"><h3>SAÉ 3.Cyber.04 — Découverte du pentesting</h3><a class="copylink" href="#securiser-ac24.01-sae-3.cyber.04">Copier le lien ↗</a><a class="to-s5" href="#AC24.01">Retour à l’AC ↑</a><h4>Ce que j’ai fait :</h4><p data-original>J’ai étudié les méthodes utilisées pour identifier les faiblesses d’un système d’information.</p><h4>Pourquoi je l’ai fait :</h4><p data-original>Comprendre les attaques permet de mieux appliquer les bonnes pratiques de sécurité.</p><h4>Comment je l’ai fait :</h4><p data-original>J’ai utilisé des ressources de pentesting, des outils de scan et des bases de vulnérabilités.</p><h4>Mes difficultés :</h4><p data-original>Il fallait rester dans un cadre éthique et ne pas confondre test autorisé et attaque réelle.</p><h4>Ce que j’en ai appris :</h4><p data-original>J’ai appris qu’un test de sécurité doit être encadré, documenté et justifié.</p><p data-add>Le périmètre du <abbr title="Travaux pratiques">TP</abbr> fixe les systèmes concernés et les observations autorisées. Cette information doit rester avec le compte rendu pour que les conclusions soient interprétées dans leur contexte.</p><h4>Ce que je ferais autrement :</h4><p data-original>Je préparerais une méthodologie de test plus précise avant de lancer les outils.</p></article><article id="securiser-ac24.01-sae-4.cyber.01"><h3>SAÉ 4.Cyber.01 — Sécuriser un système d’information</h3><a class="copylink" href="#securiser-ac24.01-sae-4.cyber.01">Copier le lien ↗</a><a class="to-s5" href="#AC24.01">Retour à l’AC ↑</a><h4>Ce que j’ai fait :</h4><p data-original>J’ai appliqué des mesures de sécurisation plus avancées, notamment autour des services <abbr title="Système de noms de domaine">DNS</abbr>, Web, <abbr title="Liste de contrôle des accès">ACL</abbr>, <abbr title="Zone démilitarisée, dédiée aux services exposés">DMZ</abbr> et recommandations <abbr title="Agence nationale de la sécurité des systèmes d’information">ANSSI</abbr>.</p><h4>Pourquoi je l’ai fait :</h4><p data-original>Le but était de renforcer la sécurité d’un système d’information déjà conçu.</p><h4>Comment je l’ai fait :</h4><p data-original>J’ai travaillé sur <abbr title="Extensions de sécurité du DNS pour vérifier les données signées">DNSSEC</abbr>, <abbr title="HTTP protégé par une connexion chiffrée">HTTPS</abbr>, les en-têtes de sécurité Web, les règles de filtrage et les recommandations de sécurité.</p><h4>Mes difficultés :</h4><p data-original>Il fallait choisir les mesures utiles sans rendre l’infrastructure trop complexe.</p><h4>Ce que j’en ai appris :</h4><p data-original>J’ai appris que sécuriser un SI demande de combiner plusieurs couches de protection.</p><h4>Ce que je ferais autrement :</h4><p data-original>Je créerais une checklist ANSSI complète pour suivre ce qui est appliqué, exclu ou non applicable.</p><p data-add>Pour chacune des recommandations de l’Agence nationale de la sécurité des systèmes d’information (ANSSI), je préciserais le service concerné et la justification du statut retenu. Une mesure non applicable serait ainsi distinguée d’une vérification encore à faire.</p></article></section><section id="AC24.02"><h2><em>AC24.02</em> Mettre en place un filtrage réseau adapté</h2><div class="jump"><em>Accès direct</em><a href="#securiser-ac24.02-sae-5.01">SAÉ 5.01</a><a href="#securiser-ac24.02-sae-3.cyber.03">SAÉ 3.Cyber.03</a><a href="#securiser-ac24.02-sae-4.cyber.01">SAÉ 4.Cyber.01</a></div><article class="semester" id="securiser-ac24.02-sae-5.01"><h3>SAÉ 5.01 — Concevoir, réaliser et présenter une solution technique · Cyber-Lab virtuel automatisé</h3><div class="links-s5"><a class="copylink" href="#securiser-ac24.02-sae-5.01">Copier le lien ↗</a><a class="report" href="comptes-rendus/lab.pdf">Ouvrir le compte rendu · PDF · 74 Ko <span>↗</span></a><a class="subject" href="lab.html">Sujet et schéma ↗</a></div><h4>Ce que j’ai fait :</h4><p data-original>J’ai participé à la préparation d’une matrice de filtrage pour le Cyber-Lab.</p><h4>Pourquoi je l’ai fait :</h4><p data-original>L’équipe devait définir quels échanges sont nécessaires à une séance et lesquels doivent rester impossibles.</p><h4>Comment je l’ai fait :</h4><p data-original>J’ai étudié les règles visibles sur les deux interfaces de <abbr title="Travaux pratiques">TP</abbr> dans pfSense. Chaque liste distingue les accès au pare-feu, aux réseaux protégés et les échanges du groupe concerné.</p><h4>Mes difficultés :</h4><p data-original>En passant d’une interface à l’autre, les groupes source changeaient. Pour interpréter une règle, il fallait repartir de la machine qui lançait la communication et retrouver l’interface par laquelle elle arrivait. La matrice ne contenait pas encore les résultats des essais.</p><h4>Ce que j’en ai appris :</h4><p data-original>J’ai appris à décrire une règle avec sa source, sa destination, le service concerné et la décision attendue.</p><h4>Ce que je ferais autrement :</h4><p data-original>J’ajouterais à chaque ligne de la matrice le résultat observé et le journal correspondant une fois la règle appliquée.</p><p data-add>L’heure sert à rapprocher l’essai du journal du pare-feu. Si ces éléments ne permettent pas de trancher, la vérification doit rester indiquée comme non concluante.</p></article><div class="course-title"><em>R5.Cyber.09</em> Architectures sécurisées</div><article id="securiser-ac24.02-sae-3.cyber.03"><h3>SAÉ 3.Cyber.03 — Concevoir un réseau informatique sécurisé multi-sites</h3><a class="copylink" href="#securiser-ac24.02-sae-3.cyber.03">Copier le lien ↗</a><a class="to-s5" href="#AC24.02">Retour à l’AC ↑</a><h4>Ce que j’ai fait :</h4><p data-original>J’ai mis en place une infrastructure réseau segmentée avec plusieurs <abbr title="Réseau local virtuel qui sépare des groupes d’équipements">VLAN</abbr> et du filtrage.</p><h4>Pourquoi je l’ai fait :</h4><p data-original>La segmentation permet de limiter les accès entre les zones et de réduire les risques de propagation d’une attaque.</p><h4>Comment je l’ai fait :</h4><p data-original>J’ai configuré les VLAN, les interfaces, le routage et les premières règles de contrôle des flux.</p><h4>Mes difficultés :</h4><p data-original>Il fallait bien comprendre le sens du trafic pour placer les règles au bon endroit.</p><p data-add>Une communication peut être décrite du point de vue du poste ou de celui du routeur. Pour lever cette ambiguïté, la matrice doit faire apparaître la zone d’origine et celle de destination avant le nom de la règle.</p><h4>Ce que j’en ai appris :</h4><p data-original>J’ai appris à sécuriser une infrastructure en séparant les rôles des réseaux.</p><h4>Ce que je ferais autrement :</h4><p data-original>Je ferais une matrice des flux avant la configuration.</p></article><article id="securiser-ac24.02-sae-4.cyber.01"><h3>SAÉ 4.Cyber.01 — Sécuriser un système d’information</h3><a class="copylink" href="#securiser-ac24.02-sae-4.cyber.01">Copier le lien ↗</a><a class="to-s5" href="#AC24.02">Retour à l’AC ↑</a><h4>Ce que j’ai fait :</h4><p data-original>J’ai renforcé la sécurité avec des <abbr title="Liste de contrôle des accès">ACL</abbr>, des firewalls, une <abbr title="Zone démilitarisée, dédiée aux services exposés">DMZ</abbr> et des règles plus strictes.</p><h4>Pourquoi je l’ai fait :</h4><p data-original>L’objectif était de bloquer les communications non nécessaires et de mieux protéger les services exposés.</p><h4>Comment je l’ai fait :</h4><p data-original>J’ai appliqué des règles de filtrage sur les interfaces et j’ai limité les flux aux services autorisés.</p><h4>Mes difficultés :</h4><p data-original>Une règle trop stricte pouvait bloquer un service utile.</p><h4>Ce que j’en ai appris :</h4><p data-original>J’ai appris qu’une politique de sécurité doit être testée dans les deux sens de communication.</p><h4>Ce que je ferais autrement :</h4><p data-original>Je testerais chaque règle une par une pour mieux identifier les erreurs.</p><p data-add>Je conserverais un test de référence pour le service concerné. Après chaque modification, je pourrais vérifier qu’il reste utilisable depuis le réseau prévu et comparer le résultat avec la règle qui vient de changer.</p></article></section><section id="AC24.03"><h2><em>AC24.03</em> Sécuriser une infrastructure multi-sites</h2><div class="jump"><em>Accès direct</em><a href="#securiser-ac24.03-r5.04">R5.04</a><a href="#securiser-ac24.03-sae-3.cyber.03">SAÉ 3.Cyber.03</a><a href="#securiser-ac24.03-sae-4.cyber.01">SAÉ 4.Cyber.01</a></div><article class="semester" id="securiser-ac24.03-r5.04"><h3>R5.04 — Cycle de vie d’un projet informatique · Dossier d’exploitation sous Git</h3><div class="links-s5"><a class="copylink" href="#securiser-ac24.03-r5.04">Copier le lien ↗</a><a class="subject" href="git.html">Sujet et schéma ↗</a></div><h4>Sujet</h4><p>Préserver la séparation des flux entre bâtiments</p><h4>Objectifs</h4><p>Identifier les <abbr title="Réseau local virtuel qui sépare des groupes d’équipements">VLAN</abbr> transportés sur la liaison entre SW1 et SW2. Le sujet traite de deux bâtiments sur un même site et demande de distinguer les accès invités des usages internes.</p></article><div class="course-title"><em>R5.Cyber.09</em> Architectures sécurisées</div><article id="securiser-ac24.03-sae-3.cyber.03"><h3>SAÉ 3.Cyber.03 — Concevoir un réseau informatique sécurisé multi-sites</h3><a class="copylink" href="#securiser-ac24.03-sae-3.cyber.03">Copier le lien ↗</a><a class="to-s5" href="#AC24.03">Retour à l’AC ↑</a><h4>Ce que j’ai fait :</h4><p data-original>J’ai prévu l’intégration de services dans une architecture réseau sécurisée.</p><h4>Pourquoi je l’ai fait :</h4><p data-original>Les services doivent être placés dans des zones adaptées pour éviter d’exposer inutilement le réseau interne.</p><h4>Comment je l’ai fait :</h4><p data-original>J’ai utilisé des zones réseau séparées, comme les <abbr title="Réseau local virtuel qui sépare des groupes d’équipements">VLAN</abbr> et la <abbr title="Zone démilitarisée, dédiée aux services exposés">DMZ</abbr>, pour organiser les accès aux services.</p><p data-add>Une zone démilitarisée (DMZ) permet de séparer les services exposés des postes internes. Cette distinction aide à expliquer pourquoi un service peut être rendu accessible sans ouvrir la même communication vers tout le réseau.</p><h4>Mes difficultés :</h4><p data-original>Il fallait choisir où placer les services pour qu’ils soient accessibles sans être trop exposés.</p><h4>Ce que j’en ai appris :</h4><p data-original>J’ai appris que la sécurité d’un service dépend aussi de son emplacement dans l’architecture.</p><h4>Ce que je ferais autrement :</h4><p data-original>Je ferais un schéma des services avec les flux autorisés vers chacun.</p></article><article id="securiser-ac24.03-sae-4.cyber.01"><h3>SAÉ 4.Cyber.01 — Sécuriser un système d’information</h3><a class="copylink" href="#securiser-ac24.03-sae-4.cyber.01">Copier le lien ↗</a><a class="to-s5" href="#AC24.03">Retour à l’AC ↑</a><h4>Ce que j’ai fait :</h4><p data-original>J’ai sécurisé les services <abbr title="Système de noms de domaine">DNS</abbr> et Web avec <abbr title="Extensions de sécurité du DNS pour vérifier les données signées">DNSSEC</abbr> et <abbr title="HTTP protégé par une connexion chiffrée">HTTPS</abbr>/<abbr title="Protocole de protection des échanges en réseau">TLS</abbr>.</p><h4>Pourquoi je l’ai fait :</h4><p data-original>Le DNS et le Web sont des services importants qui peuvent être ciblés par des attaques.</p><h4>Comment je l’ai fait :</h4><p data-original>J’ai installé et configuré BIND9, signé la zone DNS avec DNSSEC, puis configuré Apache en HTTPS avec un certificat et des en-têtes de sécurité.</p><p data-add>BIND9 fournit le service de résolution de noms. Les extensions de sécurité du DNS (DNSSEC) permettent de vérifier l’origine et l’intégrité des données signées. Le certificat utilisé par Apache intervient ensuite dans la connexion sécurisée au serveur web.</p><h4>Mes difficultés :</h4><p data-original>La configuration demandait de la rigueur, notamment pour les chemins de fichiers, les certificats et les clés DNSSEC.</p><h4>Ce que j’en ai appris :</h4><p data-original>J’ai appris qu’un service sécurisé doit être testé, signé ou chiffré selon son rôle.</p><h4>Ce que je ferais autrement :</h4><p data-original>Je vérifierais la configuration avec davantage d’outils comme sslscan, nmap ou dig +dnssec.</p></article></section><section id="AC24.04"><h2><em>AC24.04</em> Prendre en compte des recommandations de sécurité</h2><div class="jump"><em>Accès direct</em><a href="#securiser-ac24.04-r5.cyber.12">R5.Cyber.12</a><a href="#securiser-ac24.04-sae-4.cyber.01">SAÉ 4.Cyber.01</a></div><article class="semester" id="securiser-ac24.04-r5.cyber.12"><h3>R5.Cyber.12 — Normes, standards et analyse de risques</h3><div class="links-s5"><a class="copylink" href="#securiser-ac24.04-r5.cyber.12">Copier le lien ↗</a><a class="report" href="comptes-rendus/risques.pdf">Ouvrir le compte rendu · PDF · 74 Ko <span>↗</span></a></div><h4>Ce que j’ai fait :</h4><p data-original>J’ai appliqué une démarche d’analyse de risques au cas MedData et étudié la place des équipes dans le management de la sécurité de l’information.</p><h4>Pourquoi je l’ai fait :</h4><p data-original>Je devais expliquer pourquoi la protection des dossiers patients concerne aussi les utilisateurs, les responsables et les équipes métiers.</p><h4>Comment je l’ai fait :</h4><p data-original>J’ai identifié le risque, estimé ses conséquences sur la continuité des soins et proposé des mesures comme la sensibilisation, l’authentification multifacteur et les sauvegardes isolées et testées.</p><h4>Mes difficultés :</h4><p data-original>Il fallait hiérarchiser les mesures en tenant compte des conséquences possibles pour les cliniques.</p><h4>Ce que j’en ai appris :</h4><p data-original>J’ai retenu de l’exercice sur ISO 27001 que la sécurité doit être suivie dans le temps et répartie entre plusieurs acteurs.</p><h4>Ce que je ferais autrement :</h4><p data-original>J’associerais à chaque mesure un responsable et un contrôle concret, par exemple un exercice de restauration pour les sauvegardes.</p><p data-add>Le compte rendu d’une restauration indiquerait quelles données ont été récupérées et dans quel délai. L’équipe pourrait alors comparer ce délai au besoin exprimé par les services de soins.</p></article><div class="course-title"><em>R5.Cyber.10</em> Audits de sécurité</div><article id="securiser-ac24.04-sae-4.cyber.01"><h3>SAÉ 4.Cyber.01 — Sécuriser un système d’information</h3><a class="copylink" href="#securiser-ac24.04-sae-4.cyber.01">Copier le lien ↗</a><a class="to-s5" href="#AC24.04">Retour à l’AC ↑</a><h4>Ce que j’ai fait :</h4><p data-original>J’ai utilisé <abbr title="Protocole de protection des échanges en réseau">TLS</abbr> pour sécuriser le Web et <abbr title="Extensions de sécurité du DNS pour vérifier les données signées">DNSSEC</abbr> pour garantir l’intégrité des réponses <abbr title="Système de noms de domaine">DNS</abbr>.</p><h4>Pourquoi je l’ai fait :</h4><p data-original>TLS permet de chiffrer les échanges Web, tandis que DNSSEC permet de vérifier que les réponses DNS n’ont pas été modifiées.</p><h4>Comment je l’ai fait :</h4><p data-original>J’ai généré un certificat pour Apache, activé <abbr title="HTTP protégé par une connexion chiffrée">HTTPS</abbr>, généré des clés DNSSEC et signé la zone DNS.</p><h4>Mes difficultés :</h4><p data-original>J’ai dû comprendre la différence entre les clés DNSSEC, notamment la <abbr title="Clé de signature des données de zone">ZSK</abbr> et la <abbr title="Clé de signature de l’ensemble des clés de zone">KSK</abbr>.</p><p data-add>La clé de signature de zone (ZSK) sert à signer les données de la zone. La clé de signature des clés (KSK) intervient sur l’ensemble des clés publiées. Cette différence de rôle explique pourquoi les deux fichiers ne sont pas interchangeables.</p><h4>Ce que j’en ai appris :</h4><p data-original>J’ai appris que les outils cryptographiques doivent être choisis selon le besoin : confidentialité, intégrité ou authentification.</p><h4>Ce que je ferais autrement :</h4><p data-original>Je comparerais mieux les algorithmes, tailles de clés et recommandations avant de choisir la configuration.</p></article></section><section id="AC24.05"><h2><em>AC24.05</em> Tester, analyser et améliorer la sécurité d’une solution</h2><div class="jump"><em>Accès direct</em><a href="#securiser-ac24.05-sae-5.01">SAÉ 5.01</a><a href="#securiser-ac24.05-sae-5.cyber.03">SAÉ 5.Cyber.03</a><a href="#securiser-ac24.05-sae-3.cyber.04">SAÉ 3.Cyber.04</a><a href="#securiser-ac24.05-sae-4.cyber.01">SAÉ 4.Cyber.01</a></div><article class="semester" id="securiser-ac24.05-sae-5.01"><h3>SAÉ 5.01 — Concevoir, réaliser et présenter une solution technique · Cyber-Lab virtuel automatisé</h3><div class="links-s5"><a class="copylink" href="#securiser-ac24.05-sae-5.01">Copier le lien ↗</a><a class="report" href="comptes-rendus/lab.pdf">Ouvrir le compte rendu · PDF · 74 Ko <span>↗</span></a><a class="subject" href="lab.html">Sujet et schéma ↗</a></div><h4>Ce que j’ai fait :</h4><p data-original>J’ai contribué à préparer les vérifications d’isolation entre deux <abbr title="Travaux pratiques">TP</abbr>.</p><h4>Pourquoi je l’ai fait :</h4><p data-original>Un groupe doit pouvoir réaliser son exercice même lorsque l’accès aux autres environnements est bloqué.</p><h4>Comment je l’ai fait :</h4><p data-original>Nous avons prévu de comparer une communication utile dans le premier TP, une tentative vers le second et une tentative vers la zone de gestion.</p><p data-add>Le groupe autorisé sert de témoin. En utilisant le même service pour les deux essais, on limite le nombre de paramètres qui changent entre les observations.</p><h4>Mes difficultés :</h4><p data-original>Si le service ne répondait pas depuis le groupe autorisé, je ne pouvais pas attribuer son silence depuis l’autre groupe au filtrage. Le dossier prévoyait donc un essai témoin. Les résultats des deux essais restaient à joindre.</p><h4>Ce que j’en ai appris :</h4><p data-original>J’ai compris l’intérêt d’un test de référence qui montre que le service fonctionne avant de conclure sur le filtrage.</p><h4>Ce que je ferais autrement :</h4><p data-original>Je consignerais les résultats dans les deux sens, avec l’heure de chaque essai et le journal associé.</p></article><article class="semester" id="securiser-ac24.05-sae-5.cyber.03"><h3>SAÉ 5.Cyber.03 — Assurer la sécurisation et la supervision avancées d’un système d’information</h3><div class="links-s5"><a class="copylink" href="#securiser-ac24.05-sae-5.cyber.03">Copier le lien ↗</a><a class="report" href="comptes-rendus/wazuh.pdf">Ouvrir le compte rendu · PDF · 74 Ko <span>↗</span></a><a class="subject" href="siem.html">Sujet et schéma ↗</a></div><h4>Ce que j’ai fait :</h4><p data-original>J’ai participé à un premier test de détection sur la maquette Wazuh du groupe.</p><h4>Pourquoi je l’ai fait :</h4><p data-original>Nous voulions vérifier si un événement de sécurité produit sur une machine Linux pouvait être retrouvé depuis le <abbr title="Gestion centralisée des informations et des événements de sécurité">SIEM</abbr>.</p><h4>Comment je l’ai fait :</h4><p data-original>Le groupe a utilisé un échec d’authentification lors d’une demande de droits administrateur avec sudo, puis vérifié sa visibilité dans Wazuh.</p><p data-add>Un SIEM centralise et analyse les événements de sécurité. Retrouver la trace produite par le poste est un premier contrôle. Une conclusion sur la détection demande aussi d’expliquer quelle alerte correspond à l’événement observé.</p><h4>Mes difficultés :</h4><p data-original>Le terminal montrait des essais réussis et des refus. Pour vérifier ce que Wazuh détectait, je devais repérer les lignes qui correspondaient aux refus parmi les ouvertures et les fermetures de session.</p><h4>Ce que j’en ai appris :</h4><p data-original>J’ai appris à préciser exactement ce que démontre chaque essai de supervision.</p><h4>Ce que je ferais autrement :</h4><p data-original>Je préparerais un tableau par source avec le test prévu, l’heure, l’événement observé et la présence éventuelle d’une alerte.</p></article><div class="course-title"><em>R5.Cyber.10</em> Audits de sécurité</div><article id="securiser-ac24.05-sae-3.cyber.04"><h3>SAÉ 3.Cyber.04 — Découverte du pentesting</h3><a class="copylink" href="#securiser-ac24.05-sae-3.cyber.04">Copier le lien ↗</a><a class="to-s5" href="#AC24.05">Retour à l’AC ↑</a><h4>Ce que j’ai fait :</h4><p data-original>J’ai étudié plusieurs types d’attaque comme le scan de ports, l’ARP spoofing, le Man-in-the-Middle et les attaques sur les services.</p><h4>Pourquoi je l’ai fait :</h4><p data-original>Connaître les attaques permet de mieux comprendre les risques et de proposer des protections adaptées.</p><h4>Comment je l’ai fait :</h4><p data-original>J’ai utilisé des outils de pentesting, des ressources techniques et des bases de vulnérabilités pour analyser les risques.</p><h4>Mes difficultés :</h4><p data-original>Il fallait comprendre la logique des attaques sans sortir du cadre légal et pédagogique.</p><h4>Ce que j’en ai appris :</h4><p data-original>J’ai appris qu’une attaque exploite souvent une mauvaise configuration ou un service insuffisamment protégé.</p><h4>Ce que je ferais autrement :</h4><p data-original>Je préparerais un tableau “attaque → impact → remédiation” pour mieux organiser l’analyse.</p><p data-add>Je réserverais aussi une colonne au niveau de preuve. Elle permettrait de distinguer un risque étudié dans le cours, un constat sur la maquette et une correction dont l’effet a été vérifié.</p></article><article id="securiser-ac24.05-sae-4.cyber.01"><h3>SAÉ 4.Cyber.01 — Sécuriser un système d’information</h3><a class="copylink" href="#securiser-ac24.05-sae-4.cyber.01">Copier le lien ↗</a><a class="to-s5" href="#AC24.05">Retour à l’AC ↑</a><h4>Ce que j’ai fait :</h4><p data-original>J’ai identifié des attaques possibles contre notre infrastructure, comme le MITM, les attaques <abbr title="Système de noms de domaine">DNS</abbr>, les attaques Web et les erreurs de filtrage.</p><h4>Pourquoi je l’ai fait :</h4><p data-original>Cela permettait de justifier les mesures de sécurité mises en place.</p><h4>Comment je l’ai fait :</h4><p data-original>J’ai relié les attaques possibles aux solutions : <abbr title="HTTP protégé par une connexion chiffrée">HTTPS</abbr> contre l’interception, <abbr title="Extensions de sécurité du DNS pour vérifier les données signées">DNSSEC</abbr> contre la modification des réponses DNS, <abbr title="Liste de contrôle des accès">ACL</abbr> contre les accès non autorisés.</p><h4>Mes difficultés :</h4><p data-original>Certaines attaques étaient seulement envisagées et pas toujours réalisées en pratique.</p><h4>Ce que j’en ai appris :</h4><p data-original>J’ai compris qu’il faut distinguer un risque théorique d’un risque réellement testé.</p><p data-add>Une mesure prévue dans l’architecture et une mesure vérifiée sur un service n’apportent pas le même niveau de certitude. Pour les scénarios restés théoriques, la conclusion doit donc porter sur l’effet attendu.</p><h4>Ce que je ferais autrement :</h4><p data-original>Je réaliserais plus de tests pratiques pour prouver les failles et les corrections.</p></article></section><section id="bilan"><h2>Bilan</h2><p>La compétence Sécuriser a été développée à travers plusieurs <abbr title="Situation d’apprentissage et d’évaluation">SAÉ</abbr>, notamment la conception d’un réseau sécurisé multi-sites, la découverte du pentesting et la sécurisation d’un système d’information. J’ai travaillé sur la segmentation réseau, les ACL, les firewalls, la <abbr title="Zone démilitarisée, dédiée aux services exposés">DMZ</abbr>, DNSSEC, HTTPS/<abbr title="Protocole de protection des échanges en réseau">TLS</abbr> et les recommandations de sécurité.</p><p>Ces projets m’ont permis de comprendre que la cybersécurité doit être pensée dès la conception de l’infrastructure. Il ne suffit pas d’ajouter des protections à la fin : il faut réfléchir aux flux autorisés, aux services exposés, aux risques d’attaque et aux moyens de limiter l’impact d’un incident.</p><p>J’ai aussi compris que chaque mesure de sécurité doit être justifiée et testée. La principale difficulté a été de trouver un équilibre entre sécurité et fonctionnement du réseau. Si je devais refaire ce travail, je mettrais en place une analyse de risques plus complète et une matrice de flux dès le début.</p></section><div class="documents"><h3>Comptes rendus</h3><div><figure><div><img src="comptes-rendus/risques.webp" width="1191" height="1684" loading="lazy" alt="R5.Cyber.12 · Prioriser un risque informatique"><button class="zoom" aria-label="Agrandir · R5.Cyber.12 · Prioriser un risque informatique">＋</button></div><figcaption>R5.Cyber.12 · Prioriser un risque informatique</figcaption><a class="report" href="comptes-rendus/risques.pdf">Ouvrir le compte rendu · PDF · 74 Ko <span>↗</span></a></figure><figure><div><img src="comptes-rendus/lab.webp" width="1191" height="1684" loading="lazy" alt="SAÉ 5.01 · Cyber-Lab virtuel automatisé"><button class="zoom" aria-label="Agrandir · SAÉ 5.01 · Cyber-Lab virtuel automatisé">＋</button></div><figcaption>SAÉ 5.01 · Cyber-Lab virtuel automatisé</figcaption><a class="report" href="comptes-rendus/lab.pdf">Ouvrir le compte rendu · PDF · 74 Ko <span>↗</span></a></figure><figure><div><img src="comptes-rendus/wazuh.webp" width="1191" height="1684" loading="lazy" alt="SAÉ 5.Cyber.03 · Superviser un SI avec Wazuh"><button class="zoom" aria-label="Agrandir · SAÉ 5.Cyber.03 · Superviser un SI avec Wazuh">＋</button></div><figcaption>SAÉ 5.Cyber.03 · Superviser un SI avec Wazuh</figcaption><a class="report" href="comptes-rendus/wazuh.pdf">Ouvrir le compte rendu · PDF · 74 Ko <span>↗</span></a></figure></div></div><a class="back" href="index.html#categories">← Retour aux compétences</a></div></div></div><a class="next wrap" href="surveiller.html"><div><small>À suivre &nbsp; / &nbsp; Compétence 05</small><h2>Surveiller ↗</h2></div><svg aria-hidden="true" class="board surveiller" viewBox="0 0 640 405" fill="none"><use href="#mesh"/><g class="wire u0"><path d="M109 115 L320 226" class="track"/><path d="M109 115 L320 226" pathLength="100" class="spark"/></g><g transform="translate(109 77) scale(0.6)"><g class="unit u0"><use href="#blade"/><text transform="matrix(1 .5 -1 .5 0 4)" text-anchor="middle" fill="#fff" font-size="32" font-weight="bold">OS</text></g></g><g class="wire u1"><path d="M320 115 L320 226" class="track"/><path d="M320 115 L320 226" pathLength="100" class="spark"/></g><g transform="translate(320 77) scale(0.6)"><g class="unit u1"><use href="#blade"/><text transform="matrix(1 .5 -1 .5 0 4)" text-anchor="middle" fill="#fff" font-size="32" font-weight="bold">WIN</text></g></g><g class="wire u2"><path d="M531 115 L320 226" class="track"/><path d="M531 115 L320 226" pathLength="100" class="spark"/></g><g transform="translate(531 77) scale(0.6)"><g class="unit u2"><use href="#blade"/><text transform="matrix(1 .5 -1 .5 0 4)" text-anchor="middle" fill="#fff" font-size="32" font-weight="bold">FW</text></g></g><g transform="translate(320 248) scale(1)"><g class="unit"><use href="#db"/></g></g><path d="M71 355H572" stroke="#8a979f"/><path d="M71 349v12" stroke="#ff7a47" stroke-width="3"/><path d="M155 349v12" stroke="#ff7a47" stroke-width="3"/><path d="M183 349v12" stroke="#ff7a47" stroke-width="3"/><path d="M300 349v12" stroke="#ff7a47" stroke-width="3"/><path d="M370 349v12" stroke="#ff7a47" stroke-width="3"/><path d="M392 349v12" stroke="#ff7a47" stroke-width="3"/><path d="M454 349v12" stroke="#ff7a47" stroke-width="3"/><path d="M572 349v12" stroke="#ff7a47" stroke-width="3"/><text class="svg-note" x="320" y="387" text-anchor="middle">Journal central</text></svg></a></main>
+<footer id="contact"><div class="wrap"><small>Contact &nbsp; / &nbsp; Béthune, France</small><h2>Lucas Delbaere<b>.</b></h2>
+<div class="contacts"><a href="https://github.com/Lucas591db">GitHub · @Lucas591db <span>↗</span></a><button class="copyprofile">Copier l’adresse GitHub</button></div>
+<section class="compose" hidden aria-labelledby="write-title">
+<div><h3 id="write-title">Un mot pour moi<b> ?</b></h3><p>Préparez votre message, puis copiez-le pour le partager dans votre messagerie. Aucun envoi automatique.</p></div>
+<form data-endpoint="" novalidate>
+<label><input name="name" autocomplete="name" required minlength="2" maxlength="100" placeholder=" " aria-describedby="hint-name"><span>Votre nom</span><i id="hint-name"></i></label>
+<label><input type="email" name="email" autocomplete="email" required maxlength="250" placeholder=" " aria-describedby="hint-email"><span>Votre e-mail</span><i id="hint-email"></i></label>
+<label><textarea name="message" rows="3" required minlength="10" maxlength="3000" placeholder=" " aria-describedby="hint-message"></textarea><span>Votre message</span><i id="hint-message"></i></label>
+<div><button type="submit" class="btn">Copier le message<span aria-hidden="true">↗</span></button>
+<output aria-live="polite"></output></div><textarea class="fallback" aria-label="Message prêt à copier" readonly hidden></textarea>
+</form></section><div class="finish"><a class="logo" href="index.html" aria-label="Accueil"><svg class="ld" viewBox="0 0 84 44" width="72" height="38" aria-hidden="true"><path d="M10 6v29h23M33 35V9h15a13 13 0 0 1 0 26h-6" stroke="currentColor" fill="none" stroke-width="7" stroke-linejoin="round" pathLength="100"/><path d="M5 4h10v7H5zM38 30h8v10h-8z" fill="#ff754c"/><circle cx="74" cy="34" r="4" fill="#ff754c"/></svg></a><svg viewBox="0 0 800 44" preserveAspectRatio="none" aria-hidden="true"><path d="M800 9H610l-26 26H0" pathLength="100"/></svg><a href="#haut">Haut de page ↑</a></div></div></footer>
+</body></html>

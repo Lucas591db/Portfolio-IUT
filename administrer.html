@@ -1,263 +1,64 @@
-<!DOCTYPE html>
-<html lang="fr">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Administrer — Portfolio</title>
-  <link rel="stylesheet" href="css/style.css">
-</head>
-<body class="inner-page">
-  <header class="page-hero">
-    <nav class="navbar page-navbar" aria-label="Navigation principale">
-      <a href="index.html" class="logo">Portfolio</a>
-      <div class="nav-links">
-        <a href="administrer.html" class="active">Administrer</a>
-        <a href="connecter.html">Connecter</a>
-        <a href="programmer.html">Programmer</a>
-        <a href="securiser.html">Sécuriser</a>
-        <a href="surveiller.html">Surveiller</a>
-      </div>
-    </nav>
-
-    <section class="page-hero-content">
-      <a href="index.html" class="return-link">← Retour à l’accueil</a>
-      <p class="eyebrow">Infrastructure</p>
-      <h1>Administrer</h1>
-      <p class="page-subtitle">Mettre en place, configurer et maintenir une infrastructure réseau complète.</p>
-    </section>
-  </header>
-
-  <main class="page-shell">
-    <section class="page-intro">
-
-      <aside class="badge-panel" aria-label="Codes de compétence">
-        <h2>Repères</h2>
-        <div class="badge-list">
-          <span>AC21.01</span>
-          <span>AC21.02</span>
-          <span>AC21.03</span>
-          <span>AC21.04</span>
-          <span>AC21.05</span>
-          <span>AC21.06</span>
-        </div>
-      </aside>
-    </section>
-
-    <section id="competences" class="inner-section">
-      <div class="section-heading align-left">
-        <p class="eyebrow">Structure</p>
-        <h2>Blocs de compétence</h2>
-        <p>Chaque bloc correspond à une partie de la catégorie. Le contenu est volontairement vide.</p>
-      </div>
-
-      <div class="skill-grid">
-        <article class="skill-card">
-          <div class="skill-topline">
-            <span class="skill-index">01</span>
-            <span class="skill-code">AC21.01</span>
-          </div>
-          <h3>Configurer et dépanner le routage dans un réseau</h3>
-          <div class="empty-zone">
-            <span></span>
-            <p>SAÉ 3.Cyber.03 — Concevoir un réseau informatique sécurisé multi-sites
-
-Ce que j’ai fait :
-J’ai participé à la conception et à la configuration d’un réseau multi-sites avec du routage dynamique entre les différents équipements.
-
-Pourquoi je l’ai fait :
-Je l’ai fait pour permettre aux deux sites de communiquer correctement sans devoir ajouter toutes les routes manuellement.
-
-Comment je l’ai fait :
-J’ai utilisé Packet Tracer, des routeurs, des switches de couche 3 et des firewalls. J’ai configuré les interfaces, les adresses IP, les VLAN et le routage dynamique.
-
-Mes difficultés :
-J’ai eu des difficultés à comprendre pourquoi certaines routes ne remontaient pas correctement entre les équipements.
-
-Ce que j’en ai appris :
-J’ai appris qu’un réseau multi-sites demande un plan d’adressage très clair et que le routage dynamique doit être cohérent sur tous les équipements.
-
-Ce que je ferais autrement :
-Je préparerais un tableau complet avec les réseaux, les masques, les passerelles et les interfaces avant de commencer la configuration.</p>
-          </div>
-        </article>
-
-        <article class="skill-card">
-          <div class="skill-topline">
-            <span class="skill-index">02</span>
-            <span class="skill-code">AC21.02</span>
-          </div>
-          <h3>Configurer des fonctions de base de sécurité réseau</h3>
-          <div class="empty-zone">
-            <span></span>
-            <p>SAÉ 3.Cyber.03 — Concevoir un réseau informatique sécurisé multi-sites
-
-Ce que j’ai fait :
-J’ai mis en place une séparation logique des réseaux avec plusieurs VLAN et des règles de filtrage.
-
-Pourquoi je l’ai fait :
-Le but était de limiter les communications inutiles entre les réseaux et de préparer une infrastructure plus sécurisée.
-
-Comment je l’ai fait :
-J’ai créé des VLAN pour séparer les services, puis j’ai appliqué des règles de filtrage pour contrôler les flux entre les réseaux.
-
-Mes difficultés :
-La difficulté était de savoir quels flux devaient être autorisés et lesquels devaient être bloqués.
-
-Ce que j’en ai appris :
-J’ai appris à raisonner en source, destination, protocole et rôle de chaque réseau.
-
-Ce que je ferais autrement :
-Je ferais une matrice de flux avant de configurer les règles pour éviter les oublis.</p>
-          </div>
-        </article>
-
-        <article class="skill-card">
-          <div class="skill-topline">
-            <span class="skill-index">03</span>
-            <span class="skill-code">AC21.03</span>
-          </div>
-          <h3>Déployer des postes clients et des solutions virtualisées adaptées</h3>
-          <div class="empty-zone">
-            <span></span>
-            <p>SAÉ 3.Cyber.03 — Concevoir un réseau informatique sécurisé multi-sites
-
-Ce que j’ai fait :
-J’ai intégré des postes clients et des serveurs dans la maquette réseau pour tester les communications et les services.
-
-Pourquoi je l’ai fait :
-Cela permettait de simuler une infrastructure d’entreprise avec des utilisateurs, des serveurs et plusieurs zones réseau.
-
-Comment je l’ai fait :
-J’ai placé les postes dans les bons VLAN, configuré leur adressage IP, leur passerelle et testé leur accès aux services.
-
-Mes difficultés :
-Il fallait bien vérifier si un problème venait du poste, de la passerelle, du routage ou du filtrage.
-
-Ce que j’en ai appris :
-J’ai appris à diagnostiquer un poste client étape par étape : IP, masque, passerelle, DNS, route et service.
-
-Ce que je ferais autrement :
-Je ferais une checklist de validation pour chaque machine avant de tester l’ensemble de la maquette.</p>
-          </div>
-        </article>
-
-        <article class="skill-card">
-          <div class="skill-topline">
-            <span class="skill-index">04</span>
-            <span class="skill-code">AC21.04</span>
-          </div>
-          <h3>Déployer des services réseaux avancés</h3>
-          <div class="empty-zone">
-            <span></span>
-            <p>SAÉ 3.Cyber.03 — Concevoir un réseau informatique sécurisé multi-sites
-
-Ce que j’ai fait :
-J’ai participé à la mise en place de services réseau dans une architecture multi-sites, notamment avec des zones internes et des zones de services.
-
-Pourquoi je l’ai fait :
-L’objectif était de rendre le réseau plus proche d’un vrai système d’information d’entreprise.
-
-Comment je l’ai fait :
-J’ai configuré les équipements réseau, les VLAN, les liaisons inter-sites et les accès vers les services.
-
-Mes difficultés :
-La difficulté était de garder une architecture lisible malgré le nombre d’équipements et de réseaux.
-
-Ce que j’en ai appris :
-J’ai appris qu’un service réseau doit être pensé avec son emplacement, son accès, sa sécurité et sa documentation.
-
-Ce que je ferais autrement :
-Je documenterais directement chaque service avec son adresse IP, son rôle et les flux autorisés.</p>
-          </div>
-        </article>
-
-        <article class="skill-card">
-          <div class="skill-topline">
-            <span class="skill-index">05</span>
-            <span class="skill-code">AC21.05</span>
-          </div>
-          <h3>Identifier l’architecture d’un réseau étendu et d’une infrastructure multi-sites</h3>
-          <div class="empty-zone">
-            <span></span>
-            <p>CSAÉ 3.Cyber.03 — Concevoir un réseau informatique sécurisé multi-sites
-
-Ce que j’ai fait :
-J’ai travaillé sur une architecture avec deux sites reliés par un réseau intermédiaire.
-
-Pourquoi je l’ai fait :
-Cela permettait de comprendre comment une entreprise peut relier plusieurs sites à distance.
-
-Comment je l’ai fait :
-J’ai distingué les réseaux internes, les réseaux de transit, les équipements de bordure et les liaisons entre les sites.
-
-Mes difficultés :
-J’ai eu du mal au début à bien séparer la partie LAN, la partie WAN et la partie interconnexion.
-
-Ce que j’en ai appris :
-J’ai compris qu’une architecture multi-sites ne se limite pas à connecter des routeurs : il faut aussi penser sécurité, adressage et rôle de chaque zone.
-
-Ce que je ferais autrement :
-Je ferais un schéma séparant clairement LAN, WAN, DMZ, transit et tunnel.</p>
-          </div>
-        </article>
-
-        <article class="skill-card">
-          <div class="skill-topline">
-            <span class="skill-index">06</span>
-            <span class="skill-code">AC21.06</span>
-          </div>
-          <h3>Travailler en équipe pour développer ses compétences professionnelles</h3>
-          <div class="empty-zone">
-            <span></span>
-            <p>SAÉ 3.Cyber.03 — Concevoir un réseau informatique sécurisé multi-sites
-
-Ce que j’ai fait :
-J’ai travaillé en groupe sur la conception de la maquette réseau multi-sites.
-
-Pourquoi je l’ai fait :
-Le projet était trop complet pour être réalisé seul efficacement. Il fallait répartir les tâches entre les membres du groupe.
-
-Comment je l’ai fait :
-Nous avons partagé les rôles, les configurations et les tests à réaliser sur la maquette.
-
-Mes difficultés :
-La coordination n’était pas toujours simple, car une modification sur une partie pouvait impacter le travail des autres.
-
-Ce que j’en ai appris :
-J’ai appris qu’un projet réseau demande autant de communication que de compétences techniques.
-
-Ce que je ferais autrement :
-Je mettrais en place un tableau d’avancement pour suivre plus clairement les tâches de chacun.</p>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section class="inner-section evidence-section">
-      <div class="evidence-card">
-        <div>
-          <p class="eyebrow">Preuves</p>
-          <h2>Documents et traces</h2>
-        </div>
-        <p>Espace réservé pour ajouter plus tard des captures, fichiers, liens ou explications.</p>
-      </div>
-    </section>
-
-    <section class="inner-section conclusion-section">
-      <div class="section-heading">
-        <p class="eyebrow">Bilan</p>
-        <h2>Résumé à compléter</h2>
-        <p>Grâce aux différentes SAÉ, j’ai pu développer mes compétences en administration réseau, notamment avec la conception d’un réseau multi-sites, la configuration du routage, la mise en place des VLAN et l’intégration de services réseau. J’ai compris qu’administrer un réseau ne consiste pas seulement à configurer des équipements, mais aussi à organiser l’architecture, documenter les choix techniques et vérifier le bon fonctionnement de chaque partie.
-
-Les projets m’ont permis de mieux comprendre l’importance d’un plan d’adressage clair, d’un routage cohérent et d’une bonne séparation des réseaux. J’ai aussi appris à travailler avec méthode pour diagnostiquer les erreurs, tester les communications et corriger les problèmes rencontrés.
-
-Avec du recul, je pense que j’aurais pu mieux préparer mes configurations avant de les appliquer, notamment en réalisant plus de tableaux de synthèse et de schémas. Cette compétence m’a surtout appris à être plus rigoureux dans la gestion d’une infrastructure réseau.</p>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <p>© 2026 — Portfolio personnel</p>
-  </footer>
-</body>
-</html>
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Administrer · Lucas Delbaere — BUT R&amp;T 3ᵉ année</title>
+<meta name="description" content="Administrer · Lucas Delbaere, étudiant en troisième année de BUT Réseaux et Télécommunications, parcours Cybersécurité à l’IUT de Béthune.">
+<meta name="theme-color" content="#080b0f"><link rel="icon" href="icon.svg"><link rel="preload" href="space.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="css/style.css"><script defer src="site.js"></script><link rel="stylesheet" href="css/edition.css"><script defer src="edition.js"></script>
+<script>document.documentElement.classList.add('recovering')
+try{if(!location.hash && !sessionStorage.getItem('ld:seen') && false){document.documentElement.classList.add('opening');sessionStorage.setItem('ld:seen','1')}}catch{}
+try{if(localStorage.getItem('ld:theme')==='day')document.documentElement.dataset.tone='day'}catch{}</script></head>
+<body id="haut" data-page="administrer"><svg width="0" height="0" class="defs" aria-hidden="true"><defs>
+<linearGradient id="top" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#859097"/><stop offset=".35" stop-color="#515b67"/><stop offset=".7" stop-color="#242b33"/><stop offset="1" stop-color="#0e151a"/></linearGradient>
+<linearGradient id="edge"><stop stop-color="#111820"/><stop offset="1" stop-color="#48525e"/></linearGradient>
+<linearGradient id="fire" x2="0" y2="1"><stop stop-color="#ffb57d"/><stop offset=".65" stop-color="#ff693d"/><stop offset="1" stop-color="#be330b"/></linearGradient>
+<pattern id="vents" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.8" fill="#060b10"/></pattern>
+<pattern id="stripe" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><path d="M1 0v8" stroke="#fd8e64" stroke-width="2"/></pattern>
+<pattern id="grid" width="80" height="40" patternUnits="userSpaceOnUse"><path d="M0 0L80 40M0 40L80 0" fill="none" stroke="#a8bfce" stroke-opacity=".18"/></pattern>
+<radialGradient id="fade"><stop stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
+<mask id="floor"><rect width="640" height="390" fill="url(#fade)"/></mask>
+<g id="mesh"><rect width="640" height="390" fill="url(#grid)" mask="url(#floor)"/><path d="M18 45h14m-7-7v14M608 45h14m-7-7v14M18 345h14m-7-7v14M608 345h14m-7-7v14" stroke="#839097"/></g>
+<g id="blade" stroke-linejoin="round" stroke-width=".95">
+<path d="M-120 0 0 60 120 0V24L0 84l-120-60z" fill="#090e14" stroke="#86929d"/>
+<path d="M-120 0 0 60v24l-120-60z" fill="url(#edge)" stroke="#77848e"/>
+<path d="M-120 0 0-60 120 0 0 60z" fill="url(#top)" stroke="#b8c2c9"/>
+<g transform="matrix(1 .5 -1 .5 0 -60)"><rect x="7" y="7" width="106" height="106" rx="4" fill="url(#vents)" stroke="#adb9c4"/>
+<path d="M12 14h16m64 91h16" stroke="#ff9262" stroke-width="3"/></g>
+<path d="M-116 14l108 54M5 68l107-54" stroke="#091015" stroke-width="7"/>
+<path d="M-113 15l6 3M8 66l6-3" stroke="#ff8b59" stroke-width="3"/><path d="M-103 20l6 3M18 61l6-3" stroke="#828e9b" stroke-width="3"/><path d="M-93 25l6 3M28 56l6-3" stroke="#828e9b" stroke-width="3"/><path d="M-83 30l6 3M38 51l6-3" stroke="#828e9b" stroke-width="3"/><path d="M-73 35l6 3M48 46l6-3" stroke="#ff8b59" stroke-width="3"/><path d="M-63 40l6 3M58 41l6-3" stroke="#828e9b" stroke-width="3"/><path d="M-53 45l6 3M68 36l6-3" stroke="#828e9b" stroke-width="3"/><path d="M-43 50l6 3M78 31l6-3" stroke="#828e9b" stroke-width="3"/><path d="M-33 55l6 3M88 26l6-3" stroke="#ff8b59" stroke-width="3"/><path d="M-23 60l6 3M98 21l6-3" stroke="#828e9b" stroke-width="3"/><path d="M-13 65l6 3M108 16l6-3" stroke="#828e9b" stroke-width="3"/>
+<path class="rim" d="M-117 21 0 80 117 21" fill="none" stroke-width="3"/></g>
+<g id="tower"><path d="M-60-30 0-60 60-30V50L0 80 -60 50z" fill="#11161b" stroke="#abb8c0"/>
+<path d="M-60-30 0 0v80l-60-30z" fill="url(#edge)"/>
+<path d="M-60-30 0-60 60-30 0 0z" fill="url(#top)" stroke="#a1b2c2"/>
+<path d="M-49-30 0-54 49-30 0-6z" fill="url(#vents)"/>
+<path d="M-53 -18l47 23m12 0 47-23" stroke="#ff8255" stroke-width="4" stroke-dasharray="4 4"/><path d="M-53 -7l47 23m12 0 47-23" stroke="#a5b1bf" stroke-width="4" stroke-dasharray="4 4"/><path d="M-53 4l47 23m12 0 47-23" stroke="#a5b1bf" stroke-width="4" stroke-dasharray="4 4"/><path d="M-53 15l47 23m12 0 47-23" stroke="#a5b1bf" stroke-width="4" stroke-dasharray="4 4"/><path d="M-53 26l47 23m12 0 47-23" stroke="#ff8255" stroke-width="4" stroke-dasharray="4 4"/><path d="M-53 37l47 23m12 0 47-23" stroke="#a5b1bf" stroke-width="4" stroke-dasharray="4 4"/></g>
+<g id="desk"><path d="M-38 62 0 44 38 62 0 80z" fill="url(#top)" stroke="#b2bec6"/><path d="M-10 57V0h19v66Z" fill="#63717b"/>
+<path d="M-80-90 80-10v95L-80 5z" fill="#080b10" stroke="#afb8c1" stroke-width="3"/>
+<path d="M-73-79 73-6v78L-73 0z" fill="url(#top)"/>
+<path d="M-23-32 0-8-23-6M6 4l21 11" fill="none" stroke="#ff8255" stroke-width="6"/></g>
+<g id="db"><path d="M-68 32v21a68 27 0 0 0 136 0v-21" fill="url(#edge)" stroke="#909eaa"/><ellipse cy="32" rx="68" ry="27" stroke="#cdd4db" fill="url(#top)"/><path d="M-56 52q48 23 112 0" stroke="#ff8153" fill="none" stroke-width="3"/><path d="M-68 5v21a68 27 0 0 0 136 0v-21" fill="url(#edge)" stroke="#909eaa"/><ellipse cy="5" rx="68" ry="27" stroke="#cdd4db" fill="url(#top)"/><path d="M-56 25q48 23 112 0" stroke="#ff8153" fill="none" stroke-width="3"/><path d="M-68 -22v21a68 27 0 0 0 136 0v-21" fill="url(#edge)" stroke="#909eaa"/><ellipse cy="-22" rx="68" ry="27" stroke="#cdd4db" fill="url(#top)"/><path d="M-56 -2q48 23 112 0" stroke="#ff8153" fill="none" stroke-width="3"/><path d="M-68 -49v21a68 27 0 0 0 136 0v-21" fill="url(#edge)" stroke="#909eaa"/><ellipse cy="-49" rx="68" ry="27" stroke="#cdd4db" fill="url(#top)"/><path d="M-56 -29q48 23 112 0" stroke="#ff8153" fill="none" stroke-width="3"/>
+<ellipse cy="-49" rx="48" ry="17" stroke="#ffa278" fill="url(#vents)"/></g>
+</defs></svg><a class="skip" href="#contenu">Aller au contenu</a>
+<header><div class="wrap bar">
+<a class="logo" href="index.html" aria-label="Lucas Delbaere, accueil"><svg class="ld" viewBox="0 0 84 44" width="72" height="38" aria-hidden="true"><path d="M10 6v29h23M33 35V9h15a13 13 0 0 1 0 26h-6" stroke="currentColor" fill="none" stroke-width="7" stroke-linejoin="round" pathLength="100"/><path d="M5 4h10v7H5zM38 30h8v10h-8z" fill="#ff754c"/><circle cx="74" cy="34" r="4" fill="#ff754c"/></svg></a>
+<nav id="nav" aria-label="Navigation principale"><a href="index.html" >Accueil</a><a href="stage.html" >Stage</a><a href="index.html#categories" aria-current="page">Compétences</a><a href="travaux.html?vue=sae" >SAÉ</a><a href="travaux.html" >Ressources</a><i></i></nav>
+<div class="bar-tools">
+<button class="tone" aria-label="Activer le thème clair" title="Activer le thème clair" type="button">
+<svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><g><circle cx="12" cy="12" r="4.3"/><path d="M12 1V4M12 20V23M1 12H4M20 12H23M4 4L6 6M18 18L20 20M4 20L6 18M18 6L20 4"/></g><path d="M20.7 14.3A9 9 0 0 1 9.7 3.1a9 9 0 1 0 11 11.2Z"/></svg></button>
+<button id="menu" aria-haspopup="dialog" aria-label="Menu principal" aria-expanded="false" aria-controls="directory">Menu <span></span></button></div><a class="contact" href="#contact">Contact <span>↘</span></a></div><div class="progress"></div></header>
+<dialog id="directory" aria-label="Menu principal">
+<div class="wrap"><div class="cap"><svg class="ld" viewBox="0 0 84 44" width="72" height="38" aria-hidden="true"><path d="M10 6v29h23M33 35V9h15a13 13 0 0 1 0 26h-6" stroke="currentColor" fill="none" stroke-width="7" stroke-linejoin="round" pathLength="100"/><path d="M5 4h10v7H5zM38 30h8v10h-8z" fill="#ff754c"/><circle cx="74" cy="34" r="4" fill="#ff754c"/></svg><button type="button" class="exit" autofocus>Fermer <span>×</span></button></div>
+<div class="directory-links"><a href="index.html" style="--order:0"><em>01</em><span>Accueil</span><b>↗</b></a><a href="stage.html" style="--order:1"><em>02</em><span>Stage</span><b>↗</b></a><a href="index.html#categories" style="--order:2"><em>03</em><span>Compétences</span><b>↗</b></a><a href="travaux.html?vue=sae" style="--order:3"><em>04</em><span>SAÉ</span><b>↗</b></a><a href="travaux.html" style="--order:4"><em>05</em><span>Ressources</span><b>↗</b></a><a href="index.html#projets" style="--order:5"><em>06</em><span>Projets</span><b>↗</b></a><a href="index.html#profil" style="--order:6"><em>07</em><span>Profil</span><b>↗</b></a><a href="#contact" style="--order:7"><em>08</em><span>Contact</span><b>↗</b></a></div>
+<div class="cap"><small>Lucas Delbaere</small><a href="https://github.com/Lucas591db">GitHub ↗</a></div></div></dialog><main id="contenu"><div class="wrap intro split"><div><small>Compétence 01 &nbsp; / &nbsp; Analyses personnelles</small><h1>Administrer<b>.</b></h1><p>Sur le portail du Cyber-Lab, le récapitulatif était prêt. Pourtant, impossible de sélectionner le réseau du <abbr title="Travaux pratiques">TP</abbr>. Comment suivre une demande jusqu’au poste utilisable ?</p><a class="under" href="#administrer-ac21.03-sae-5.01">Lire l’analyse · AC21.03 ↓</a></div><div class="visual"><figure class="console administrer" data-state="0"><figcaption>Schéma de principe · Les couches du poste</figcaption><svg aria-hidden="true" class="board administrer" viewBox="0 0 640 405" fill="none"><use href="#mesh"/><path stroke="#8095a1" stroke-dasharray="4 6" d="M200 84V300M440 84V300M320 144V360"/><g transform="translate(320 309) scale(0.92)"><g class="unit u0"><use href="#blade"/><text transform="matrix(1 .5 -1 .5 0 4)" text-anchor="middle" fill="#fff" font-size="32" font-weight="bold">CPU</text></g></g><path d="M442 309h120" stroke="#ff8350"/><text class="svg-note" x="504" y="297" text-anchor="middle">Matériel</text><g transform="translate(320 191) scale(0.92)"><g class="unit u1"><use href="#blade"/><text transform="matrix(1 .5 -1 .5 0 4)" text-anchor="middle" fill="#fff" font-size="32" font-weight="bold">OS</text></g></g><path d="M442 191h120" stroke="#ff8350"/><text class="svg-note" x="504" y="179" text-anchor="middle">Système</text><g transform="translate(320 73) scale(0.92)"><g class="unit u2"><use href="#blade"/><text transform="matrix(1 .5 -1 .5 0 4)" text-anchor="middle" fill="#fff" font-size="32" font-weight="bold">APP</text></g></g><path d="M442 73h120" stroke="#ff8350"/><text class="svg-note" x="504" y="61" text-anchor="middle">Services</text></svg><div class="choices"><button type="button" aria-pressed="true" data-choice="0">Matériel</button><button type="button" aria-pressed="false" data-choice="1">Système</button><button type="button" aria-pressed="false" data-choice="2">Services</button></div><div class="panels" aria-live="polite"><div class="panel"><strong>Matériel · </strong>Le disque, la mémoire et le processeur fixent la capacité du poste. Dans le Cyber-Lab, la place sur le disque était à vérifier séparément de la mémoire. <a href="#administrer-ac21.03-sae-5.01">Exemple ↗</a></div><div class="panel"><strong>Système · </strong>Le système relie le matériel aux applications. Dans la maquette multisite, je devais aussi vérifier les réglages réseau du poste. <a href="#administrer-ac21.03-sae-3.cyber.03">Exemple ↗</a></div><div class="panel"><strong>Services · </strong>Un poste peut démarrer alors que son service reste inaccessible. Un contrôle depuis le poste client complète la vérification du serveur. <a href="#administrer-ac21.04-sae-5.01">Exemple ↗</a></div></div></figure></div></div>
+<div class="paper"><div class="wrap reading"><aside><details open><summary>Repères <span></span></summary><a href="#AC21.01">AC21.01</a><a href="#AC21.02">AC21.02</a><a href="#AC21.03">AC21.03</a><a href="#AC21.04">AC21.04</a><a href="#AC21.05">AC21.05</a><a href="#AC21.06">AC21.06</a><a href="#bilan">Bilan</a></details>
+<a class="back" href="index.html#categories">← Retour aux compétences</a><div class="track-title"></div></aside><div class="prose"><section id="AC21.01"><h2><em>AC21.01</em> Configurer et dépanner le routage dans un réseau</h2><div class="jump"><em>Accès direct</em><a href="#administrer-ac21.01-r5.02">R5.02</a><a href="#administrer-ac21.01-r5.04">R5.04</a><a href="#administrer-ac21.01-sae-3.cyber.03">SAÉ 3.Cyber.03</a></div><article class="semester" id="administrer-ac21.01-r5.02"><h3>R5.02 — Supervision des réseaux</h3><div class="links-s5"><a class="copylink" href="#administrer-ac21.01-r5.02">Copier le lien ↗</a><a class="report" href="comptes-rendus/snmp.pdf">Ouvrir le compte rendu · PDF · 74 Ko <span>↗</span></a></div><h4>Ce que j’ai fait :</h4><p data-original>J’ai utilisé <abbr title="Protocole de gestion et de supervision des équipements réseau">SNMP</abbr> pour retrouver les interfaces d’une machine et examiner les informations qu’elle expose sur le réseau.</p><h4>Pourquoi je l’ai fait :</h4><p data-original>Avant d’interpréter un problème de communication, je voulais identifier l’interface observée et vérifier quelles informations étaient disponibles.</p><h4>Comment je l’ai fait :</h4><p data-original>J’ai parcouru la table des interfaces avec un navigateur de <abbr title="Catalogue des objets accessibles par supervision">MIB</abbr> et utilisé le champ ifDescr pour retrouver les noms des deux interfaces.</p><p data-add>La MIB est le catalogue des informations que l’équipement peut exposer. Le protocole de gestion réseau SNMP permet de demander la valeur d’un objet précis de ce catalogue.</p><h4>Mes difficultés :</h4><p data-original>Certaines branches étaient invisibles avec les droits de lecture utilisés au début du <abbr title="Travaux pratiques">TP</abbr>.</p><h4>Ce que j’en ai appris :</h4><p data-original>J’ai appris à distinguer un problème de visibilité dans la supervision d’un problème sur l’interface elle-même. Ce relevé ne suffit pas à valider le routage.</p><h4>Ce que je ferais autrement :</h4><p data-original>Je rapprocherais les noms relevés du schéma réseau et des tests de connectivité avant de tirer une conclusion.</p></article><article class="semester" id="administrer-ac21.01-r5.04"><h3>R5.04 — Cycle de vie d’un projet informatique · Dossier d’exploitation sous Git</h3><div class="links-s5"><a class="copylink" href="#administrer-ac21.01-r5.04">Copier le lien ↗</a><a class="subject" href="git.html">Sujet et schéma ↗</a></div><h4>Sujet</h4><p>Reprendre la configuration du routeur R1</p><h4>Objectifs</h4><p>Relier chaque réseau du plan d’adressage à la configuration de R1. Les vérifications dans Packet Tracer doivent permettre de comparer les communications avant et après un changement.</p></article><article id="administrer-ac21.01-sae-3.cyber.03"><h3>SAÉ 3.Cyber.03 — Concevoir un réseau informatique sécurisé multi-sites</h3><a class="copylink" href="#administrer-ac21.01-sae-3.cyber.03">Copier le lien ↗</a><a class="to-s5" href="#AC21.01">Retour à l’AC ↑</a><h4>Ce que j’ai fait :</h4><p data-original>J’ai participé à la conception et à la configuration d’un réseau multi-sites avec du routage dynamique entre les différents équipements.</p><h4>Pourquoi je l’ai fait :</h4><p data-original>Je l’ai fait pour permettre aux deux sites de communiquer correctement sans devoir ajouter toutes les routes manuellement.</p><h4>Comment je l’ai fait :</h4><p data-original>J’ai utilisé Packet Tracer, des routeurs, des switches de couche 3 et des firewalls. J’ai configuré les interfaces, les adresses <abbr title="Internet Protocol, protocole d’adressage et de routage">IP</abbr>, les <abbr title="Réseau local virtuel qui sépare des groupes d’équipements">VLAN</abbr> et le routage dynamique.</p><h4>Mes difficultés :</h4><p data-original>J’ai eu des difficultés à comprendre pourquoi certaines routes ne remontaient pas correctement entre les équipements.</p><h4>Ce que j’en ai appris :</h4><p data-original>J’ai appris qu’un réseau multi-sites demande un plan d’adressage très clair et que le routage dynamique doit être cohérent sur tous les équipements.</p><h4>Ce que je ferais autrement :</h4><p data-original>Je préparerais un tableau complet avec les réseaux, les masques, les passerelles et les interfaces avant de commencer la configuration.</p><p data-add>Dans ce tableau, je placerais le réseau et le masque à côté de la passerelle et du nom de l’interface. Avant de configurer le routeur, je pourrais alors repérer une passerelle extérieure au sous-réseau prévu ou une adresse affectée au mauvais lien.</p></article></section><section id="AC21.02"><h2><em>AC21.02</em> Configurer des fonctions de base de sécurité réseau</h2><div class="jump"><em>Accès direct</em><a href="#administrer-ac21.02-sae-5.01">SAÉ 5.01</a><a href="#administrer-ac21.02-sae-5.02">SAÉ 5.02</a><a href="#administrer-ac21.02-r5.04">R5.04</a><a href="#administrer-ac21.02-sae-3.cyber.03">SAÉ 3.Cyber.03</a></div><article class="semester" id="administrer-ac21.02-sae-5.01"><h3>SAÉ 5.01 — Concevoir, réaliser et présenter une solution technique · Cyber-Lab virtuel automatisé</h3><div class="links-s5"><a class="copylink" href="#administrer-ac21.02-sae-5.01">Copier le lien ↗</a><a class="report" href="comptes-rendus/lab.pdf">Ouvrir le compte rendu · PDF · 74 Ko <span>↗</span></a><a class="subject" href="lab.html">Sujet et schéma ↗</a></div><h4>Ce que j’ai fait :</h4><p data-original>Avec mon groupe, j’ai préparé la séparation des réseaux de <abbr title="Travaux pratiques">TP</abbr> et du réseau d’administration.</p><h4>Pourquoi je l’ai fait :</h4><p data-original>Les étudiants doivent pouvoir travailler sur leurs machines sans atteindre celles des autres groupes ni les interfaces de gestion.</p><h4>Comment je l’ai fait :</h4><p data-original>Nous avons prévu un sous-réseau par TP. Les captures de pfSense montrent déjà deux interfaces de TP et des règles qui distinguent les groupes et les réseaux protégés.</p><p data-add>Un pont virtuel raccorde les interfaces des machines virtuelles au réseau qui leur est attribué. Avec deux niveaux de virtualisation, il faut pouvoir suivre cette correspondance dans Proxmox et dans VMware.</p><h4>Mes difficultés :</h4><p data-original>J’ai dû faire la différence entre le réseau de gestion et ceux des étudiants. Le pont de gestion était actif dans Proxmox, mais ce relevé ne disait pas à quel réseau chaque machine de TP était raccordée.</p><h4>Ce que j’en ai appris :</h4><p data-original>J’ai compris qu’un schéma de séparation ne suffit pas pour garantir l’isolation des groupes.</p><h4>Ce que je ferais autrement :</h4><p data-original>Je vérifierais chaque liaison avant de tester les échanges autorisés et interdits entre deux TP.</p></article><article class="semester" id="administrer-ac21.02-sae-5.02"><h3>SAÉ 5.02 — Piloter un projet informatique</h3><div class="links-s5"><a class="copylink" href="#administrer-ac21.02-sae-5.02">Copier le lien ↗</a><a class="report" href="comptes-rendus/pilotage.pdf">Ouvrir le compte rendu · PDF · 74 Ko <span>↗</span></a></div><h4>Ce que j’ai fait :</h4><p data-original>J’ai configuré les deux commutateurs SW1 et SW2 dans Cisco Packet Tracer. Mon binôme s’occupait du routeur R1.</p><h4>Pourquoi je l’ai fait :</h4><p data-original>Les utilisateurs, les imprimantes, la voix, les invités et la gestion du réseau devaient être séparés tout en gardant les communications utiles.</p><h4>Comment je l’ai fait :</h4><p data-original>J’ai affecté les ports aux <abbr title="Réseau local virtuel qui sépare des groupes d’équipements">VLAN</abbr> et vérifié les liaisons qui transportaient plusieurs VLAN entre les équipements. Nous avons ensuite testé les communications entre utilisateurs et imprimantes, l’accès à la gestion et l’isolation des invités.</p><p data-add>Les liaisons entre commutateurs transportent plusieurs réseaux logiques sur un même câble. Un poste, lui, rejoint le réseau correspondant à l’usage de son port. La vérification doit couvrir ces deux types de raccordement.</p><h4>Mes difficultés :</h4><p data-original>Les noms des interfaces de la configuration de départ ne correspondaient pas aux ports du modèle Cisco 2960 utilisé dans Packet Tracer. J’ai adapté les références GigabitEthernet en FastEthernet pour les ports concernés, puis vérifié les affectations et les liaisons.</p><h4>Ce que j’en ai appris :</h4><p data-original>J’ai compris qu’il fallait vérifier le modèle du commutateur avant de reprendre une configuration. Le test a confirmé que les invités ne pouvaient pas joindre les VLAN internes.</p><h4>Ce que je ferais autrement :</h4><p data-original>Je préparerais dès le départ un tableau reliant chaque équipement, son port réel, le VLAN prévu et le test à effectuer.</p></article><article class="semester" id="administrer-ac21.02-r5.04"><h3>R5.04 — Cycle de vie d’un projet informatique · Dossier d’exploitation sous Git</h3><div class="links-s5"><a class="copylink" href="#administrer-ac21.02-r5.04">Copier le lien ↗</a><a class="subject" href="git.html">Sujet et schéma ↗</a></div><h4>Sujet</h4><p>Distinguer les usages sur les commutateurs</p><h4>Objectifs</h4><p>Suivre les <abbr title="Réseau local virtuel qui sépare des groupes d’équipements">VLAN</abbr> des utilisateurs, des imprimantes, de la voix, des invités et de la gestion entre SW1 et SW2. Le tableau des VLAN doit expliquer comment les invités sont séparés des ressources internes.</p></article><div class="course-title"><em>R5.Cyber.09</em> Architectures sécurisées</div><article id="administrer-ac21.02-sae-3.cyber.03"><h3>SAÉ 3.Cyber.03 — Concevoir un réseau informatique sécurisé multi-sites</h3><a class="copylink" href="#administrer-ac21.02-sae-3.cyber.03">Copier le lien ↗</a><a class="to-s5" href="#AC21.02">Retour à l’AC ↑</a><h4>Ce que j’ai fait :</h4><p data-original>J’ai mis en place une séparation logique des réseaux avec plusieurs <abbr title="Réseau local virtuel qui sépare des groupes d’équipements">VLAN</abbr> et des règles de filtrage.</p><h4>Pourquoi je l’ai fait :</h4><p data-original>Le but était de limiter les communications inutiles entre les réseaux et de préparer une infrastructure plus sécurisée.</p><h4>Comment je l’ai fait :</h4><p data-original>J’ai créé des VLAN pour séparer les services, puis j’ai appliqué des règles de filtrage pour contrôler les flux entre les réseaux.</p><h4>Mes difficultés :</h4><p data-original>La difficulté était de savoir quels flux devaient être autorisés et lesquels devaient être bloqués.</p><h4>Ce que j’en ai appris :</h4><p data-original>J’ai appris à raisonner en source, destination, protocole et rôle de chaque réseau.</p><h4>Ce que je ferais autrement :</h4><p data-original>Je ferais une matrice de flux avant de configurer les règles pour éviter les oublis.</p><p data-add>Je partirais d’un échange utile, par exemple un poste qui doit joindre un service distant. Pour chaque sens, je préciserais la zone de départ, la destination, le service et le résultat attendu. Le même tableau servirait de feuille de contrôle après configuration.</p></article></section><section id="AC21.03"><h2><em>AC21.03</em> Déployer des postes clients et des solutions virtualisées adaptées</h2><div class="jump"><em>Accès direct</em><a href="#administrer-ac21.03-sae-5.01">SAÉ 5.01</a><a href="#administrer-ac21.03-sae-3.cyber.03">SAÉ 3.Cyber.03</a></div><article class="semester" id="administrer-ac21.03-sae-5.01"><h3>SAÉ 5.01 — Concevoir, réaliser et présenter une solution technique · Cyber-Lab virtuel automatisé</h3><div class="links-s5"><a class="copylink" href="#administrer-ac21.03-sae-5.01">Copier le lien ↗</a><a class="report" href="comptes-rendus/lab.pdf">Ouvrir le compte rendu · PDF · 74 Ko <span>↗</span></a><a class="subject" href="lab.html">Sujet et schéma ↗</a></div><h4>Ce que j’ai fait :</h4><p data-original>Avec mon groupe, j’ai travaillé sur un laboratoire virtuel qui permet à un enseignant de préparer les machines nécessaires à une séance de <abbr title="Travaux pratiques">TP</abbr>.</p><h4>Pourquoi je l’ai fait :</h4><p data-original>D’une séance à l’autre, les besoins changent. Un TP peut nécessiter un serveur sans interface graphique, un poste de travail ou les deux.</p><h4>Comment je l’ai fait :</h4><p data-original>Nous avons utilisé Proxmox VE dans une machine virtuelle VMware. Le dossier décrit deux modèles, Debian Server et Xubuntu. Le portail permet de choisir le système et les ressources de chaque machine.</p><p data-add>Un modèle fournit une configuration de départ commune. Le nom, les accès et l’identité réseau doivent ensuite être propres à chaque machine virtuelle (<abbr title="Machine virtuelle">VM</abbr>). Le contrôle porte donc aussi sur ce qui doit différencier deux copies.</p><h4>Mes difficultés :</h4><p data-original>Sur le formulaire, le champ « Réseau du TP » indiquait « Aucun réseau disponible » et le bouton de création était grisé. Je ne pouvais donc pas sélectionner le réseau sur cet écran. Une autre capture montre des machines déjà créées, sans expliquer ce qui avait changé entre les deux vues.</p><h4>Ce que j’en ai appris :</h4><p data-original>J’ai appris à distinguer le modèle, la machine créée à partir de ce modèle et le service que l’étudiant doit pouvoir utiliser. Chaque étape demande sa propre vérification.</p><h4>Ce que je ferais autrement :</h4><p data-original>Je garderais les captures d’une même demande, depuis le choix du réseau jusqu’au démarrage du poste. Je noterais aussi les identifiants des machines créées et le résultat du test de connexion.</p></article><article id="administrer-ac21.03-sae-3.cyber.03"><h3>SAÉ 3.Cyber.03 — Concevoir un réseau informatique sécurisé multi-sites</h3><a class="copylink" href="#administrer-ac21.03-sae-3.cyber.03">Copier le lien ↗</a><a class="to-s5" href="#AC21.03">Retour à l’AC ↑</a><h4>Ce que j’ai fait :</h4><p data-original>J’ai intégré des postes clients et des serveurs dans la maquette réseau pour tester les communications et les services.</p><h4>Pourquoi je l’ai fait :</h4><p data-original>Cela permettait de simuler une infrastructure d’entreprise avec des utilisateurs, des serveurs et plusieurs zones réseau.</p><h4>Comment je l’ai fait :</h4><p data-original>J’ai placé les postes dans les bons <abbr title="Réseau local virtuel qui sépare des groupes d’équipements">VLAN</abbr>, configuré leur adressage <abbr title="Internet Protocol, protocole d’adressage et de routage">IP</abbr>, leur passerelle et testé leur accès aux services.</p><h4>Mes difficultés :</h4><p data-original>Il fallait bien vérifier si un problème venait du poste, de la passerelle, du routage ou du filtrage.</p><p data-add>Un service inaccessible depuis un poste ne dit pas où la communication s’arrête. Vérifier d’abord la configuration du poste et l’accès à sa passerelle permet de distinguer un problème local d’un problème sur le trajet vers le serveur.</p><h4>Ce que j’en ai appris :</h4><p data-original>J’ai appris à diagnostiquer un poste client étape par étape : IP, masque, passerelle, <abbr title="Système de noms de domaine">DNS</abbr>, route et service.</p><h4>Ce que je ferais autrement :</h4><p data-original>Je ferais une checklist de validation pour chaque machine avant de tester l’ensemble de la maquette.</p></article></section><section id="AC21.04"><h2><em>AC21.04</em> Déployer des services réseaux avancés</h2><div class="jump"><em>Accès direct</em><a href="#administrer-ac21.04-r5.02">R5.02</a><a href="#administrer-ac21.04-sae-5.01">SAÉ 5.01</a><a href="#administrer-ac21.04-sae-3.cyber.03">SAÉ 3.Cyber.03</a></div><article class="semester" id="administrer-ac21.04-r5.02"><h3>R5.02 — Supervision des réseaux</h3><div class="links-s5"><a class="copylink" href="#administrer-ac21.04-r5.02">Copier le lien ↗</a><a class="report" href="comptes-rendus/snmp.pdf">Ouvrir le compte rendu · PDF · 74 Ko <span>↗</span></a></div><h4>Ce que j’ai fait :</h4><p data-original>J’ai travaillé sur la mise à disposition des informations d’un agent <abbr title="Protocole de gestion et de supervision des équipements réseau">SNMP</abbr> depuis une autre machine.</p><h4>Pourquoi je l’ai fait :</h4><p data-original>Une station de supervision doit pouvoir interroger un équipement à distance pour relever son état.</p><h4>Comment je l’ai fait :</h4><p data-original>J’ai vérifié la configuration d’écoute de l’agent et comparé les réponses obtenues localement avec celles de l’interrogation distante.</p><h4>Mes difficultés :</h4><p data-original>Une réponse correcte en local ne garantissait pas que la station distante puisse joindre le service.</p><p data-add>Le service doit accepter les demandes sur l’interface qui reçoit les échanges de la station distante. Les droits doivent ensuite lui permettre de lire l’objet demandé.</p><h4>Ce que j’en ai appris :</h4><p data-original>J’ai appris à vérifier séparément l’état du service, son adresse d’écoute et les droits de lecture.</p><h4>Ce que je ferais autrement :</h4><p data-original>Je noterais les résultats d’une même requête depuis les deux postes après chaque modification.</p></article><article class="semester" id="administrer-ac21.04-sae-5.01"><h3>SAÉ 5.01 — Concevoir, réaliser et présenter une solution technique · Cyber-Lab virtuel automatisé</h3><div class="links-s5"><a class="copylink" href="#administrer-ac21.04-sae-5.01">Copier le lien ↗</a><a class="report" href="comptes-rendus/lab.pdf">Ouvrir le compte rendu · PDF · 74 Ko <span>↗</span></a><a class="subject" href="lab.html">Sujet et schéma ↗</a></div><h4>Ce que j’ai fait :</h4><p data-original>J’ai participé à la description des services nécessaires au fonctionnement du Cyber-Lab.</p><h4>Pourquoi je l’ai fait :</h4><p data-original>L’enseignant doit pouvoir préparer un <abbr title="Travaux pratiques">TP</abbr> depuis un navigateur, sans administrer directement l’hyperviseur.</p><p data-add>Le portail recueille le besoin et l’hyperviseur exécute les machines. Pour l’enseignant, la réussite se mesure à la possibilité d’ouvrir le TP et d’utiliser le service demandé.</p><h4>Comment je l’ai fait :</h4><p data-original>Nous avons séparé le portail Flask et l’automatisation Ansible des machines de TP hébergées sur Proxmox.</p><h4>Mes difficultés :</h4><p data-original>Dans le portail, deux machines du même TP étaient indiquées comme démarrées. Sur cette vue, je ne pouvais pas vérifier si une session étudiante s’ouvrait. L’accès par navigateur avec Guacamole restait à déployer.</p><h4>Ce que j’en ai appris :</h4><p data-original>J’ai appris à prévoir un contrôle du service après le contrôle de l’état de la machine.</p><h4>Ce que je ferais autrement :</h4><p data-original>Je définirais pour chaque modèle un test simple à effectuer depuis le poste de l’étudiant.</p></article><article id="administrer-ac21.04-sae-3.cyber.03"><h3>SAÉ 3.Cyber.03 — Concevoir un réseau informatique sécurisé multi-sites</h3><a class="copylink" href="#administrer-ac21.04-sae-3.cyber.03">Copier le lien ↗</a><a class="to-s5" href="#AC21.04">Retour à l’AC ↑</a><h4>Ce que j’ai fait :</h4><p data-original>J’ai participé à la mise en place de services réseau dans une architecture multi-sites, notamment avec des zones internes et des zones de services.</p><h4>Pourquoi je l’ai fait :</h4><p data-original>L’objectif était de rendre le réseau plus proche d’un vrai système d’information d’entreprise.</p><h4>Comment je l’ai fait :</h4><p data-original>J’ai configuré les équipements réseau, les <abbr title="Réseau local virtuel qui sépare des groupes d’équipements">VLAN</abbr>, les liaisons inter-sites et les accès vers les services.</p><p data-add>Un service peut répondre depuis son propre réseau tout en restant inaccessible depuis le second site. C’est pour cela que le point de départ du test compte autant que le serveur visé.</p><h4>Mes difficultés :</h4><p data-original>La difficulté était de garder une architecture lisible malgré le nombre d’équipements et de réseaux.</p><h4>Ce que j’en ai appris :</h4><p data-original>J’ai appris qu’un service réseau doit être pensé avec son emplacement, son accès, sa sécurité et sa documentation.</p><h4>Ce que je ferais autrement :</h4><p data-original>Je documenterais directement chaque service avec son adresse <abbr title="Internet Protocol, protocole d’adressage et de routage">IP</abbr>, son rôle et les flux autorisés.</p></article></section><section id="AC21.05"><h2><em>AC21.05</em> Identifier l’architecture d’un réseau étendu et d’une infrastructure multi-sites</h2><div class="jump"><em>Accès direct</em><a href="#administrer-ac21.05-sae-3.cyber.03">SAÉ 3.Cyber.03</a></div><div class="course-title"><em>R5.03</em> Ingénierie de systèmes télécoms</div><div class="course-title"><em>R5.Cyber.09</em> Architectures sécurisées</div><article id="administrer-ac21.05-sae-3.cyber.03"><h3>CSAÉ 3.Cyber.03 — Concevoir un réseau informatique sécurisé multi-sites</h3><a class="copylink" href="#administrer-ac21.05-sae-3.cyber.03">Copier le lien ↗</a><a class="to-s5" href="#AC21.05">Retour à l’AC ↑</a><h4>Ce que j’ai fait :</h4><p data-original>J’ai travaillé sur une architecture avec deux sites reliés par un réseau intermédiaire.</p><h4>Pourquoi je l’ai fait :</h4><p data-original>Cela permettait de comprendre comment une entreprise peut relier plusieurs sites à distance.</p><h4>Comment je l’ai fait :</h4><p data-original>J’ai distingué les réseaux internes, les réseaux de transit, les équipements de bordure et les liaisons entre les sites.</p><p data-add>Le réseau local (<abbr title="Réseau local">LAN</abbr>) regroupe les équipements d’un site. Le réseau étendu (<abbr title="Réseau étendu reliant plusieurs sites">WAN</abbr>) relie les sites. Sur le schéma, les réseaux de transit servent à montrer comment les équipements de bordure communiquent entre eux.</p><h4>Mes difficultés :</h4><p data-original>J’ai eu du mal au début à bien séparer la partie LAN, la partie WAN et la partie interconnexion.</p><h4>Ce que j’en ai appris :</h4><p data-original>J’ai compris qu’une architecture multi-sites ne se limite pas à connecter des routeurs : il faut aussi penser sécurité, adressage et rôle de chaque zone.</p><h4>Ce que je ferais autrement :</h4><p data-original>Je ferais un schéma séparant clairement LAN, WAN, <abbr title="Zone démilitarisée, dédiée aux services exposés">DMZ</abbr>, transit et tunnel.</p></article></section><section id="AC21.06"><h2><em>AC21.06</em> Travailler en équipe pour développer ses compétences professionnelles</h2><div class="jump"><em>Accès direct</em><a href="#administrer-ac21.06-sae-5.02">SAÉ 5.02</a><a href="#administrer-ac21.06-r5.04">R5.04</a><a href="#administrer-ac21.06-sae-3.cyber.03">SAÉ 3.Cyber.03</a></div><article class="semester" id="administrer-ac21.06-sae-5.02"><h3>SAÉ 5.02 — Piloter un projet informatique</h3><div class="links-s5"><a class="copylink" href="#administrer-ac21.06-sae-5.02">Copier le lien ↗</a><a class="report" href="comptes-rendus/pilotage.pdf">Ouvrir le compte rendu · PDF · 74 Ko <span>↗</span></a></div><h4>Ce que j’ai fait :</h4><p data-original>Nous avons travaillé en binôme sur l’exploitation d’un site réseau. J’ai pris les rôles B et C pour les deux commutateurs et les procédures de modification et de retour arrière. Mon binôme avait le rôle A pour le routeur et la sauvegarde.</p><h4>Pourquoi je l’ai fait :</h4><p data-original>Nous devions livrer une première version du réseau puis une seconde version qui permette à un autre technicien de le faire évoluer.</p><h4>Comment je l’ai fait :</h4><p data-original>Nous avons travaillé sur deux branches individuelles dans GitLab. Nous avons réuni nos contributions dans dev et réservé main aux versions validées. Le journal des modifications permettait de suivre chaque intégration.</p><p data-add>La première version regroupe les configurations et les tests du réseau. La seconde ajoute les procédures d’exploitation. Ce découpage permet de retrouver l’état qui servait de référence avant de tester une modification.</p><h4>Mes difficultés :</h4><p data-original>En adaptant les ports des commutateurs à Packet Tracer, j’ai dû coordonner mes modifications avec la configuration du routeur de mon binôme. Il fallait vérifier ensemble les communications qui traversaient les deux parties de la maquette.</p><h4>Ce que j’en ai appris :</h4><p data-original>J’ai appris qu’une configuration correcte sur mon équipement ne suffisait pas à valider le travail du binôme. Les tests entre les <abbr title="Réseau local virtuel qui sépare des groupes d’équipements">VLAN</abbr> 10 et 20 et l’isolation des invités nous ont donné des points de contrôle communs.</p><h4>Ce que je ferais autrement :</h4><p data-original>Je fixerais les interfaces et la liste des tests communs avant de commencer sur nos branches. Je réserverais un créneau pour les vérifications de bout en bout.</p></article><article class="semester" id="administrer-ac21.06-r5.04"><h3>R5.04 — Cycle de vie d’un projet informatique · Dossier d’exploitation sous Git</h3><div class="links-s5"><a class="copylink" href="#administrer-ac21.06-r5.04">Copier le lien ↗</a><a class="subject" href="git.html">Sujet et schéma ↗</a></div><h4>Sujet</h4><p>Répartir la maintenance du site</p><h4>Objectifs</h4><p>Chaque membre prépare ses changements dans sa branche. Les contributions sont réunies dans dev avant de publier une version stable dans main. Le sujet demande aussi de traiter les conflits et de protéger les secrets.</p></article><div class="course-title"><em>R5.07</em> R&amp;T Projet personnel et professionnel</div><div class="course-title"><em>R5.08</em> Gestion de projet</div><article id="administrer-ac21.06-sae-3.cyber.03"><h3>SAÉ 3.Cyber.03 — Concevoir un réseau informatique sécurisé multi-sites</h3><a class="copylink" href="#administrer-ac21.06-sae-3.cyber.03">Copier le lien ↗</a><a class="to-s5" href="#AC21.06">Retour à l’AC ↑</a><h4>Ce que j’ai fait :</h4><p data-original>J’ai travaillé en groupe sur la conception de la maquette réseau multi-sites.</p><h4>Pourquoi je l’ai fait :</h4><p data-original>Le projet était trop complet pour être réalisé seul efficacement. Il fallait répartir les tâches entre les membres du groupe.</p><h4>Comment je l’ai fait :</h4><p data-original>Nous avons partagé les rôles, les configurations et les tests à réaliser sur la maquette.</p><h4>Mes difficultés :</h4><p data-original>La coordination n’était pas toujours simple, car une modification sur une partie pouvait impacter le travail des autres.</p><h4>Ce que j’en ai appris :</h4><p data-original>J’ai appris qu’un projet réseau demande autant de communication que de compétences techniques.</p><h4>Ce que je ferais autrement :</h4><p data-original>Je mettrais en place un tableau d’avancement pour suivre plus clairement les tâches de chacun.</p><p data-add>J’y indiquerais aussi les dépendances entre les tâches. Par exemple, la personne qui vérifie un service distant doit savoir à quel moment le routage entre les deux sites est prêt à être testé.</p></article></section><section id="bilan"><h2>Bilan</h2><p>Grâce aux différentes <abbr title="Situation d’apprentissage et d’évaluation">SAÉ</abbr>, j’ai pu développer mes compétences en administration réseau, notamment avec la conception d’un réseau multi-sites, la configuration du routage, la mise en place des <abbr title="Réseau local virtuel qui sépare des groupes d’équipements">VLAN</abbr> et l’intégration de services réseau. J’ai compris qu’administrer un réseau ne consiste pas seulement à configurer des équipements, mais aussi à organiser l’architecture, documenter les choix techniques et vérifier le bon fonctionnement de chaque partie.</p><p>Les projets m’ont permis de mieux comprendre l’importance d’un plan d’adressage clair, d’un routage cohérent et d’une bonne séparation des réseaux. J’ai aussi appris à travailler avec méthode pour diagnostiquer les erreurs, tester les communications et corriger les problèmes rencontrés.</p><p>Avec du recul, je pense que j’aurais pu mieux préparer mes configurations avant de les appliquer, notamment en réalisant plus de tableaux de synthèse et de schémas. Cette compétence m’a surtout appris à être plus rigoureux dans la gestion d’une infrastructure réseau.</p></section><div class="documents"><h3>Comptes rendus</h3><div><figure><div><img src="comptes-rendus/lab.webp" width="1191" height="1684" loading="lazy" alt="SAÉ 5.01 · Cyber-Lab virtuel automatisé"><button class="zoom" aria-label="Agrandir · SAÉ 5.01 · Cyber-Lab virtuel automatisé">＋</button></div><figcaption>SAÉ 5.01 · Cyber-Lab virtuel automatisé</figcaption><a class="report" href="comptes-rendus/lab.pdf">Ouvrir le compte rendu · PDF · 74 Ko <span>↗</span></a></figure><figure><div><img src="comptes-rendus/pilotage.webp" width="1191" height="1684" loading="lazy" alt="SAÉ 5.02 · Piloter un projet informatique"><button class="zoom" aria-label="Agrandir · SAÉ 5.02 · Piloter un projet informatique">＋</button></div><figcaption>SAÉ 5.02 · Piloter un projet informatique</figcaption><a class="report" href="comptes-rendus/pilotage.pdf">Ouvrir le compte rendu · PDF · 74 Ko <span>↗</span></a></figure><figure><div><img src="comptes-rendus/snmp.webp" width="1191" height="1684" loading="lazy" alt="R5.02 · Observer un service avec SNMP"><button class="zoom" aria-label="Agrandir · R5.02 · Observer un service avec SNMP">＋</button></div><figcaption>R5.02 · Observer un service avec SNMP</figcaption><a class="report" href="comptes-rendus/snmp.pdf">Ouvrir le compte rendu · PDF · 74 Ko <span>↗</span></a></figure></div></div><a class="back" href="index.html#categories">← Retour aux compétences</a></div></div></div><a class="next wrap" href="connecter.html"><div><small>À suivre &nbsp; / &nbsp; Compétence 02</small><h2>Connecter ↗</h2></div><svg aria-hidden="true" class="board connecter" viewBox="0 0 640 405" fill="none"><use href="#mesh"/><g class="wire u0"><path d="M115 220L324 115 528 217" class="track"/><path d="M115 220L324 115 528 217" pathLength="100" class="spark"/></g><g class="wire u1"><path d="M115 220L324 325 528 217" class="track"/><path d="M115 220L324 325 528 217" pathLength="100" class="spark"/></g><g transform="translate(118 224) scale(0.86)"><g class="unit"><use href="#blade"/></g></g><g transform="translate(118 143) scale(0.87)"><g class="unit"><use href="#tower"/></g></g><g transform="translate(522 224) scale(0.86)"><g class="unit"><use href="#blade"/></g></g><g transform="translate(522 143) scale(0.87)"><g class="unit"><use href="#tower"/></g></g><text class="svg-note" x="325" y="92" text-anchor="middle">Principal</text><text class="svg-note" x="325" y="358" text-anchor="middle">Secours</text></svg></a></main>
+<footer id="contact"><div class="wrap"><small>Contact &nbsp; / &nbsp; Béthune, France</small><h2>Lucas Delbaere<b>.</b></h2>
+<div class="contacts"><a href="https://github.com/Lucas591db">GitHub · @Lucas591db <span>↗</span></a><button class="copyprofile">Copier l’adresse GitHub</button></div>
+<section class="compose" hidden aria-labelledby="write-title">
+<div><h3 id="write-title">Un mot pour moi<b> ?</b></h3><p>Préparez votre message, puis copiez-le pour le partager dans votre messagerie. Aucun envoi automatique.</p></div>
+<form data-endpoint="" novalidate>
+<label><input name="name" autocomplete="name" required minlength="2" maxlength="100" placeholder=" " aria-describedby="hint-name"><span>Votre nom</span><i id="hint-name"></i></label>
+<label><input type="email" name="email" autocomplete="email" required maxlength="250" placeholder=" " aria-describedby="hint-email"><span>Votre e-mail</span><i id="hint-email"></i></label>
+<label><textarea name="message" rows="3" required minlength="10" maxlength="3000" placeholder=" " aria-describedby="hint-message"></textarea><span>Votre message</span><i id="hint-message"></i></label>
+<div><button type="submit" class="btn">Copier le message<span aria-hidden="true">↗</span></button>
+<output aria-live="polite"></output></div><textarea class="fallback" aria-label="Message prêt à copier" readonly hidden></textarea>
+</form></section><div class="finish"><a class="logo" href="index.html" aria-label="Accueil"><svg class="ld" viewBox="0 0 84 44" width="72" height="38" aria-hidden="true"><path d="M10 6v29h23M33 35V9h15a13 13 0 0 1 0 26h-6" stroke="currentColor" fill="none" stroke-width="7" stroke-linejoin="round" pathLength="100"/><path d="M5 4h10v7H5zM38 30h8v10h-8z" fill="#ff754c"/><circle cx="74" cy="34" r="4" fill="#ff754c"/></svg></a><svg viewBox="0 0 800 44" preserveAspectRatio="none" aria-hidden="true"><path d="M800 9H610l-26 26H0" pathLength="100"/></svg><a href="#haut">Haut de page ↑</a></div></div></footer>
+</body></html>
